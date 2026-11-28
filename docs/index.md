@@ -46,3 +46,10 @@ Browse subjects from the sidebar or use the search bar to find specific topics.
 | [Product Management](year2/q6/pdm/) | Product lifecycle, customer value, positioning, and go-to-market strategy |
 | [Fundamentals of AI](year2/q6/fai/) | AI fundamentals, neural networks, transformers, LLM economics, and responsible deployment |
 | [Environment, Governance & Sustainability](year2/q6/EGS/) | Sustainability as strategy, materiality, stakeholder engagement, and shared value |
+
+## Quarter 7
+
+| Subject | Description |
+|---------|-------------|
+| [Business Ethics](year2/q7/be/) | Moral reasoning, ethical frameworks, and ethical decision-making in business |
+| [Strategic Cost Management](year2/q7/SCM/) | Cost allocation, activity-based costing, cost-to-serve, contribution, and break-even decisions |

@@ -38,6 +38,13 @@ const years = [
           {name: 'Environment, Governance & Sustainability', path: '/docs/year2/q6/EGS/', desc: 'Sustainability as business strategy, materiality, stakeholders, and shared value execution'},
         ],
       },
+      {
+        label: 'Quarter 7',
+        subjects: [
+          {name: 'Business Ethics', path: '/docs/year2/q7/be/', desc: 'Moral reasoning, ethical frameworks, and ethical decision-making in business'},
+          {name: 'Strategic Cost Management', path: '/docs/year2/q7/SCM/', desc: 'Cost allocation, activity-based costing, cost-to-serve, contribution, and break-even decisions'},
+        ],
+      },
     ],
   },
 ];
