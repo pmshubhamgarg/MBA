@@ -7,6 +7,83 @@ title: "Session 8: Ice Cream Product Mix, Pricing Floors and Pricing Strategy"
 
 *The 50 g cone is the messy product, the crowd-puller, and the best contribution per kg. Cutting its price looks clever until the kids do the arithmetic against the 100 g cone.*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+With many products, maximise **total contribution of the whole mix**, not one product. The 50 g cone has the **highest contribution per kg** and two price floors (**₹0.705** cost, **₹0.75** practical). Mix break-even ≈ **1,038 kg** vs **2,000 kg** sold — Frank is fine.
+:::
+
+### 1. Two floors for the 50 g cone
+
+```mermaid
+flowchart LR
+  A["₹0.705<br/>Variable-cost floor<br/>below = negative contribution"] --> B["₹0.75<br/>Practical floor<br/>100 g at ₹1.50 ÷ 2"] --> C["₹0.80<br/>Current price"] --> D["₹0.90<br/>Banerjee's price"]
+```
+
+Below **₹0.75**, two 50 g cones are cheaper than one 100 g cone → customers switch → **cannibalisation**.
+
+### 2. Price-volume schedule — kg needed to keep ₹444 contribution
+
+| 50 g price | Contribution per cone | Per kg (× 20) | kg needed | Cones |
+|---|---|---|---|---|
+| ₹0.75 | ₹0.045 | ₹0.90 | 493 | ~9,860 |
+| **₹0.80** | ₹0.095 | ₹1.90 | 234 | ~4,680 |
+| ₹0.90 | ₹0.195 | ₹3.90 | 113 | ~2,260 |
+
+```mermaid
+xychart-beta
+  title "50 g cone: kg that must be sold to keep ₹444 contribution"
+  x-axis ["Price ₹0.75", "Price ₹0.80 (now)", "Price ₹0.90"]
+  y-axis "kg" 0 --> 550
+  bar [493, 234, 113]
+```
+
+₹0.90 *looks* great on paper — but fewer cones means fewer kids and fewer family packs. **The number is not the decision.**
+
+### 3. Break-even for a product mix
+
+- Weighted contribution = ₹2,926 ÷ 2,000 kg = **₹1.463 per kg**
+- Break-even = ₹1,518 fixed ÷ 1.463 ≈ **1,038 kg**
+- ₹2,000 profit target = (₹1,518 **+ ₹2,000**) ÷ 1.463 ≈ **2,405 kg** — add fixed cost before dividing!
+
+```mermaid
+xychart-beta
+  title "Frank's volume check (kg per month)"
+  x-axis ["Break-even", "April actual", "₹2,000 profit target", "Frank's plan"]
+  y-axis "kg" 0 --> 3200
+  bar [1038, 2000, 2405, 3000]
+```
+
+⚠️ Change the mix → the weighted contribution changes → break-even changes.
+
+### 4. What Frank can do
+
+- Don't drop a positive-contribution product unless **total mix contribution improves**.
+- **Nearest-neighbour pricing:** customers compare adjacent sizes (500 g ₹7.10 vs 1 kg ₹14.10 — no reason to upsize).
+- Bundles and combos, fun flavours and toppings, renegotiate container cost.
+
+### 5. Pricing strategy on one page
+
+```mermaid
+flowchart LR
+  F["🟥 FLOOR<br/>Costs<br/>short run: variable<br/>long run: full cost"] --- M["⚔️ Competitors<br/>pull price<br/>in between"] --- C["🟩 CEILING<br/>Customers'<br/>willingness to pay"]
+```
+
+| Idea | One-liner |
+|---|---|
+| Market-based pricing | Price from what market pays; good when products are easily compared |
+| Cost-plus pricing | Cost + markup; simple, but may not reflect real activity costs |
+| Airline last seat | Only fuel and food are incremental → a cheap fare still covers relevant cost |
+| Dumping / predatory pricing | Low price alone isn't predatory — needs **dominance or harm** to competition |
+| Is ABC worth it? | Only with **high variety + big overhead + decision would change** |
+| "Fixed" cost | Fixed only within a **relevant range** and time period |
+
+**Memory hook:** *Floor, floor, mix.* Variable cost → neighbouring size → judge the whole mix.
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Contribution per unit and per kg; total contribution at the **product-mix level**; weighted contribution per kg; break-even and target-profit volume for a mix; the **variable-cost floor** and the **practical floor** (cannibalisation) for the 50 g cone; the price-volume schedule at 0.75, 0.80 and 0.90.
 

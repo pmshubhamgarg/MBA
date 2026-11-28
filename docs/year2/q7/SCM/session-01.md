@@ -7,6 +7,68 @@ title: "Session 1: Inside the Firm — What Costs Mean and Why Managers Need The
 
 *Your annual report can tell an investor whether the company made money. It cannot, by itself, tell you which pizza, project or classroom consumed that money.*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+Annual reports tell **outsiders** how the firm did. **Managerial accounting** tells **insiders** what to do next — and it always starts with one question: **"the cost of WHAT?"**
+:::
+
+### 1. Two accounting worlds
+
+| | Financial accounting | Managerial accounting |
+|---|---|---|
+| Who uses it | Investors, lenders, regulators | Managers inside the firm |
+| Rules | Fixed reporting standards | Flexible — built for the decision |
+| Detail | Whole-company totals | Product / project / activity level |
+| Timing | Periodic (yearly, quarterly) | Whenever needed — even daily |
+| Data | Money only | Money **plus** non-money (time, satisfaction) |
+
+### 2. What cost management is for
+
+```mermaid
+flowchart LR
+  A["📏 Measure<br/>What did we use?"] --> B["🔍 Analyse<br/>What does it reveal?"]
+  B --> C["🎯 Decide<br/>Price, make or buy, invest"]
+  C --> D["📊 Plan and control<br/>Plan vs actual, fix gaps"]
+  D -.-> A
+```
+
+**Profit = Revenue − Cost.** Competition limits revenue, so managing cost is strategic. But **optimise, don't just cut** — firing today and rehiring in three months can cost more.
+
+### 3. Three lenses on the same cost
+
+```mermaid
+flowchart TD
+  C(("A cost")) --> F["Functionality<br/>Which department?<br/>→ responsibility and KPIs"]
+  C --> T["Traceability<br/>Direct or indirect?<br/>→ cost of an object"]
+  C --> V["Variability<br/>Fixed or variable?<br/>→ behaviour with volume"]
+```
+
+### 4. Direct vs indirect — the decision path
+
+```mermaid
+flowchart LR
+  S["Name the cost object<br/>'I want the cost of ___'"] --> Q{"Can the cost be traced<br/>to it cheaply?"}
+  Q -- Yes --> D["DIRECT<br/>Assign it"]
+  Q -- No --> I["INDIRECT<br/>Allocate with a cost driver"]
+```
+
+🍕 **Pizza shop:** rent is **direct** to the shop but **indirect** to one pizza type. Same cost, different object → different answer.
+
+### 5. Keep in mind
+
+- **Cost object first**, classification second. "Depreciation" is a cost; "the machine" is an object.
+- **Cost driver** links a cost to its use (call-centre cost by *resolution time*). A cost centre only *holds* cost; a driver *spreads* it.
+- **Fixed ≠ indirect.** Rent can be fixed *and* direct (to the shop).
+- **Don't trace everything.** Chalk isn't worth a register — unless the information matters (hospital medicine for patient care).
+- **Delivery cost?** Depends on the rider's contract — state the missing context.
+
+**Memory hook:** *Whose cost? → Can I trace it? → If not, what drives it?*
+
+*Full notes start below.* ↓
+
+---
+
 :::note[Subject clarification]
 The local folder is called **SCM**, but the instructor explicitly introduces this course as **Strategic Cost Management**. These notes follow the recorded teaching, not a Supply Chain Management syllabus.
 :::

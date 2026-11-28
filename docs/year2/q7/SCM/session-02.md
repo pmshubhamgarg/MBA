@@ -7,6 +7,78 @@ title: "Session 2: Cost Behaviour, Allocation Choices and the Colorscope Diagnos
 
 *Two jobs can contain the same number of pages and still consume very different amounts of time. If you charge them alike, the difference does not disappear—it hides in your margin.*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+**Fixed/variable** describes how a cost *moves with volume*. **Changing the allocation base moves overhead between products — it never changes total profit.** Pick the base that explains *why* the cost happens.
+:::
+
+### 1. Fixed vs variable (always "in total")
+
+| | Fixed cost | Variable cost |
+|---|---|---|
+| **Total** when volume rises | Stays the same | Rises in proportion |
+| **Per unit** when volume rises | Falls (spread thinner) | Stays the same |
+| Pizza example | Rent 20,000 a month | 100 g flour per pizza |
+
+Rent per pizza: 1 pizza → 20,000; 2 pizzas → 10,000. Total rent didn't fall — it just spread.
+
+⚠️ Fixed/variable (*behaviour*) and direct/indirect (*traceability*) are **separate lenses**.
+
+### 2. How to find a product's cost
+
+```mermaid
+flowchart LR
+  A["1 Choose the<br/>cost object"] --> B["2 Assign<br/>direct costs"] --> C["3 Pool the<br/>overheads"] --> D["4 Pick a<br/>defensible driver"] --> E["5 Allocate and<br/>interpret"]
+```
+
+### 3. One overhead pool, three different answers
+
+Products A and B share **10,000** of overhead. Watch what the allocation base does:
+
+| Allocation base | A's profit | B's profit | **Total** |
+|---|---:|---:|---:|
+| Sales value | 1,667 | 7,333 | **9,000** |
+| Direct labour | 0 | 9,000 | **9,000** |
+| Direct materials | 3,571 | 5,429 | **9,000** |
+
+```mermaid
+xychart-beta
+  title "Product A's profit depends only on the allocation rule"
+  x-axis ["By sales value", "By direct labour", "By direct materials"]
+  y-axis "A's profit" 0 --> 4000
+  bar [1667, 0, 3571]
+```
+
+**Lesson:** the rule changes *where* cost appears, not the firm's total. Easy-to-calculate (sales value) is not proof of cause.
+
+### 4. Load-bearing capacity
+
+A strong product can "carry" more overhead while a new one grows (e.g., cigarettes funding new FMCG brands). That is a **strategic subsidy**, not real consumption. Fine short term — but long term **all costs must be recovered**, and managers paid on product profit may push back.
+
+### 5. Colorscope — the case setup
+
+```mermaid
+flowchart LR
+  O["Customer order"] --> P["Job prep"] --> S["Scanning"] --> A["Assembly"] --> OU["Output"] --> Q["Quality control"] --> C["Customer"]
+  Q -. "error → redo" .-> A
+```
+
+| Clue | Number | Why it matters |
+|---|---|---|
+| Firm margin | 15,200 ÷ 315,200 = **4.82%** | Very thin |
+| Job 605 | 50,000 ÷ 128 pages = **390.6/page** | Lowest price, very high hours |
+| Idle labour | **249 hrs ≈ 10%** of capacity | Paid but unused |
+| Rework | 99 hrs customer + 74 hrs in-house | Already **inside** job hours — never add twice |
+
+**Plan for Session 3:** Resources → 5 workstations → jobs (materials go straight to jobs).
+
+**Memory hook:** *Allocation moves cost around; it doesn't make it disappear.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Fixed versus variable cost **in total**; why this differs from direct versus indirect; the cost-determination sequence; allocation bases and cause-effect logic; the two-stage **resources → activities → jobs** map.
 

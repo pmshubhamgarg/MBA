@@ -7,6 +7,75 @@ title: "Session 4: The Overhead Trap and Midwest's Cost-to-Serve"
 
 *The sales line is growing, the company is losing money, and the obvious response is to cut staff. But what if the real problem is the work that every order quietly creates?*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+Revenue up, profit down? Don't slash the biggest overhead line — find the **work (activities)** that creates it. Spreading overhead evenly ("peanut butter") hides which orders are expensive. **ABC: resource → process → rate → order.**
+:::
+
+### 1. Peanut-butter costing leads to wrong decisions
+
+```mermaid
+flowchart LR
+  PB["Spread overhead evenly<br/>🥜 peanut butter"] --> H["Costly-to-serve item<br/>looks cheap"] --> U["Underpriced →<br/>sells more, loses more"]
+  PB --> L["Cheap-to-serve item<br/>looks costly"] --> O["Overpriced →<br/>loses good business"]
+```
+
+This is **cross-subsidisation**: the cheap item pays for the expensive one.
+
+### 2. The quick-fix trap
+
+```mermaid
+flowchart LR
+  A["Cut staff or outsource"] --> B["But the work<br/>still exists"]
+  B --> C["More coordination<br/>Weaker core skills<br/>Neglected technology<br/>Low morale"]
+  C --> D["Costs come back 🔁"]
+```
+
+**Why managers still do it:** next-quarter pressure, short tenure, copying competitors, missing process data.
+Outsourcing isn't always wrong — ask: *what work disappears, what moves, what new work is created?*
+
+### 3. Midwest — follow the order, not the product
+
+Midwest buys, stores and delivers office supplies at a **22% markup on cost**. New services (EDI ordering, desk delivery, credit) → revenue up, but a loss.
+
+```mermaid
+flowchart LR
+  O["📦 One order"] --> W["Warehouse<br/>per carton"]
+  W --> E{"Order entry"}
+  E --> M["Manual"]
+  E --> EDI["Electronic - EDI"]
+  M --> S{"Shipping"}
+  EDI --> S
+  S --> CF["Commercial carrier"]
+  S --> DD["Desktop delivery<br/>own trucks"]
+```
+
+Cost object = **the order**. Same products, very different service effort.
+
+### 4. ABC in four steps
+
+| Step | What you do |
+|---|---|
+| 1 | Find each process's resource cost |
+| 2 | Find its practical capacity (cartons, hours) |
+| 3 | **Rate = cost ÷ capacity** |
+| 4 | Charge each order **rate × what it used** |
+
+### 5. Worked: warehouse rate
+
+**($2,570,000 − $250,000 driver pay + $2,000,000) ÷ 80,000 cartons = $54 per carton**
+
+Driver pay is removed because it belongs to delivery — otherwise it's counted twice.
+
+⚠️ **Markup on cost ≠ margin on price** — different denominators.
+
+**Memory hook:** *Don't cut the number; understand the work.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Peanut butter costing and cross-subsidisation; why overhead reduction requires understanding processes; activity-based costing (ABC); Midwest's order as the cost object; four steps from process costs to order costs; the **$54 per carton** warehouse calculation.
 

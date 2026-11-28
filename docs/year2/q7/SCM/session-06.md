@@ -7,6 +7,77 @@ title: "Session 6: Contribution, Break-Even and the Fixed-Cost Hazard"
 
 *A price cut turns a loss into a profit. A price increase also turns a loss into a profit. Neither result is enough to make the decision: how much room remains before capacity runs out, and what happens if sales disappoint?*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+Each sale leaves a **contribution** (price − variable cost). It first pays off fixed cost, then becomes profit. A profitable forecast isn't enough — check **break-even vs capacity** and **what happens if sales fall**.
+:::
+
+### 1. The contribution income statement
+
+```mermaid
+flowchart LR
+  R["Revenue"] -- "minus variable costs" --> C["Contribution"]
+  C -- "minus fixed costs" --> P["Profit"]
+```
+
+🖊️ **Pen:** ₹10 price − ₹6 variable = **₹4 contribution**. Fixed cost ₹100,000/month ÷ ₹4 = **25,000 pens to break even**. Every pen after that adds ₹4 profit.
+
+### 2. Formula card
+
+| Want | Formula |
+|---|---|
+| Contribution per unit | Price − variable cost per unit |
+| Contribution margin ratio | Contribution ÷ price |
+| Break-even units | Fixed cost ÷ contribution per unit |
+| Break-even sales value | Fixed cost ÷ contribution margin ratio |
+| Margin of safety | Planned units − break-even units |
+| Units for a target profit | (Fixed cost + target) ÷ contribution per unit |
+
+✅ Variable cost **per unit** is constant. ✅ Fixed cost **in total** is constant. Never scale total fixed cost with volume.
+
+### 3. XYZ Pens — three plans compared
+
+| | Base | 1A: cut price | 1B: raise price + advertise |
+|---|---|---|---|
+| Price × units | ₹8 × 50,000 | ₹7 × 75,000 | ₹10 × 57,500 |
+| Contribution / unit | ₹3.02 | ₹2.07 | ₹4.42 |
+| Fixed cost | ₹152,000 | ₹152,000 | ₹252,000 |
+| **Profit** | **−₹1,000** | **+₹3,250** | **+₹2,150** |
+| Main risk | Sales below break-even | Needs nearly full capacity | Big fixed cost, thin cushion |
+
+```mermaid
+xychart-beta
+  title "Break-even as % of the 75,000-pen capacity"
+  x-axis ["Base", "1A: price cut", "1B: price up + ads"]
+  y-axis "% of capacity" 0 --> 100
+  bar [67.1, 97.9, 76.0]
+```
+
+1A must run at **98% of capacity just to break even** — no room for error or growth.
+
+⚠️ **Commission trap:** commission is 5% of *revenue*. Cutting price by ₹1 also cuts commission by ₹0.05, so contribution falls only **₹0.95**.
+
+### 4. The fixed-cost hazard — stress-test 1B
+
+```mermaid
+flowchart LR
+  A["Plan: 57,500 pens<br/>Profit +₹2,150"] --> B["Sales fall 10%<br/>−5,750 pens × ₹4.42<br/>= −₹25,415 contribution"]
+  B --> C["Fixed cost unchanged<br/>Loss −₹23,265 ❌"]
+```
+
+Fixed cost is a **double-edged sword** (operating leverage): big upside when volume grows, big damage when it shrinks.
+
+### 5. Scenario 2 — work backwards from the target
+
+60,000 pens × ₹3.02 = ₹181,200 contribution − ₹24,000 target profit (5% of sales) − ₹152,000 fixed = **₹5,200 extra advertising affordable** — *only if* 60,000 pens actually sell.
+
+**Memory hook:** *Contribution covers; capacity constrains; shortfalls expose.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Contribution and the contribution-format income statement; break-even; margin of safety; variable cost per unit versus total fixed cost; sales commission linked to revenue; the XYZ Pens comparisons; break-even as a percentage of capacity; the **10% sales-shortfall calculation**.
 

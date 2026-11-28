@@ -15,6 +15,10 @@ The instructor introduces this subject as **Strategic Cost Management**. It is a
 
 ## Session Notes
 
+:::tip[Short on time?]
+Every session opens with a **⚡ TL;DR** — a one-line idea, diagrams, charts and the key numbers in about a quarter of the reading time.
+:::
+
 | Session | Focus | Main revision task |
 |---|---|---|
 | [1 — Inside the Firm](session-01.md) | Financial versus managerial accounting; cost objects; direct and indirect costs | Name the cost object before classifying or allocating costs |

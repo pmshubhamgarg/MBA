@@ -7,6 +7,77 @@ title: "Session 7: Special Orders, Floor Prices and the Goa Ice Cream Parlour"
 
 *A one-time bulk order arrives for 25,000 pens. Then a 50 g ice cream cone, the cheapest item in the shop, is declared a loser by one set of numbers and the best earner by another. Both questions are really the same: what is the minimum we must recover, and what are we giving up if we walk away?*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+**Special order:** price it from **incremental** cost only (floor **₹5.14**) — never charge fixed cost that's already covered. **Ice cream parlour:** two costing methods give **opposite** verdicts on the 50 g cone; the contribution view says **keep it**.
+:::
+
+### Part A — XYZ Pens: the one-time order of 25,000 pens
+
+```mermaid
+flowchart LR
+  V["Normal variable cost<br/>₹4.98"] --> N["− commission and transport ₹0.48<br/>+ special packaging ₹0.12<br/>= ₹4.62"]
+  X["Must also recover<br/>campaign ₹12,000<br/>+ base-case loss ₹1,000<br/>= ₹13,000 ÷ 25,000 = ₹0.52"] --> F
+  N --> F["🟥 Floor price<br/>₹4.62 + ₹0.52 = ₹5.14"]
+  F --> Q["Quote ≈ ₹5.40<br/>floor + 5%"]
+```
+
+- The existing **₹152,000 fixed cost is NOT added** — the base 50,000 pens already carry it. Adding it = double counting.
+- **Floor ≠ quote.** Before quoting, check competitors' prices, whether existing customers will demand the same price, how to differentiate, and long-term effects.
+- **Scenario 2 recap:** at 60,000 pens and a 5% profit target, only **₹5,200** of extra fixed spend is affordable.
+
+### Part B — The Goa ice cream parlour 🍦
+
+Frank sells 50 g to 1 kg packs. He feels broke; his accountant friend Banerjee says he's profitable — Frank just takes cash without recording it.
+
+| | Frank (by weight) | Banerjee (ABC) |
+|---|---|---|
+| Cashier salary | by kg | by **number of orders** |
+| Counter-boy salary | by kg | by **pieces sold** |
+| Rent, electricity | by kg | by kg |
+| 50 g cone full cost | ₹0.708 | ₹0.805 |
+| 50 g price (cost + 10%, rounded) | ₹0.80 | ₹0.90 |
+| **Verdict on 50 g** | Best earner | Loss-maker |
+
+**Why ABC hits the 50 g cone so hard:** it's a small share of the ice cream but a big share of the work.
+
+```mermaid
+xychart-beta
+  title "50 g cone's share of April activity (%)"
+  x-axis ["Share of kg sold", "Share of pieces", "Share of orders (over 50%)"]
+  y-axis "Percent" 0 --> 60
+  bar [11.7, 42.6, 50]
+```
+
+### Should Frank drop the 50 g cone? No.
+
+```mermaid
+flowchart LR
+  D{"Drop the<br/>50 g cone?"} --> S["Save variable cost<br/>₹0.705 per cone"]
+  D --> L["Lose revenue<br/>₹0.80 per cone"]
+  D --> K["Fixed costs<br/>stay the same"]
+  S --> R["Net: lose ₹0.095 per cone<br/>≈ ₹445 a month ❌"]
+  L --> R
+```
+
+Plus it's the **crowd-puller**: kids come for cones, parents buy family packs.
+
+**April reconciliation:** total contribution ₹2,926 − fixed cost ₹1,980 = **₹946 profit before tax** (₹568 after tax).
+
+### Key rules
+
+- **Compare sizes per kg**, not per unit (1 kg = 20 cones of 50 g).
+- **Short run floor = variable cost.** **Long run** = recover full cost.
+- A product with positive contribution helps pay fixed cost — think hard before dropping it.
+- Costing method matters most for **small, cheap packs**.
+
+**Memory hook:** *Floor is variable cost plus the extras; contribution decides whether to drop.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Scenario 2 (target profit gives an affordable extra fixed cost of ₹5,200); Scenario 3 (special order of 25,000 pens, incremental variable cost ₹4.62, floor price ₹5.14); why fixed cost is left out of the special-order floor; Frank's weight-based costing versus Banerjee's activity-based costing; the 50 g cone dropped at full cost but positive at contribution (₹0.095 per cone); contribution per kg for like-for-like comparison.
 

@@ -20,6 +20,11 @@ const config = {
 
   clientModules: ['./src/clientModules/visitCounter.js'],
 
+  markdown: {
+    mermaid: true,
+  },
+  themes: ['@docusaurus/theme-mermaid'],
+
   i18n: {
     defaultLocale: 'en',
     locales: ['en'],

@@ -7,6 +7,80 @@ title: "Session 5: Midwest's ABC Rates, Order Profits and Service Menu"
 
 *Two customers buy $500 of office supplies. One leaves Midwest with a profit; the other buys a premium service and leaves it with a large loss. The merchandise is similar. The cost of serving the order is not.*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+Two orders, both **$500** of merchandise. EDI + commercial shipping + quick payment earns **+$40**. Manual entry + desk delivery + slow payment loses **−$253**. Gross margin misleads — **cost-to-serve** tells the truth.
+:::
+
+### 1. The rate card (remember "54 · 35 · 75")
+
+| Activity | Rate | How it's built |
+|---|---|---|
+| Warehouse | **$54 / carton** | $4.32M ÷ 80,000 cartons |
+| Order entry | **$35 / operator-hour** | $840,000 ÷ 24,000 hrs |
+| → Manual setup | $5.25 / order | 9 min = 0.15 hr |
+| → Manual line item | $2.625 / line | 4.5 min = 0.075 hr |
+| → EDI validation | $3.50 / order | 6 min = 0.10 hr |
+| Commercial shipping | **$6 / carton** | $450,000 ÷ 75,000 |
+| Desktop delivery | **$75 / driver-hour** | $450,000 ÷ 6,000 hrs |
+| Credit financing | 1% of price / month | Borrowed to fund receivables |
+
+⚠️ Minutes are not decimal hours: **9 min = 0.15 hr**, not 0.09.
+
+### 2. Order 1 vs Order 2
+
+| | Order 1 | Order 2 |
+|---|---|---|
+| Service | EDI + commercial, 1-month credit | Manual + 4-hr desk delivery, 4-month credit |
+| Gross margin | $110 | **$134** (looks better) |
+| Cost-to-serve | $69.60 | **$387.24** |
+| **Order result** | **+$40.40** | **−$253.24** |
+
+```mermaid
+pie showData
+  title "Where Order 2's $387 cost-to-serve goes"
+  "Desktop delivery (4 hrs × $75)" : 300
+  "Warehouse (1 carton)" : 54
+  "Credit financing (4 months)" : 25.36
+  "Manual order entry" : 7.88
+```
+
+The desk-delivery price premium is only **$24**, but delivery costs **$300**.
+
+### 3. Pick the driver that captures the difference
+
+- Desktop delivery by **time**, not cartons ($90 avg) or deliveries ($225 avg) — a far site takes longer than a near one.
+- **Bigger orders help** when cost is per trip: 10 cartons in the same 4 hrs = $30/carton.
+- **Credit cost does not shrink** with size — it grows with order value × months.
+
+### 4. What Midwest should do — menu pricing 🍕
+
+```mermaid
+flowchart LR
+  B["Base price<br/>product + standard service"] --> P1["+ Desktop delivery"]
+  B --> P2["+ Expedited order"]
+  B --> P3["+ Longer credit"]
+  B --> M1["− Self-pickup"]
+  B --> M2["− EDI ordering"]
+```
+
+Like pizza toppings: the customer picks services and pays for what they use. Also: club nearby deliveries, set minimum order sizes, negotiate supplier credit.
+
+### 5. Three honesty checks on ABC
+
+1. **Freed capacity ≠ cash saved** — salaried operators are still paid unless redeployed.
+2. **General and selling costs weren't allocated** — the order result isn't full net profit.
+3. **Costing has a cost** — use ABC when variety is high, overhead is large and decisions depend on it.
+
+*Activity-based costing is not inventory "ABC analysis".*
+
+**Memory hook:** *Which activity? How much? How long until payment?*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Activity rates with units; manual setup versus line-item entry versus EDI validation; commercial freight versus time-driven desktop delivery; the complete calculations for **Orders 1 and 2**; financing receivables; gross margin versus order-level profitability.
 

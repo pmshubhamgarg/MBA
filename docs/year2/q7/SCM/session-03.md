@@ -7,6 +7,83 @@ title: "Session 3: Colorscope — Costing Jobs, Exposing Rework and Choosing Bet
 
 *A job brings in 50,000 and still loses money. The answer is not automatically “drop the customer”: first discover where the job spends its time and what those hours represent.*
 
+## ⚡ TL;DR — The 5-Minute Version
+
+:::tip[The whole session in one line]
+Job 605 brings in **50,000** but costs **52,551** → loses **2,551**. Its rework alone costs **4,740**. Across the firm, rework and idle capacity add up to far more than the **15,200** profit. Cost numbers **show where to look** — they don't make the decision for you.
+:::
+
+### 1. The two-stage allocation map
+
+```mermaid
+flowchart LR
+  W["Wages + depreciation<br/>already traced"] --> P["5 workstation pools<br/>total 212,000"]
+  R["Rent 30,000<br/>÷ 15,000 sq ft = 2 per sq ft"] --> P
+  R --> IS["Idle space 13,000<br/>kept separate"]
+  O["Other expenses 20,000<br/>÷ 2,440 hrs ≈ 8.20 per hr"] --> P
+  P --> RT["Rate per labour hour<br/>for each workstation"]
+  RT --> J["Job cost =<br/>materials + Σ rate × job hours"]
+```
+
+- **Rent by floor space** — that's what rent actually pays for.
+- **Other expenses by labour hours** — labour-intensive firm, and the data already exists.
+
+### 2. Each workstation has its own rate — don't use one average
+
+```mermaid
+xychart-beta
+  title "Cost per labour hour by workstation"
+  x-axis ["Job prep", "Scanning", "Assembly", "Output", "Quality control"]
+  y-axis "Cost per hour" 0 --> 160
+  bar [73.82, 100.38, 72.25, 148.20, 86.32]
+```
+
+A job heavy on Output costs more than one with the same hours in Assembly.
+
+### 3. Job 605 in one line
+
+**50,000 revenue − 13,000 materials − 39,551 workstation cost = −2,551 loss**
+
+| Rework inside that cost | Amount |
+|---|---:|
+| Customer-requested changes | 2,841 |
+| Colorscope's own errors | 1,898 |
+| **Total rework** | **4,740** (bigger than the loss!) |
+
+⚠️ Rework is a **breakdown** of the 52,551, not an extra charge.
+⚠️ "Without rework it earns 2,188" is a **diagnosis**, not guaranteed cash saved — much of the cost is fixed.
+
+### 4. Hidden costs vs the firm's profit
+
+```mermaid
+xychart-beta
+  title "What the 15,200 profit was hiding"
+  x-axis ["Customer rework", "In-house rework", "Idle labour", "Idle space", "Firm profit"]
+  y-axis "Amount" 0 --> 25000
+  bar [17453, 10000, 21840, 13000, 15200]
+```
+
+7 jobs make money, 5 lose. Idle labour = 249 hrs ≈ **10%** — partly normal in off-peak June, so not all waste.
+
+### 5. What Andrew Cha should do
+
+```mermaid
+flowchart LR
+  D["Diagnosis"] --> C["Customer changes<br/>→ understand why, talk first,<br/>set included revisions, charge beyond"]
+  D --> E["Internal errors<br/>→ move quality checks earlier"]
+  D --> I["Hourly pay rewards rework<br/>→ explain, train, reward quality"]
+  D --> S["Idle time<br/>→ training, win new customers"]
+  D --> T["Tech disruption<br/>→ invest and upgrade"]
+```
+
+🍽️ **Dinner-bill lesson:** splitting equally is easy but ignores who ate what — allocation rules affect people's behaviour.
+
+**Memory hook:** *Map → Rate → Job → Ask why.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must Know:** Two-stage allocation; rent by floor space; other costs by labour hours; departmental rates applied to job hours; job 605's loss and rework calculation; separate identification of idle space and idle labour.
 
