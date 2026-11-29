@@ -7,72 +7,188 @@ title: "Session 7: Special Orders, Floor Prices and the Goa Ice Cream Parlour"
 
 *A one-time bulk order arrives for 25,000 pens. Then a 50 g ice cream cone, the cheapest item in the shop, is declared a loser by one set of numbers and the best earner by another. Both questions are really the same: what is the minimum we must recover, and what are we giving up if we walk away?*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-**Special order:** price it from **incremental** cost only (floor **₹5.14**) — never charge fixed cost that's already covered. **Ice cream parlour:** two costing methods give **opposite** verdicts on the 50 g cone; the contribution view says **keep it**.
+:::tip[In one line]
+To price a one-off order, use only the **incremental** costs it causes — fixed cost already carried by the existing business is not charged again (floor price **₹5.14**). To decide whether to drop a product, look at **contribution** before full cost: the 50 g cone that ABC calls a loser actually adds about **₹445** a month.
 :::
 
-### Part A — XYZ Pens: the one-time order of 25,000 pens
+### The story of this class
+
+The class has two halves joined by one question: **what is the minimum we must recover, and what do we give up if we walk away?**
+
+The first half finishes XYZ Pens. It recaps Scenarios 1A and 1B, works Scenario 2 (how much extra spending a profit target allows), and then a side debate about price wars pushes the professor's key question: if you cut price, where is your floor — and which cost should that floor cover? Scenario 3, a one-time bulk order for the factory's idle 25,000 pens, answers it with incremental reasoning.
+
+The second half opens a new case: Frank's ice cream parlour in Goa. Frank prices by weight and feels broke. His accountant friend Banerjee uses activity-based costing (ABC), shows Frank is actually profitable, and declares the tiny 50 g cone a loser. The two methods rank the products in opposite order. The professor then switches lenses to contribution, and the "loser" turns out to be worth keeping.
+
+### 1. Quick recap and Scenario 2: work backwards from the target
+
+From [Session 6](session-06.md): **variable cost per unit** and **total fixed cost** are the useful numbers (fixed cost per unit is not). Contribution covers fixed cost first; anything left goes to profit. 1A (price cut to ₹7) turned a loss into profit, but with a low contribution per pen and break-even near capacity. 1B (higher price, advertising and commission) looked good, but a 10% volume drop gave a large loss — the **fixed-cost hazard**. One idea from class: pay more commission instead of committing to big advertising, because commission is only paid if the sale happens.
+
+**Scenario 2.** The promoter wants: price stays at ₹8 (pens are a commodity), sell **60,000**, keep **5% of sales** as profit, spend the rest on extra advertising.
+
+| Step | Calculation | Amount |
+|---|---|---:|
+| Sales | 60,000 × ₹8 | ₹480,000 |
+| Target profit | 5% × ₹480,000 | ₹24,000 |
+| Variable cost | 60,000 × ₹4.98 | ₹298,800 |
+| Contribution | ₹480,000 − ₹298,800 | ₹181,200 |
+| Left for fixed cost | ₹181,200 − ₹24,000 | ₹157,200 |
+| **Extra fixed cost affordable** | ₹157,200 − ₹152,000 | **₹5,200** |
+
+The method: **contribution − target profit − existing fixed cost = room for new fixed spending**. It matches Session 6 (total advertising ₹35,200 = ₹30,000 + ₹5,200). But ₹5,200 is only affordable *if* 60,000 pens really sell; the class does not show that a small ad increase will bring 10,000 extra sales.
+
+### 2. Price wars: where is the floor?
+
+A student asked whether 1A's ₹7 price looks like a price war or dumping. Classmates gave reasons firms cut prices: to win market share or subscribers, to gain scale and bargain with suppliers, because they can afford to burn cash for a while and raise prices later, or to push rivals out.
+
+The professor turned it inward: *if we are in a price war, why stop at ₹7? Why not ₹6 or ₹5?* Someone said "break-even". She pushed further: which cost should the floor cover — full cost, or something smaller? Scenario 3 and then the ice cream case answer that. Short-term versus long-term pricing is flagged for later classes.
+
+### 3. Scenario 3: the one-time order of 25,000 pens
+
+**The situation.** Capacity is 75,000 pens a year; the base business sells 50,000; so **25,000** pens of capacity sit idle. A bulk order (think government or institutional) arrives for exactly 25,000 pens at a negotiated price.
+
+**The clever move: split it in two.**
+
+- **3A, the base case:** the existing 50,000 pens at ₹8. Unchanged. It already carries **all ₹152,000** of fixed cost and makes the **₹1,000 loss**.
+- **3B, the special order:** only the *extra* costs and revenues of the 25,000 pens.
+
+**What changes for the special order** (versus the normal ₹4.98 variable cost):
+
+- No sales commission and no transport — the customer collects. Together these save **₹0.48** per pen. (Commission is 5% × ₹8 = ₹0.40, so transport is ₹0.08 — derived, not stated.)
+- Special packaging adds **₹0.12** per pen.
+
+`Variable cost = ₹4.98 − ₹0.48 + ₹0.12 = ₹4.62 per pen`, or ₹115,500 for 25,000 pens.
+
+**What else must the order recover:**
+
+- **₹12,000** for a special campaign caused by this order (a new fixed cost).
+- **₹1,000** to wipe out the base-case loss, so the whole business at least breaks even.
+
+That is **₹13,000** above variable cost. The existing ₹152,000 is **not** added — 3A already carries it, so charging it again would double-count. A student checked this and the professor confirmed: everything in 3B is incremental.
 
 ```mermaid
 flowchart LR
-  V["Normal variable cost<br/>₹4.98"] --> N["− commission and transport ₹0.48<br/>+ special packaging ₹0.12<br/>= ₹4.62"]
-  X["Must also recover<br/>campaign ₹12,000<br/>+ base-case loss ₹1,000<br/>= ₹13,000 ÷ 25,000 = ₹0.52"] --> F
-  N --> F["🟥 Floor price<br/>₹4.62 + ₹0.52 = ₹5.14"]
-  F --> Q["Quote ≈ ₹5.40<br/>floor + 5%"]
+  V["Variable cost<br/>₹4.98 − ₹0.48 + ₹0.12<br/>= ₹4.62"] --> F["Floor price<br/>₹4.62 + ₹0.52<br/>= ₹5.14"]
+  X["Extra to recover<br/>₹12,000 campaign + ₹1,000 loss<br/>÷ 25,000 pens = ₹0.52"] --> F
+  E["Existing ₹152,000 fixed cost<br/>already carried by base case"] -.->|"not added"| F
 ```
 
-- The existing **₹152,000 fixed cost is NOT added** — the base 50,000 pens already carry it. Adding it = double counting.
-- **Floor ≠ quote.** Before quoting, check competitors' prices, whether existing customers will demand the same price, how to differentiate, and long-term effects.
-- **Scenario 2 recap:** at 60,000 pens and a 5% profit target, only **₹5,200** of extra fixed spend is affordable.
+**Solve for the floor price P:** `(P − ₹4.62) × 25,000 = ₹13,000`, so `P − ₹4.62 = ₹0.52`, and **P = ₹5.14**.
 
-### Part B — The Goa ice cream parlour 🍦
+**Check:** `25,000 × ₹5.14 = ₹128,500`; minus ₹115,500 variable = ₹13,000; minus ₹12,000 campaign = ₹1,000, which exactly cancels the base loss. Whole business profit = zero. Below ₹5.14, the business stays in loss.
 
-Frank sells 50 g to 1 kg packs. He feels broke; his accountant friend Banerjee says he's profitable — Frank just takes cash without recording it.
+### 4. The floor is not the quote
 
-| | Frank (by weight) | Banerjee (ABC) |
+₹5.14 only breaks even. Students suggested adding a 5% markup (5% had earlier been treated as an acceptable profit): `₹5.14 × 1.05 = ₹5.397`, the lecture's "about ₹5.4".
+
+At ₹5.397 the whole business earns: `₹134,925 revenue − ₹115,500 variable − ₹12,000 campaign − ₹1,000 base loss = ₹6,425`. Same thing per pen: `(₹5.397 − ₹5.14) × 25,000 = ₹0.257 × 25,000`.
+
+Before quoting, the professor wanted qualitative checks:
+
+- **Competitors' prices** — don't become uncompetitive or sell needlessly cheap.
+- **Existing customers** (schools, offices) may see the same pen sold cheaper and come back to **renegotiate**.
+- **Differentiation** — how is this order kept separate from regular sales?
+- **Long term vs short term** — bleeding the market has long-run effects.
+
+The conclusion: the **floor tells you what you must recover**; how far above it to price depends on the market, current deals and long-term effects. Scenario 4 was left as practice. CVP is a simple but powerful tool for unit economics, floors and special orders, and **contribution** is the number to keep returning to.
+
+### 5. The Goa ice cream parlour: Frank's problem
+
+Frank Duza (spelling as transcribed), a successful professional, starts an ice cream parlour in a small Goa town. He buys ice cream and sells it in **50 g, 100 g, 250 g, 500 g and 1 kg** packs, to kids and families.
+
+- After a month and paying overheads, Frank feels **no money is left** for him.
+- His friend **Banerjee**, an accountant, says Frank doesn't understand costing and offers **activity-based costing**.
+- Banerjee's suggested prices for the small packs worry Frank.
+
+The class spotted two things: Frank is the cashier and **takes money out without recording it**, and Banerjee's income statement actually shows a **profit**. Three questions frame the case: which product to drop or rethink, whether to change prices, and how to reach a target of about 2,000 (currency and period unclear in the transcript).
+
+**Why the 50 g cone matters:** kids buy the small cone; their parents then look at bigger packs and may buy a family pack. It is a **crowd-puller** that creates footfall and cross-selling. Keep that in mind — it decides the ending.
+
+### 6. Frank's costing: spread overhead by weight
+
+Frank's pre-opening estimates: ice cream **₹12 per kg**; operating costs (cashier salary, counter-boy salary, rent, electricity, miscellaneous) of **₹1,960 a month**; expected volume **3,000 kg**. These operating costs are fixed — rent is paid whether or not ice cream sells.
+
+He spreads them by weight: `₹1,960 ÷ 3,000 kg = ₹0.6533 per kg`. The professor calls this "peanut butter" costing — spread evenly, no cause and effect.
+
+**50 g cone under Frank's method:**
+
+- Ice cream: `0.05 kg × ₹12 = ₹0.600`
+- Operating cost: `0.05 × ₹0.6533 = ₹0.033`
+- Container: `₹0.075`
+- **Total cost: ₹0.708.** Add 10% (to cover melting loss and some profit): `₹0.778`, rounded up to **₹0.80**.
+
+Frank's prices are close to competitors'. Prices for the other sizes were garbled in the transcript, so they are not reproduced.
+
+### 7. April actuals and Banerjee's ABC
+
+Banerjee collects the data Frank never kept. Frank buys **2,100 kg** and sells **2,000 kg**; the extra 100 kg is the **5% melting loss** (`2,000 × 1.05 = 2,100`).
+
+| Size | Pieces | Orders | Kg sold |
+|---|---:|---:|---:|
+| 50 g | 4,687 | 3,640 | about 234 |
+| 100 g | 3,130 | 2,200 | about 313 |
+| 250 g | about 1,640 | 720 | about 410 |
+| 500 g | about 1,000 | 340 | about 500 |
+| 1 kg | 543 | unclear | 543 |
+
+(The 250 g and 500 g pieces are garbled and back-filled from the kg totals.)
+
+Banerjee changes two drivers, because some work depends on **activity**, not ice cream weight — a 50 g order takes about as long at the counter as a 1 kg order:
+
+| Cost | Frank | Banerjee |
 |---|---|---|
-| Cashier salary | by kg | by **number of orders** |
-| Counter-boy salary | by kg | by **pieces sold** |
-| Rent, electricity | by kg | by kg |
-| 50 g cone full cost | ₹0.708 | ₹0.805 |
-| 50 g price (cost + 10%, rounded) | ₹0.80 | ₹0.90 |
-| **Verdict on 50 g** | Best earner | Loss-maker |
+| Cashier salary | weight | **number of orders** |
+| Counter-boy salary | weight | **number of pieces** |
+| Rent, electricity, misc. | weight | weight |
 
-**Why ABC hits the 50 g cone so hard:** it's a small share of the ice cream but a big share of the work.
+Now look at the 50 g cone's share: only `234 ÷ 2,000 = 11.7%` of kilograms, but **more than 50% of orders** and about **42.6%** of pieces (4,687 of about 11,000). So ABC loads it with far more overhead. Banerjee's total operating pool for April is **₹1,980**.
 
-```mermaid
-xychart-beta
-  title "50 g cone's share of April activity (%)"
-  x-axis ["Share of kg sold", "Share of pieces", "Share of orders (over 50%)"]
-  y-axis "Percent" 0 --> 60
-  bar [11.7, 42.6, 50]
-```
+Banerjee's 50 g cost: about **₹0.805** (implied operating cost `₹0.805 − ₹0.60 − ₹0.075 = ₹0.130`, about four times Frank's ₹0.033 — derived). With 10% markup: `₹0.8855`, rounded to **₹0.90**. A student read that Banerjee also suggests raising the 100 g price and cutting the 1 kg price (amounts not confirmed).
 
-### Should Frank drop the 50 g cone? No.
+**Koshik's objection:** ABC uses last month's order counts, and future counts will differ (true of any driver; handled in later control classes). And for a cheap cone a small overhead difference is a big share of price, while for a large pack it hardly matters — so **the costing method matters most for small packs**.
 
-```mermaid
-flowchart LR
-  D{"Drop the<br/>50 g cone?"} --> S["Save variable cost<br/>₹0.705 per cone"]
-  D --> L["Lose revenue<br/>₹0.80 per cone"]
-  D --> K["Fixed costs<br/>stay the same"]
-  S --> R["Net: lose ₹0.095 per cone<br/>≈ ₹445 a month ❌"]
-  L --> R
-```
+**Banerjee's income statement:** ice cream `2,100 × ₹12 = ₹25,200`; operating expenses ₹1,980; **profit before tax ₹946**, after tax **₹568** (`₹946 × 0.6 = ₹567.6`, implying 40% tax — derived). Frank *is* profitable; the cash just leaves without records.
 
-Plus it's the **crowd-puller**: kids come for cones, parents buy family packs.
+### 8. Two methods, opposite verdicts
 
-**April reconciliation:** total contribution ₹2,926 − fixed cost ₹1,980 = **₹946 profit before tax** (₹568 after tax).
+Put both on a **per-kg** basis — you can't compare a 50 g cone with a 1 kg pack per unit; 1 kg = 20 cones. Under Frank's method the 50 g cone has the **highest profit per kg**. Under Banerjee's ABC it is **not profitable**. The rankings are diagonally opposite, and Banerjee says drop or reprice it.
 
-### Key rules
+Frank resists raising the price: competitors (two parlours and street vendors) may not follow; kids notice five or ten paise; and losing the cone can lose the families who buy the big packs.
 
-- **Compare sizes per kg**, not per unit (1 kg = 20 cones of 50 g).
-- **Short run floor = variable cost.** **Long run** = recover full cost.
-- A product with positive contribution helps pay fixed cost — think hard before dropping it.
-- Costing method matters most for **small, cheap packs**.
+### 9. Should Frank drop the 50 g cone? Use contribution
 
-**Memory hook:** *Floor is variable cost plus the extras; contribution decides whether to drop.*
+Ask what actually changes if the cone disappears:
+
+- **Saved:** its variable cost — ice cream with 5% melting (`₹0.60 × 1.05 = ₹0.63`) plus container ₹0.075 = **₹0.705**.
+- **Lost:** its revenue, **₹0.80**.
+- **Unchanged:** rent, electricity and salaries. Fixed costs don't vanish when a product does.
+
+So each cone dropped loses `₹0.80 − ₹0.705 = ₹0.095` of **contribution**. Per kg: `₹0.095 × 20 = ₹1.90`. For April: `4,687 × ₹0.095 ≈ ₹445` (or `234 kg × ₹1.90`). The lecture's "₹445 out of ₹2,926".
+
+Every size has a positive contribution (per the lecture; other sizes' variable costs weren't legible), and the 50 g cone has the **highest contribution per kg**. Dropping it would cut profit by about ₹445 a month.
+
+**Reconciliation:** total contribution **₹2,926** − operating cost ₹1,980 = **₹946**, matching Banerjee's profit before tax. Taking Frank's own ₹462 cashier salary out of fixed cost (he already takes that money) leaves **₹1,518** of fixed cost, and `₹2,926 − ₹1,518 = ₹1,408`. (Identifying ₹462 as Frank's pay is an inference checked against these totals.)
+
+### 10. The pricing lesson: short run vs long run
+
+Frank and Banerjee both asked whether prices recover **all** costs — a **long-run** question. First ask the **short-run** one: does each product at least recover its **variable cost**? Any money above it helps pay fixed cost, so think hard before dropping a positive-contribution product.
+
+That closes the loop with the floor price: in the short run the floor is **variable cost**; in the long run prices must move towards **full cost**. If a competitor prices below even variable cost, find out what it is doing.
+
+### How it connects
+
+[Session 6](session-06.md) built contribution and break-even for one product; here the same logic sets a special-order floor and rescues the 50 g cone. [Session 8](session-08.md) keeps the parlour, but thinks at the **product-mix** level: price floors for the 50 g cone, a weighted break-even, and pricing strategy.
+
+### If you remember only five things
+
+1. Special order: price from incremental cost only — `₹4.98 − ₹0.48 + ₹0.12 = ₹4.62`, plus ₹13,000 ÷ 25,000 = ₹0.52, so floor **₹5.14**. Don't re-add the ₹152,000.
+2. The floor is a minimum, not the quote — check competitors, existing customers, differentiation and long-term effects.
+3. Frank spreads overhead by weight; Banerjee's ABC uses orders and pieces, which dumps overhead on the 50 g cone and flips the rankings.
+4. Dropping the 50 g cone loses ₹0.095 per cone (₹1.90 per kg, about ₹445 in April) because fixed costs stay.
+5. Short run: recover variable cost. Long run: recover full cost.
+
+**Memory hook:** *"Floor is variable plus the extras; contribution decides whether to drop."*
 
 *Full notes start below.* ↓
 

@@ -7,6 +7,89 @@ sidebar_position: 5
 
 **Date:** 5 November 2026
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Design focus groups deliberately — size for breadth versus depth, composition for relevance and comfort, prompts that spark discussion. And when people cannot tell you what they do, watch them: observation shows actions, ethnography shows what they mean.
+:::
+
+### The story of this class
+
+People adapt to an inconvenience until they stop noticing it. Ask what they want improved and you get little. Watch them hand-wash clothes, shave or hunt for a product, and the hidden constraint appears.
+
+The class first finished focus-group design and stress-tested it on a quick-commerce discussion guide. It then compared interviews with FGDs and moved from asking to watching: observation, ethnography and netnography, with their biases and ethics.
+
+### 1. Group size: breadth versus depth
+
+The textbook rule is **8–12 participants**, but the lecturer warned it is not universal. Smaller groups give **depth** — more time to probe each contribution. Larger, still manageable groups give **breadth** and divergent ideas. Choose by the insight needed, not by whether the decision is due tomorrow or next year. A big group with silent members can yield less than a small, lively one.
+
+### 2. Composition and screening
+
+| Composition | Plus | Risk |
+|---|---|---|
+| Homogeneous | Comfort, shared language, depth | Repetition, little challenge |
+| Heterogeneous | Contrasts, new perspectives | Power gaps, silencing |
+
+Give participants common ground in **relevant product experience or knowledge**; choose other differences by the research question. Examples: parents with different views can discuss schooling together, but workplace harassment may need separate groups, and smokers and non-smokers may need separate groups to discuss quitting candidly. Mixing very different status or age can silence people. **Screen first** for relevant experience; random attendance is not good qualitative sampling.
+
+### 3. Quick-commerce workshop: prompts that start discussion
+
+Users buy monthly groceries at local shops or larger retailers, using quick-commerce apps only for top-ups. Aim: understand barriers to shifting the bigger basket.
+
+- **Factual questions do not spark talk.** "Who makes the final decision at home?" gets a few words; "How does your household decide where to buy monthly groceries?" opens discussion.
+- **Screen for the behaviour you study** — recruit people who actually mix offline and quick commerce.
+- **Avoid double-barrelled questions.** Asking the share spent online *and* what would raise it means people answer different halves.
+- **Use a funnel:** routines → channel choice → barriers → what could change → reflections. Do not assume price is decisive.
+- **Do not turn silence into serial interviews.** Rephrase or use an easier prompt; going person by person kills interaction.
+
+### 4. Interview or FGD?
+
+Prefer **interviews** for personal meaning, sensitive topics (health, hair loss, finances), complex step-by-step decisions or one person's journey. Prefer **FGDs** for group norms, brainstorming and contrasting views. FGDs can inform a later interview guide, but are not automatically easier.
+
+### 5. Observation: study what people do
+
+**Observation** is a systematic record of behaviour, objects or events instead of relying on answers. It helps because intended and actual behaviour differ, routines are forgotten and people stop noticing problems they have adapted to. Settings range from real and simulated stores to online interaction.
+
+Class illustrations (lecture accounts; figures unverified):
+
+- **Tide:** hand-washing makes detergent gentleness on hands matter.
+- **Biscuits:** they must work when dipped in tea.
+- **Gillette Guard:** with limited water and infrequent shaving, easy rinsing and safer handling matter.
+
+Logic: observe the routine → spot the unspoken constraint → turn it into a design requirement → test it.
+
+**Limits:** an action does not reveal its motive. Watch for **reactivity** (people behave differently when watched), interpretation bias, selective attention, an unusual day and privacy. Observation cuts some response biases while keeping or adding others.
+
+### 6. Ethnography: immersion adds meaning
+
+**Ethnography**, from anthropology, means spending time in people's own setting — participant observation — to understand **lived experience** in its social and cultural context. Unlike observation from a distance, it builds familiarity and links actions to routines and culture. It may also use interviews, so the line is not absolute. Immersion makes people act more naturally, **reducing** — not removing — the observer effect. **Field notes** should separate what happened from what you think it means.
+
+Examples: **Harley-Davidson** researchers joined riders and found identity, freedom and camaraderie beyond specifications. **Intel**, a business-to-business supplier, studied how people use technology, including in cars, to find opportunities for partners.
+
+Stop when new visits add nothing substantive — like saturation, with no fixed number. Bias enters at **selection** (whom you follow), **observation** (what you notice) and **interpretation** (how you explain it). Keep empathy plus analytic distance, and do not treat cover stories as a licence for covert observation.
+
+### 7. Netnography
+
+**Netnography** applies ethnography to online communities and forums. It is more than downloading text — you interpret community norms and relationships. Public availability does not remove privacy obligations.
+
+### How it connects
+
+Session 3 covered running interviews and moderating FGDs; this session completes FGD design and shifts from asking people to observing them.
+
+### If you remember only five things
+
+1. FGD size trades breadth against depth; 8–12 is a rule of thumb.
+2. Compose groups for relevant shared experience, comfort and useful diversity — and screen first.
+3. Good prompts are open, single-barrelled and funnel-ordered, never person-by-person.
+4. Observation reveals actual behaviour and hidden constraints, but not motives.
+5. Ethnography adds context through immersion; bias enters at selection, observation and interpretation.
+
+**Memory hook:** *Ask the group, watch the person, live with the culture.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: the customer never mentioned the inconvenience
 
 People often adapt to a routine until its inconvenience becomes invisible to them. Asking what they want improved may produce little. Watching how they wash clothes, use a razor or search for a product can reveal constraints that a direct answer misses.

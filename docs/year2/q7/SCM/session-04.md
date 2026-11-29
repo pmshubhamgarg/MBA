@@ -7,68 +7,108 @@ title: "Session 4: The Overhead Trap and Midwest's Cost-to-Serve"
 
 *The sales line is growing, the company is losing money, and the obvious response is to cut staff. But what if the real problem is the work that every order quietly creates?*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-Revenue up, profit down? Don't slash the biggest overhead line — find the **work (activities)** that creates it. Spreading overhead evenly ("peanut butter") hides which orders are expensive. **ABC: resource → process → rate → order.**
+:::tip[In one line]
+When revenue rises but profit falls, don't just cut the biggest overhead line — find the **work (activities)** that creates it and which orders use that work. Spreading overhead evenly hides expensive-to-serve orders; **activity-based costing (ABC)** charges each order for what it actually consumes.
 :::
 
-### 1. Peanut-butter costing leads to wrong decisions
+### The story of this class
 
-```mermaid
-flowchart LR
-  PB["Spread overhead evenly<br/>🥜 peanut butter"] --> H["Costly-to-serve item<br/>looks cheap"] --> U["Underpriced →<br/>sells more, loses more"]
-  PB --> L["Cheap-to-serve item<br/>looks costly"] --> O["Overpriced →<br/>loses good business"]
-```
+**Midwest Office Products** buys office supplies, stores them and sells them to institutions, earning the spread between purchase cost and price. To compete, it added electronic ordering, delivery to the customer's desk, and credit. Revenue went up. The company made a loss.
 
-This is **cross-subsidisation**: the cheap item pays for the expensive one.
+The tempting response is to scan the income statement, find a big overhead number and cut it. This class asked a better question: **what activities produced that number, and which orders consumed them?** The argument built from a ColorScope recap, through the "peanut butter" problem and why quick cuts fail, to Midwest's processes and the first ABC rate. *(Source note: the transcript's "$154" warehouse rate is corrected to **$54**, matching the inputs and the next session.)*
 
-### 2. The quick-fix trap
+### 1. What ColorScope already taught us
 
-```mermaid
-flowchart LR
-  A["Cut staff or outsource"] --> B["But the work<br/>still exists"]
-  B --> C["More coordination<br/>Weaker core skills<br/>Neglected technology<br/>Low morale"]
-  C --> D["Costs come back 🔁"]
-```
+ColorScope used two-stage allocation: **resources → departments**, then **departments → jobs** using labour hours. The job was the cost object.
 
-**Why managers still do it:** next-quarter pressure, short tenure, copying competitors, missing process data.
-Outsourcing isn't always wrong — ask: *what work disappears, what moves, what new work is created?*
+The payoff was making rework visible: roughly **$27,000–$28,000 of rework** against roughly **$15,000–$16,000 of profit** (rounded recap figures). Neither customer changes nor in-house mistakes were consistently charged, so the firm absorbed them — raising pricing and earlier-checking questions. **Lesson:** a cost model should help redesign work, not just produce a fancier spreadsheet.
 
-### 3. Midwest — follow the order, not the product
+### 2. Peanut butter costing — the dinner-bill problem
 
-Midwest buys, stores and delivers office supplies at a **22% markup on cost**. New services (EDI ordering, desk delivery, credit) → revenue up, but a loss.
+A group eats out; some order cocktails, others eat lightly. Splitting equally is easy but describes nobody's consumption. **Peanut butter costing** is the same: spreading overhead evenly, like a uniform layer on bread, ignoring that products or orders use resources differently. Equal splitting isn't always wrong; it fails when the work really differs (rent split equally across departments ignores who occupies more space). The test is: **does this basis explain why the resource is used?**
 
-```mermaid
-flowchart LR
-  O["📦 One order"] --> W["Warehouse<br/>per carton"]
-  W --> E{"Order entry"}
-  E --> M["Manual"]
-  E --> EDI["Electronic - EDI"]
-  M --> S{"Shipping"}
-  EDI --> S
-  S --> CF["Commercial carrier"]
-  S --> DD["Desktop delivery<br/>own trucks"]
-```
+The danger is **cross-subsidisation** — cheap items paying for expensive ones:
 
-Cost object = **the order**. Same products, very different service effort.
+| Really is | Looks like under averaging | Result |
+|---|---|---|
+| Expensive to serve | Cheap | Underpriced — sales grow, losses grow |
+| Cheap to serve | Expensive | Overpriced — good business lost |
 
-### 4. ABC in four steps
+The friend who keeps paying for others' cocktails stops coming; a firm may likewise drop good business that its costing made look bad. **Exam tip:** don't just name "peanut butter costing" — explain the chain from bad base → wrong cost → wrong price or product decision.
 
-| Step | What you do |
+### 3. The quick-fix trap — overhead is not just a number
+
+The two usual quick fixes are **downsizing** and **outsourcing**. Neither is wrong in itself. The fallacy is assuming that cutting people, or moving work outside, removes the underlying work.
+
+Why do managers still reach for them? Next-quarter pressure (cuts show savings faster), short tenure (consequences arrive after they've moved on), imitating competitors, confirmation bias, missing process data, and the difficulty of asking for investment in a downturn.
+
+The core contrast: **immediate visible savings vs sustained improvement**.
+
+A student's example: coordinating with another vendor needed extra staff, but that work wasn't billed or in scope. The salary was visible; the activity wasn't. Remove the people but not the coordination need, and you just move the burden or break execution — hence the resource-to-activity map.
+
+### 4. Spillovers — how cut costs come back
+
+In the reading, outsourcing and consolidation didn't eliminate the activities, so some costs returned. *(The example's name is garbled in the transcript; the lesson is what matters.)* Check four things:
+
+1. **Coordination and maintenance remain** — more vendors can mean more interfaces.
+2. **Core capabilities may weaken.**
+3. **Technology reinvestment may be neglected** while managers administer outsourced work.
+4. **Morale may fall** in the organisation that remains.
+
+**Resources removed ≠ activities eliminated.** Ask: what work disappears, what moves, and what new work is created?
+
+But this isn't "never outsource the core". Class successes included outsourcing non-core assembly, handing maintenance to partners to focus on newer technology, removing genuine duplication after a merger, and outsourcing front-end work an organisation couldn't hire for. **"Core vs non-core" is a question to investigate, not an automatic rule.**
+
+### 5. Midwest — follow the order
+
+Midwest's model is **buy → store → deliver**, priced at a **22% basic markup** on cost, higher for desktop delivery. But a percentage of merchandise cost may bear little relation to the effort of serving an order.
+
+Exhibit 1 is the aggregated income statement; Exhibit 2 gives five representative orders. The common-size statement uses **cost of items purchased** as the base, not sales. **Trap:** a markup on cost and a margin on selling price use different denominators, so they are not the same percentage.
+
+Three processes drive cost, with service variety in two of them:
+
+| Process | Variety |
 |---|---|
-| 1 | Find each process's resource cost |
-| 2 | Find its practical capacity (cartons, hours) |
-| 3 | **Rate = cost ÷ capacity** |
-| 4 | Charge each order **rate × what it used** |
+| Receive and store (warehouse) | Cartons treated as similar |
+| Enter orders | Manual entry vs electronic ordering (still needs validation) |
+| Ship | Commercial carrier vs desktop delivery with Midwest's own drivers and trucks |
 
-### 5. Worked: warehouse rate
+So the cost object is **the order** — not the company, not the product category. Two orders of the same products can need very different service.
 
-**($2,570,000 − $250,000 driver pay + $2,000,000) ÷ 80,000 cartons = $54 per carton**
+### 6. ABC in four steps
 
-Driver pay is removed because it belongs to delivery — otherwise it's counted twice.
+1. Assign resource costs to each **process**.
+2. Find each process's **practical capacity** (how much work it can handle).
+3. **Rate = process cost ÷ practical capacity.**
+4. Charge each order **rate × activity it consumed**.
 
-⚠️ **Markup on cost ≠ margin on price** — different denominators.
+Match the unit to the work: cartons for warehouse handling, time where effort varies with time. **Habit:** state the pool, driver, rate and units before multiplying.
+
+### 7. Worked: the warehouse rate
+
+The income statement lumps warehouse staff with truck drivers. Drivers belong to delivery, so take them out:
+
+- Warehouse personnel: $2,570,000 − $250,000 drivers = **$2,320,000**
+- Add other warehouse expenses: $2,320,000 + $2,000,000 = **$4,320,000**
+- Divide by capacity: $4,320,000 ÷ 80,000 cartons = **$54 per carton**
+
+A 10-carton order → 10 × $54 = **$540**. Cartons work because the case assumes similar handling and turnover. **Trap:** leaving driver pay here *and* charging it in desktop delivery counts it twice.
+
+From Q&A: charging Salesforce licences from central IT to the units using them creates accountability, but moving cost isn't itself a saving.
+
+### How it connects
+
+Sessions 2–3 used two-stage allocation for ColorScope's jobs; this session generalises it into ABC with the order as cost object. Session 5 completes the order-entry and delivery rates and tests whether desktop delivery's extra markup covers its real cost.
+
+### If you remember only five things
+
+1. Revenue up, profit down? Look for costly service activities, not a line to cut.
+2. Peanut butter costing → cross-subsidisation → underpriced costly orders and overpriced cheap ones.
+3. Cutting resources doesn't eliminate the activities; check coordination, capability, technology and morale.
+4. ABC: process cost → practical capacity → rate → order's consumption.
+5. Warehouse: ($2,570,000 − $250,000 + $2,000,000) ÷ 80,000 = $54 per carton; drivers excluded to avoid double counting.
 
 **Memory hook:** *Don't cut the number; understand the work.*
 

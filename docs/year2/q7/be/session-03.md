@@ -9,6 +9,123 @@ title: "Session 3: Trolleys, Factories and the Maths of Morality — Utilitarian
 
 ---
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+**Utilitarianism** judges a decision by its consequences — add up benefits and harms for *everyone affected* and pick the best net result — and it dominates business thinking, but it struggles to protect **individual rights** and forces a **price on things like human life**.
+:::
+
+### The story of this class
+
+After a recap of Haidt and Kohlberg, the course moved from *how we reason* about morality to *what principles we should use* to decide well. The professor opened with the famous **trolley problem**. Most students would steer a runaway trolley to kill one person instead of five. But when the only way to save the five was to **push a large man** onto the track, most refused — even though the outcome was identical. That gap revealed two styles of moral thinking: one based on **consequences** and one based on **rights, duties and intention**.
+
+The rest of the class put the consequences style to work. A factory-closure case showed the utilitarian procedure. Then the Roman Colosseum, Philip Morris and the Ford Pinto showed where it breaks. Finally, Bentham's simple version was compared with Mill's attempted repairs.
+
+### 1. Recap — what carried over from Sessions 1–2
+
+- **Haidt:** we often decide by intuition, then reason to justify. Intuition is shaped by experience and distorted by the four biases (conflict of interest, implicit bias, over-claiming credit, in-group favouritism). Fixes: **pause**, make space for reasoning, make intuition less error-prone (data, broader and better-shaped environments), and **invite friction**.
+- **Kohlberg:** identify the other person's stage, speak its language, nudge them up one level.
+- **New nuance from student questions:** people can **regress**, especially when self-interest is involved. Prejudiced people often dress a **low-stage motive (self-interest) in high-stage language** like rights or social contract — spot the real stage. Arguments one level up are quite effective. Skipping stages is possible.
+
+The professor's reminder: knowing this isn't enough — applying it takes practice and skill.
+
+### 2. The trolley problem — two ways of reasoning
+
+| Version | What most students did | Why |
+|---|---|---|
+| You are the **driver** | Steer to the side track | Five saved, one lost — minimise harm |
+| You are a **bystander** with a lever | Pull the lever | Same logic; the five are innocent too |
+| **Push a large man** to stop the trolley | Refuse | You'd be physically involved in killing; you're **using a person** as a tool, not redirecting a threat |
+
+One student first refused to steer, calling it a conscious act of killing. The professor pressed: **deciding not to act is also a choice.** The student came round.
+
+The professor named the two styles:
+- **Consequences / outcomes** → **utilitarian** thinking ("five versus one").
+- **Rights, duties, principles, intention** → previewed today, covered next class as deontology ("don't kill an innocent", "people can't be used merely as a means").
+
+**Three key terms:**
+- **Moral reflection** — moving back and forth between the world of action (the actual case) and the world of principles (consequences, rights, duties). It works best as a public activity; at minimum, talk to yourself.
+- **Ethical dilemma** — **right versus right**, not right versus wrong. Saving five lives versus protecting one person's rights.
+- **Dirty hands** — whichever way you choose, you sacrifice something of real moral value, so your hands get dirty. The professor quoted management scholar **Chester Barnard**: the struggle to maintain cooperation "should as surely destroy some men morally as battle destroys them physically". Managing people has a **moral cost**.
+
+**"But real life gives no time to reflect!"** True — in emergencies you go with your gut. But you can **train your gut**: reason whenever you have time, it becomes habit, and your intuition improves.
+
+### 3. Utilitarianism at work — the factory closure
+
+**Case:** closing one factory cuts **500 jobs** but saves **4,000 jobs** elsewhere and keeps the company viable. Nearly everyone said close it (with dignity, notice, severance, relocation) because it reduces overall harm. One student objected: the 4,000 saved is only a **probability**, while the 500 losses are **certain** — a fair point about certainty of outcomes.
+
+**Utilitarianism** = decide by consequences. The guiding principle: **the greatest happiness for the greatest number.** **Utility** means pleasure and happiness; **disutility** means pain and suffering. In principle, everything is converted to a common currency — **money**.
+
+The five-step procedure:
+
+1. **List the alternatives** (close / keep open).
+2. **Identify everyone affected** — here, the 500, the 4,000, and the organisation.
+3. **Estimate benefits and harms** of each option for each party.
+4. **Aggregate** into a net figure per option.
+5. **Choose** the option with the greatest net benefit.
+
+**Worked example (the professor's hypothetical numbers):** the 500 employees suffer pain worth about ₹5 lakh; the organisation gains about ₹25 lakh. Net = 25 − 5 = **₹20 lakh gain**, so the theory says close.
+
+**The classic trap:** "what's good for the organisation" is **not** utilitarianism. That's self-interest with no larger principle. **Everyone affected counts.**
+
+**Second nuance:** *whether* to close and *how* to support the 500 afterwards are **two separate decisions** — and both use consequence logic. Planning severance isn't a switch to duty-based ethics.
+
+**Why business loves it:** valuing everyone's pain in money is hard, so it's more a **framework for reasoning** than a precise calculator. But firms already quantify costs and gains, so utilitarian logic is applied far more in business than any alternative.
+
+### 4. Problem A — it can trample individual rights (the Colosseum)
+
+In ancient Rome, Christians were thrown to lions to entertain thousands. Taken as a one-off and run strictly through the framework: thousands of happy spectators versus the pain of five. The professor's conclusion: the framework says **let the five die** — and that exposes the problem. **What about their rights?**
+
+"Greatest number" **privileges the majority**. Minorities and individuals have **no built-in protection**. Students raised side arguments ("the rules allowed it", "they were criminals"), but these were treated as separate arguments — a bad rule can't justify what's done under it. Students also noted the model needs **weights**: how do you score a moment of fun against a death?
+
+### 5. Problem B — a price on everything (Philip Morris and Ford Pinto)
+
+**Philip Morris, Czech Republic (1990s).** The government considered a tobacco tax. Philip Morris published a cost-benefit study saying the tax would *hurt* state finances: less smoking → people live longer → more pension and healthcare spending. It was widely **ridiculed**. It treated a longer life as a **cost**, ignored the healthcare costs of smoking illness, and came from a party with a **vested interest** choosing the numbers.
+
+**Ford Pinto (1970s, USA).** A rear-end collision could make the gas tank explode. Ford knew, and ran the numbers (figures as quoted by the professor from memory — verify against slides):
+
+| Option | Ford's estimate |
+|---|---|
+| **Recall and fix** | About USD 11 per car → roughly **USD 137 million** |
+| **Do nothing** | About 180 deaths × USD 200,000 each, plus burn injuries and vehicle costs → roughly **USD 50 million** |
+
+Since about USD 50 million is less than USD 137 million, Ford chose not to fix. Many died (the professor said roughly 500) and a court imposed a fine.
+
+**The trap:** students said "the maths was wrong — count 500 deaths and the fix pays off" or "USD 11 is cheap, market it". The professor's point: even if the maths checks out, is this a **maths problem or an ethical one**? Are some things **too precious to be counted** this way? He added a provocation: life insurance was once seen as immoral for pricing a life, until insurers changed that perception.
+
+**Exam move:** whenever a firm runs a cost-benefit analysis on safety or lives, name the utilitarian logic, then name **both** problems — rights and common currency.
+
+### 6. Bentham vs Mill — the attempted repair
+
+| | **Jeremy Bentham** | **John Stuart Mill** |
+|---|---|---|
+| Role | Gave the modern version: greatest happiness for the greatest number | Tried to fix its problems |
+| Pleasure | All pleasure counts the same — **only quantity** | **Quality matters** — higher vs lower pleasures (music is higher; watching someone killed is lower) |
+| Time | Mostly the immediate sum | The **long run** — what society results if we keep doing this? |
+| Appeal | **Simple**, nearly objective | More refined, but **more complicated** |
+
+**Who decides what's "higher"?** Mill: ask someone who has **experienced both**. Students pushed back: the Colosseum crowd would call watching "higher", so you're back to majority opinion, and preferences differ. The professor admitted this "creates its own set of problems". Whether Mill's fix works is an **open question** — and it costs the theory its simplicity.
+
+**Related open questions:** who decides what counts as happiness? The professor's practical answer: trust the people who will actually face the situation. And the slum-clearance case — residents say "leave us alone", the government thinks new housing will make them happier — raises paternalism, which he linked to "white man's burden" logic.
+
+### How it connects
+
+Sessions 1–2 described how we actually judge. This session began the prescriptive part with **consequence-based** ethics. Next class covers the **rights/duties (principles-based)** approach plus one more framework, and takes up the persuasion-versus-manipulation question. Quiz note: each quiz covers only the preceding session (this quiz: Session 2; about 10 questions, about 12 minutes).
+
+### If you remember only five things
+
+1. **Ethical dilemma = right versus right**; choosing means **dirty hands**. Moral reflection moves between the case and principles.
+2. Trolley: same outcome, but pushing the man feels wrong — that's the gap between **consequences** and **rights, duties and intention**.
+3. Utilitarian steps: **alternatives → affected parties → estimate → aggregate → choose**, and **everyone affected counts**, not just the firm.
+4. Two big objections: **individual rights** (Colosseum) and **common currency / pricing life** (Philip Morris, Ford Pinto).
+5. **Bentham = quantity only, simple; Mill = quality and long run, but who decides "higher"?**
+
+**Memory hook:** *A-A-E-A-C — Alternatives, Affected, Estimate, Aggregate, Choose — then attack it with Rights and Common currency.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must know (exam-critical):** The **utilitarian (consequentialist) decision procedure** — list alternatives → identify everyone affected → estimate benefits and harms → aggregate → pick the best net result; the principle **"greatest happiness for the greatest number"**; the **two core problems** (individual rights; a common currency of value); **ethical dilemma = right vs right** and **dirty hands**; **Bentham vs J.S. Mill**.
 

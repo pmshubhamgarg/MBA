@@ -7,6 +7,76 @@ sidebar_position: 4
 
 **Date:** 3 November 2026
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Finishing your question list is not the same as understanding the participant. Listen and probe for the reasons behind answers — and in a focus group, the moderator enables honest interaction rather than steering it.
+:::
+
+### The story of this class
+
+In a mock interview about an online weight-management service, the participant hinted at doubts about value and a wish for personal contact. The interviewer simply moved to the next question. Everything was asked; little was learned. (A teaching exercise, not evidence about real customers.)
+
+The class critiqued that interview — probing, preparation, safety — then used a focus-group video to study the moderator's role, the value of group interaction and the biases that creep in.
+
+### 1. Probing: an answer is a lead, not a conclusion
+
+The interview had good basics: a concise intro, open questions, permission to skip. But a guide is judged by whether answers serve the research objective. "I don't trust the online format" deserves follow-ups like "Tell me about an experience that made you feel that way" or "Which part of the process stopped you?" — exploring **events, meanings and obstacles** without offering a solution.
+
+Trap — **interviewing is not pitching.** Neutral clarification and exploration are fine; trying to convince the participant to enrol changes the task. Never argue away an uncomfortable finding.
+
+### 2. Depth beats number of questions
+
+Many rushed answers give little insight; fewer deep ones give more. Prepare full, short and very brief versions so time pressure does not kill depth. Mark must-ask questions, plan probes, know the product and practise. Use **silence** — people often add something after a pause. But probing stays respectful; no pressure after someone declines.
+
+### 3. Make it a safe space
+
+Get consent, choose a private quiet place, ask before recording, stay non-judgemental and put hard questions after rapport. Reduce **power distance** — the social gap between interviewer and participant — by dressing and behaving to fit the setting; a trained local interviewer can help. Ask for **lived experience**: "What happened next?" beats "What do people normally do?"
+
+### 4. What a focus group (FGD) is
+
+A **focus group discussion** is a moderated discussion whose evidence comes partly from **interaction between people**. It is not a questionnaire read aloud, a string of mini-interviews, a debate or a quiz. In the class video, participants pictured a concrete healthy family; mentions of shared meals, pets and neighbourhood life prompted others to add examples. It demonstrated moderation, not a theory of family health.
+
+### 5. The moderator's job
+
+Build comfort, make the task clear, open questions to the whole group, probe without taking over, watch for dominance or withdrawal, steer back when the talk drifts, and stay neutral. Do not cold-call a silent person; invite them gently, for example by acknowledging an earlier comment. A **co-moderator** takes notes and catches body language, though both can share a blind spot. Setup matters: informal space, seating where people see each other, ground rules, recording permission.
+
+### 6. Why groups reveal new things — and what distorts them
+
+**Snowballing** here means one comment sparking ideas and memories in others. Trap: it is not **snowball sampling**, where participants recruit more participants. But similarity does not always create safety; stigmatised topics may need private interviews.
+
+| Risk | What happens |
+|---|---|
+| Dominance | One voice drowns out others |
+| Social desirability | People say what sounds acceptable |
+| Groupthink / conformity | Apparent consensus hides disagreement |
+| Pressure to participate | People speak just to avoid looking uninformed |
+| Limited individual depth | No time for one person's full story |
+
+Reading the video's body language as exaggeration or discomfort is interpretation, not fact — a clue, not a lie detector. A neutral guide helps, but unplanned probes and approving nods can still bias answers. Safeguards **reduce** bias; they never eliminate it.
+
+### 7. Sensitive topics: third-person prompts and debriefing
+
+Asking about one's own prejudice invites denial. **Third-person prompts** ask about a comparable person instead — but such answers may reflect stereotypes or imagination, not the respondent's own behaviour. Explaining a withheld hypothesis afterwards (**debriefing**) helps, but does not justify every deception; consent, withdrawal and privacy still apply.
+
+### How it connects
+
+Session 2 built the semi-structured, funnel-shaped guide; this session shows how to use it live. Session 4 continues with focus-group size and composition, then moves to observation and ethnography.
+
+### If you remember only five things
+
+1. Covering the guide is not understanding — probe for experiences, meanings and obstacles.
+2. Interviewing is not pitching.
+3. Prepare must-asks and short versions; use silence; reduce power distance.
+4. An FGD's value is **interaction**; the moderator enables it, stays neutral and does not cold-call.
+5. Groups bring dominance, conformity and social desirability; safeguards reduce, never remove, bias.
+
+**Memory hook:** *Ask, pause, probe — and in a group, host the conversation, don't run a quiz.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: all the questions were asked, but little was learned
 
 In a classroom mock interview about an online weight-management service, the participant described uncertainty about value and a preference for personal contact. The interviewer moved quickly to the next prepared question. The guide was covered, but the reasons behind those concerns remained thin.

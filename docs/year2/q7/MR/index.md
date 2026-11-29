@@ -25,6 +25,10 @@ These original study notes cover **the eight supplied sessions**, from **29 Octo
 
 Each session includes a **Priority Map**, classroom-grounded explanations, exam takeaways, a recap and self-check answers.
 
+:::tip[Short on time?]
+Every session opens with a **⚡ TL;DR** — the whole class explained in plain English at about half the length.
+:::
+
 - **Must Know:** the main concepts and reasoning structures.
 - **Important:** comparisons, safeguards and supporting detail.
 - **Good to Know:** illustrations and practical context.

@@ -7,76 +7,131 @@ title: "Session 3: Colorscope — Costing Jobs, Exposing Rework and Choosing Bet
 
 *A job brings in 50,000 and still loses money. The answer is not automatically “drop the customer”: first discover where the job spends its time and what those hours represent.*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-Job 605 brings in **50,000** but costs **52,551** → loses **2,551**. Its rework alone costs **4,740**. Across the firm, rework and idle capacity add up to far more than the **15,200** profit. Cost numbers **show where to look** — they don't make the decision for you.
+:::tip[In one line]
+Cost Colorscope's jobs properly — resources into workstation pools, one rate per labour hour for each workstation, then charge each job for the hours it used — and the numbers expose what the 15,200 profit was hiding: loss-making jobs, rework and idle capacity. **Cost numbers tell you where to look; they don't choose the strategy.**
 :::
 
-### 1. The two-stage allocation map
+### The story of this class
 
-```mermaid
-flowchart LR
-  W["Wages + depreciation<br/>already traced"] --> P["5 workstation pools<br/>total 212,000"]
-  R["Rent 30,000<br/>÷ 15,000 sq ft = 2 per sq ft"] --> P
-  R --> IS["Idle space 13,000<br/>kept separate"]
-  O["Other expenses 20,000<br/>÷ 2,440 hrs ≈ 8.20 per hr"] --> P
-  P --> RT["Rate per labour hour<br/>for each workstation"]
-  RT --> J["Job cost =<br/>materials + Σ rate × job hours"]
-```
+Session 2 set up the problem and collected the inputs. This class followed the map **resources → workstations → jobs**. The cost object is a **job**, not the whole business and not a machine. Materials are traced to jobs directly; the remaining **225,000** of other costs must flow through the five workstations (job preparation, scanning, assembly, output, quality control) or be shown separately as idle space.
 
-- **Rent by floor space** — that's what rent actually pays for.
-- **Other expenses by labour hours** — labour-intensive firm, and the data already exists.
+The class built rates, found job 605 loses money, showed rework explains the loss, then scaled up to firm-wide "attention areas". It then pushed past "cut costs" to sensible actions for Andrew Cha, closing with a *Friends* dinner-bill scene.
 
-### 2. Each workstation has its own rate — don't use one average
+### 1. Stage one — fill the workstation pools
 
-```mermaid
-xychart-beta
-  title "Cost per labour hour by workstation"
-  x-axis ["Job prep", "Scanning", "Assembly", "Output", "Quality control"]
-  y-axis "Cost per hour" 0 --> 160
-  bar [73.82, 100.38, 72.25, 148.20, 86.32]
-```
+**Wages (125,000) and depreciation** are already traced — each workstation has its own machines. Two pools still need a basis.
 
-A job heavy on Output costs more than one with the same hours in Assembly.
+**Rent 30,000 — by floor space.** Labour hours and equal split were suggested, but floor space has the clearest link to what rent pays for.
 
-### 3. Job 605 in one line
+**Rate = 30,000 / 15,000 sq ft = 2 per sq ft.**
 
-**50,000 revenue − 13,000 materials − 39,551 workstation cost = −2,551 loss**
+| Space | Sq ft | Rent |
+|---|---:|---:|
+| Job prep / Scanning | 1,000 each | 2,000 each |
+| Assembly | 4,000 | 8,000 |
+| Output | 2,000 | 4,000 |
+| Quality control | 500 | 1,000 |
+| **Idle space** | **6,500** | **13,000** |
 
-| Rework inside that cost | Amount |
+Active 17,000 + idle 13,000 = 30,000. The key move: the denominator **includes idle space**, so unused premises show up as their own 13,000 instead of being hidden inside workstations.
+
+**Other expenses 20,000 — by labour hours.** This pool (utilities, cleaning, maintenance) has no breakdown; the firm is labour-intensive and already records hours, so: **20,000 / 2,440 hours ≈ 8.1967 per hour.** The spoken values were inconsistently rounded; this is the clean arithmetic. It's a practical proxy, not a claim that every item varies with hours.
+
+### 2. Stage two — one rate per workstation
+
+**Workstation rate = pool / workstation labour hours.** Then **job cost from a workstation = rate × job's hours there.**
+
+| Workstation | Hours available | Rate per hour |
+|---|---:|---:|
+| Job preparation | 160 | 73.82 |
+| Scanning | 640 | 100.38 |
+| Assembly | 1,280 | 72.25 |
+| Output | 200 | 148.20 |
+| Quality control | 160 | 86.32 |
+
+Pools total **212,000**; plus idle-space rent 13,000 = **225,000**.
+
+**Why five rates, not one average?** An hour of output (148.20) costs about twice an hour of assembly (72.25). Two jobs with the same total hours can cost very differently depending on *where* the hours go. "Total hours × average rate" throws that away.
+
+Keep two idle ideas apart: **idle floor space** sits outside the pools; **idle labour hours** stay inside the available hours and are valued later. *(Rates are the lecture's rounded figures, so recalculated totals can differ slightly.)*
+
+### 3. Job 605 — why 50,000 of revenue still loses money
+
+| Workstation | Hours | × Rate | Cost |
+|---|---:|---:|---:|
+| Job prep | 15 | 73.82 | 1,107.30 |
+| Scanning | 130 | 100.38 | 13,049.40 |
+| Assembly | 250 | 72.25 | 18,062.50 |
+| Output | 32 | 148.20 | 4,742.40 |
+| QC | 30 | 86.32 | 2,589.60 |
+| **Total** | **457** | | **39,551.20** |
+
+**Job cost = materials 13,000 + 39,551.20 = 52,551.20.**
+
+**Profit = 50,000 − 52,551.20 = −2,551.20.**
+
+Across the 12 jobs, **seven make money and five lose** — invisible in the firm's 15,200 total.
+
+### 4. Rework explains the loss
+
+Split rework by cause, valued at the same rates:
+
+- **Customer-requested changes:** 2, 5, 10, 2, 2 hours (21 total) = 1,841.08, plus 1,000 materials = **2,841.08**.
+- **Colorscope's own errors:** 1, 3, 4, 1, 1 hours (10 total) = 898.48, plus 1,000 materials = **1,898.48**.
+
+**Total rework = 4,739.56** — bigger than the 2,551.20 loss. Without it: −2,551.20 + 4,739.56 = **2,188.36 profit**.
+
+Two traps:
+
+- **Don't add rework twice.** It's a *breakdown* of the 52,551.20, not an extra charge.
+- **"Without rework it earns 2,188" is a diagnosis, not cash saved.** Much assigned cost is fixed or capacity-related; real savings depend on avoiding spending or using freed time productively.
+
+### 5. The firm-wide picture
+
+| Attention area | Approx. cost |
 |---|---:|
-| Customer-requested changes | 2,841 |
-| Colorscope's own errors | 1,898 |
-| **Total rework** | **4,740** (bigger than the loss!) |
+| Customer-initiated rework | 17,453 |
+| In-house-error rework | about 10,000 |
+| Idle labour | 21,840 |
+| Idle floor space | 13,000 |
+| *Firm profit, for comparison* | *15,200* |
 
-⚠️ Rework is a **breakdown** of the 52,551, not an extra charge.
-⚠️ "Without rework it earns 2,188" is a **diagnosis**, not guaranteed cash saved — much of the cost is fixed.
+Check the customer rework: 8,300 materials + (4 × 73.82) + (35 × 100.38) + (41 × 72.25) + (12 × 148.20) + (7 × 86.32) = **17,453.47**. *(The in-house total is garbled in the transcript; keep the lecture's "about 10,000".)*
 
-### 4. Hidden costs vs the firm's profit
+Idle labour: 43 + 28 + 128 + 37 + 13 = **249 hours**; 249 / 2,440 ≈ **10.2%**. Valued at the rates: (43 × 73.82) + (28 × 100.38) + (128 × 72.25) + (37 × 148.20) + (13 × 86.32) = 21,838.46 ≈ 21,840.
 
-```mermaid
-xychart-beta
-  title "What the 15,200 profit was hiding"
-  x-axis ["Customer rework", "In-house rework", "Idle labour", "Idle space", "Firm profit"]
-  y-axis "Amount" 0 --> 25000
-  bar [17453, 10000, 21840, 13000, 15200]
-```
+Is 10% idle bad? **Not automatically.** June is off-peak, and some slack is normal. Likewise, the 13,000 idle-space rent isn't recoverable unless the premises arrangement changes.
 
-7 jobs make money, 5 lose. Idle labour = 249 hrs ≈ **10%** — partly normal in off-peak June, so not all waste.
+### 6. What should Andrew Cha actually do?
 
-### 5. What Andrew Cha should do
+The instructor pushed beyond "reduce rework, cut cost":
 
-```mermaid
-flowchart LR
-  D["Diagnosis"] --> C["Customer changes<br/>→ understand why, talk first,<br/>set included revisions, charge beyond"]
-  D --> E["Internal errors<br/>→ move quality checks earlier"]
-  D --> I["Hourly pay rewards rework<br/>→ explain, train, reward quality"]
-  D --> S["Idle time<br/>→ training, win new customers"]
-  D --> T["Tech disruption<br/>→ invest and upgrade"]
-```
+1. **Understand customer rework first.** Pre-press output is the basis for the final print; wrong colours or prices hurt the customer, so some revisions are essential. Ask which customers change what, why, how often and at what stage.
+2. **Dialogue before pricing.** Relationships are Cha's key asset. Explain the cost of repeated changes, define included revisions, charge beyond that, or price jobs by revision needs.
+3. **Catch internal errors earlier.** Errors arise around assembly but are found later at QC. Move checks earlier — after scanning or assembly. That's workflow redesign, not "be more careful".
+4. **Fix incentives gently.** Hourly pay means more rework = more paid hours. Students suggested penalties or project-based pay; the instructor preferred starting softer: explain rework costs, investigate and train, reward quality, review salary structure. Don't present withholding pay as the recommendation.
+5. **Use slack well.** Training, helping busy stations and especially **winning new customers**.
+6. **Revisit technology.** A technology-driven competitive problem can't be solved by cost cutting alone.
 
-🍽️ **Dinner-bill lesson:** splitting equally is easy but ignores who ate what — allocation rules affect people's behaviour.
+### 7. The dinner bill — allocation is human
+
+In the *Friends* scene, friends with very different orders and budgets argue over splitting the bill equally. Equal is easy, but ignores who consumed what — and "who can afford more" is a different question from "who used more". The same tension arises when common costs hit managers' reported profits.
+
+From Q&A: more detail isn't always better — if a sophisticated method doesn't change the conclusion, a simpler one is fine.
+
+### How it connects
+
+Session 2 set up the map; this session ran it. Session 4 recaps this two-stage logic, names the "peanut butter" problem of averaging, and moves to activity-based costing in the Midwest case.
+
+### If you remember only five things
+
+1. Rent by floor space (2 per sq ft, idle space 13,000 kept separate); other costs by labour hours (about 8.20 per hour).
+2. Use a separate rate per workstation and multiply by each job's hours there.
+3. Job 605: 13,000 + 39,551.20 = 52,551.20 cost → loss of 2,551.20; rework of 4,739.56 sits inside that cost.
+4. Rework and idle capacity together far exceed the 15,200 profit — but allocated cost is not instantly avoidable cash.
+5. Actions: understand and discuss customer changes, check quality earlier, reward quality, use slack for selling, invest in technology.
 
 **Memory hook:** *Map → Rate → Job → Ask why.*
 

@@ -7,75 +7,124 @@ title: "Session 5: Midwest's ABC Rates, Order Profits and Service Menu"
 
 *Two customers buy $500 of office supplies. One leaves Midwest with a profit; the other buys a premium service and leaves it with a large loss. The merchandise is similar. The cost of serving the order is not.*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-Two orders, both **$500** of merchandise. EDI + commercial shipping + quick payment earns **+$40**. Manual entry + desk delivery + slow payment loses **−$253**. Gross margin misleads — **cost-to-serve** tells the truth.
+:::tip[In one line]
+Two orders with the same **$500** of merchandise end up worlds apart: one earns **+$40**, the other loses **−$253**. The product is not the difference. The **cost to serve** the order is — how it was entered, delivered and paid for.
 :::
 
-### 1. The rate card (remember "54 · 35 · 75")
+### The story of this class
 
-| Activity | Rate | How it's built |
+[Session 4](session-04.md) left Midwest with a puzzle: revenue up, profit not. Midwest had added electronic ordering (EDI) and desktop delivery to stand out, and desktop delivery carried a higher markup. On gross margin it looked like the star service. This class tests that.
+
+The tool is **order-level activity-based costing (ABC)**. The team asks warehouse staff, operators and drivers what they actually do, builds a rate for each activity, and charges each order only for what it uses. Two orders are costed side by side, and the "premium" one is a big loser. The class closes with fixes for Midwest and three honest limits of ABC.
+
+### 1. Every rate is built the same way
+
+The recipe has four steps:
+
+1. Find the cost of the resources (people, trucks, space).
+2. Find the practical capacity they supply (hours, cartons).
+3. Divide cost by capacity to get a **rate**.
+4. Multiply the rate by what the order actually consumes.
+
+**Warehouse recap:** `($2,570,000 − $250,000 + $2,000,000) ÷ 80,000 cartons = $54 per carton`. The $250,000 is taken out because it is driver pay, which belongs to desktop delivery, not the warehouse.
+
+The rule behind every rate: a **cost driver** (the measure you charge by) needs a cause-and-effect argument. A number that happens to be available is not automatically the right one.
+
+**Where the simple warehouse model breaks.** Real cartons differ in size, fragility, location and time on the shelf; "break-pack" work (opening a carton to send part of it) adds handling. A better model splits the warehouse into **storage space**, measured in cubic metres × days, and **handling labour time**. In an exam, name the failing assumption and propose a better driver.
+
+### 2. Order entry: one hourly rate, three activities
+
+Order entry costs **$840,000**. There are 16 operators × 1,500 hours = **24,000 hours**. So `$840,000 ÷ 24,000 = $35 per operator-hour`.
+
+Now convert each activity's time into cost:
+
+| Activity | Time | Cost |
 |---|---|---|
-| Warehouse | **$54 / carton** | $4.32M ÷ 80,000 cartons |
-| Order entry | **$35 / operator-hour** | $840,000 ÷ 24,000 hrs |
-| → Manual setup | $5.25 / order | 9 min = 0.15 hr |
-| → Manual line item | $2.625 / line | 4.5 min = 0.075 hr |
-| → EDI validation | $3.50 / order | 6 min = 0.10 hr |
-| Commercial shipping | **$6 / carton** | $450,000 ÷ 75,000 |
-| Desktop delivery | **$75 / driver-hour** | $450,000 ÷ 6,000 hrs |
-| Credit financing | 1% of price / month | Borrowed to fund receivables |
+| Set up a manual order | 9 min = 0.15 hr | $35 × 0.15 = **$5.25 per order** |
+| Enter one manual line item | 4.5 min = 0.075 hr | $35 × 0.075 = **$2.625 per line** |
+| Validate an EDI order | 6 min = 0.10 hr | $35 × 0.10 = **$3.50 per order** |
 
-⚠️ Minutes are not decimal hours: **9 min = 0.15 hr**, not 0.09.
+So a manual order costs `$5.25 + $2.625 × number of lines`. A ten-line manual order costs `$5.25 + 10 × $2.625 = $31.50`. An EDI order gets only the $3.50 validation charge.
 
-### 2. Order 1 vs Order 2
+**Two traps.** First, minutes are not decimal hours: 9 minutes is `9 ÷ 60 = 0.15` hours, not 0.09. Second, setup happens once per order but line entry happens once per line. Don't mix the denominators.
 
-| | Order 1 | Order 2 |
-|---|---|---|
-| Service | EDI + commercial, 1-month credit | Manual + 4-hr desk delivery, 4-month credit |
-| Gross margin | $110 | **$134** (looks better) |
-| Cost-to-serve | $69.60 | **$387.24** |
-| **Order result** | **+$40.40** | **−$253.24** |
+### 3. Shipping: cartons for commercial, time for desktop
 
-```mermaid
-pie showData
-  title "Where Order 2's $387 cost-to-serve goes"
-  "Desktop delivery (4 hrs × $75)" : 300
-  "Warehouse (1 carton)" : 54
-  "Credit financing (4 months)" : 25.36
-  "Manual order entry" : 7.88
-```
+**Commercial shipping** is an outside carrier: `$450,000 ÷ 75,000 cartons = $6 per carton`. The case assumes the carrier charges by carton. That is a simplification, not a universal freight rule.
 
-The desk-delivery price premium is only **$24**, but delivery costs **$300**.
+**Desktop delivery** uses Midwest's own drivers and trucks: $250,000 driver pay + $200,000 truck expenses = **$450,000**. Four drivers × 1,500 hours = 6,000 hours. So `$450,000 ÷ 6,000 = $75 per driver-hour`. (Same total as commercial shipping — pure coincidence.)
 
-### 3. Pick the driver that captures the difference
+Why charge desktop delivery by **time**? About 5,000 desktop cartons and 2,000 deliveries would give averages of $90 per carton or $225 per delivery. Those averages hide the real difference: a carton going to a distant site, or to several floors, eats far more driver time than one next door. The resource is driver-hours and the case gives each order's time, so time is the best driver.
 
-- Desktop delivery by **time**, not cartons ($90 avg) or deliveries ($225 avg) — a far site takes longer than a near one.
-- **Bigger orders help** when cost is per trip: 10 cartons in the same 4 hrs = $30/carton.
-- **Credit cost does not shrink** with size — it grows with order value × months.
+### 4. Financing: slow payers cost money
 
-### 4. What Midwest should do — menu pricing 🍕
+Midwest borrows to fund the credit it gives customers. In this case the charge is simple, not compounded: `receivable cost = selling price × 1% × months outstanding`. An order paid in four months consumes four times the financing of one paid in a month.
 
-```mermaid
-flowchart LR
-  B["Base price<br/>product + standard service"] --> P1["+ Desktop delivery"]
-  B --> P2["+ Expedited order"]
-  B --> P3["+ Longer credit"]
-  B --> M1["− Self-pickup"]
-  B --> M2["− EDI ordering"]
-```
+### 5. Order 1 vs Order 2: the heart of the class
 
-Like pizza toppings: the customer picks services and pays for what they use. Also: club nearby deliveries, set minimum order sizes, negotiate supplier credit.
+Both orders cost **$500** to buy and use **one carton**.
 
-### 5. Three honesty checks on ABC
+- **Order 1:** EDI, commercial shipping, paid in one month, price $610.
+- **Order 2:** manual entry with one line item, desktop delivery taking four hours, paid in four months, price $634.
 
-1. **Freed capacity ≠ cash saved** — salaried operators are still paid unless redeployed.
-2. **General and selling costs weren't allocated** — the order result isn't full net profit.
-3. **Costing has a cost** — use ABC when variety is high, overhead is large and decisions depend on it.
+| Item | Order 1 | Order 2 |
+|---|---:|---:|
+| Gross margin (price − $500) | $110.00 | **$134.00** |
+| Warehouse (1 carton) | $54.00 | $54.00 |
+| Shipping | $6.00 commercial | 4 hr × $75 = $300.00 |
+| Order entry | $3.50 EDI | $5.25 + $2.625 = $7.875 |
+| Financing | $610 × 1% × 1 = $6.10 | $634 × 1% × 4 = $25.36 |
+| **Cost to serve** | **$69.60** | **$387.24** |
+| **Order result** | **+$40.40** (6.62%) | **−$253.24** (−39.94%) |
 
-*Activity-based costing is not inventory "ABC analysis".*
+Order 2 *looks* better on gross margin ($134 vs $110). But desktop delivery adds only **$24** to the price, while the delivery itself costs **$300**, against $6 for commercial shipping. Longer credit piles on more. Keep $2.625 unrounded until the end; the exact loss is $253.235.
 
-**Memory hook:** *Which activity? How much? How long until payment?*
+**Lesson:** an attractive merchandise markup does not prove an attractive cost to serve.
+
+### 6. Scaling: which costs shrink with bigger orders?
+
+Orders 3 and 4 are roughly ten times bigger than Orders 1 and 2. Not every cost scales the same way:
+
+- **Desktop delivery is per trip.** If ten cartons go in the same four hours, $300 is spread over ten cartons — $30 each instead of $300. In the displayed data, the bigger desktop order turns profitable. That does not mean every big order is profitable.
+- **Warehouse and commercial shipping grow with cartons**, so size helps little there. The EDI fee is per order, so it spreads, but the saving is small.
+- **Financing does not shrink.** It is order value × months. Ten times the value means ten times the financing cost.
+
+Orders 3 vs 5 show credit terms alone can change profitability (their full figures aren't in the transcript). Keep three effects separate: volume, per-order activities, credit period.
+
+### 7. What should Midwest do?
+
+The big idea is **menu-based pricing**, like a pizza: a base price for the product with standard service, then a price for each "topping" — desktop delivery, expedited orders, longer credit — and a lower price for self-pickup or EDI. Customers pay for what they use.
+
+Other proposals from class (ideas, not things Midwest has done):
+
+- Club nearby deliveries and plan routes; set minimum order sizes.
+- Charge clearly for urgent delivery that disrupts routes.
+- Push customers towards EDI.
+- Make credit costs visible (an early-payment discount also costs money), and negotiate supplier credit — don't just pay late.
+
+### 8. Three honesty checks on ABC
+
+1. **Freed capacity is not cash saved.** Moving customers to EDI frees operator time, but salaried operators are still paid unless they are redeployed or capacity is cut later.
+2. **General and selling costs were not allocated.** There was not enough information to pick a driver, and some of these costs belong to the customer, not the order. So the order result is not full net profit.
+3. **Costing has a cost.** ABC pays off when activities vary, overhead is large and decisions depend on it; otherwise a simple average may do.
+
+Also: activity-based costing is not inventory "ABC analysis", and one order snapshot is not customer profitability.
+
+### How it connects
+
+Session 4 set up Midwest's "revenue up, profit flat" problem; this session finishes the rate card and shows service choices drive profit. [Session 6](session-06.md) switches questions — from "what does this order cost?" to "what happens to profit when price and volume change?" — using contribution and break-even.
+
+### If you remember only five things
+
+1. Rate = resource cost ÷ practical capacity; then charge each order for what it uses.
+2. The rates: **$54**/carton warehouse, **$35**/operator-hour (9 min = 0.15 hr), **$6**/carton commercial, **$75**/hour desktop, financing 1% per month.
+3. Order 1 earns **+$40.40**; Order 2 loses **−$253.24** despite a higher gross margin, because a $24 premium buys $300 of delivery.
+4. Pick drivers by cause and effect: desktop delivery by time, because distance and site layout vary.
+5. Fix it with menu pricing, consolidation and credit terms — and remember freed capacity is not saved cash.
+
+**Memory hook:** *"54, 35, 75" — then ask: which activity, how much, and how long until payment?*
 
 *Full notes start below.* ↓
 

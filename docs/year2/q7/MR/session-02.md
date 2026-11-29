@@ -7,6 +7,104 @@ sidebar_position: 3
 
 **Date:** 1 November 2026
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Good research turns a business decision into a clear information need, then picks a design that fits how much you already know. The interview guide is where that plan finally meets a real person.
+:::
+
+### The story of this class
+
+A hotel platform sees visitors browse but not book. The tempting story — "they call the hotel directly for a better price" — is only a guess. Build every question around it and the study just confirms your bias. The research should investigate the journey and the reasons for non-conversion.
+
+The class then walked down a ladder: business decision → information needed → research design → interview guide. It first reopened New Coke to stress that research illuminates; managers decide. Researchers supply findings and interpretations; the business owns the strategy, weighing context, feasibility and the study's limits.
+
+### 1. The six-stage MR process
+
+1. **Understand the business problem** — decision, symptoms, expectations, context.
+2. **Define the MR problem** — information needed, broken into research questions.
+3. **Develop the research design** — the plan for getting and analysing evidence.
+4. **Collect data.**
+5. **Process, analyse, interpret** — findings plus limitations.
+6. **Report** — decision-relevant communication.
+
+Traps: design is **planning, not data collection**; reporting a finding is not taking the decision. Stage 1 needs more than the client's first sentence, because clients often know a symptom, not its cause. Talk to the decision maker, study the business, consult experts, review existing reports and do preliminary fieldwork if needed.
+
+### 2. Four levels you must not mix up
+
+| Level | Asks | Example |
+|---|---|---|
+| Business problem | What should we do? | How do we address declining sales? |
+| MR problem | What information would explain this? | Identify factors behind the decline |
+| Research questions | Specific information needs | What affects brand choice? What blocks purchase? |
+| Interview questions | What do we ask a participant? | "Walk me through the last time you chose a product in this category." |
+
+Trap: research questions are not read out to respondents. Participants answer simple prompts; you interpret them against the information needs.
+
+**Hypothetical Pampers example** (not a real study): is an ad approach reaching eco-conscious parents? The MR problem covers reach, media habits, awareness and perception of sustainability messages.
+
+**Booking platform:** separate the **observed** (browse, no booking) from a **possible explanation** (booking hotels directly) and **other reasons** (price, taxes, channel benefits, unknowns). Unless direct booking is established, keep it as one possibility. Separate facts from explanations before writing research questions.
+
+### 3. Primary vs secondary data — it is about purpose
+
+**Primary** data is collected for the current objective (your interviews). **Secondary** data was collected for another purpose and is reused (census, industry reports, old sales records). The test is **purpose of collection**, not whether data is "raw." Secondary data can set context, frame the problem or sometimes answer it alone. Nuance: the instructor called posts scraped for your study primary, and an existing downloaded dataset secondary. Texts differ, so explain provenance rather than claiming "all scraped data is primary."
+
+### 4. Choose the design by how much you know
+
+Detective analogy: someone goes missing with no suspect. First gather broad clues, then chase leads, then test a narrow explanation.
+
+- **Exploratory:** fuzzy problem; seek ideas and possible explanations; usually qualitative.
+- **Descriptive** (conclusive): measure levels and frequencies — awareness, satisfaction, repeat purchase.
+- **Causal** (conclusive): does changing one variable change another?
+
+Trap: exploring "reasons" qualitatively is not proving causation, and a relationship alone is not cause and effect.
+
+| Design | Who | When |
+|---|---|---|
+| Single cross-sectional | One sample | Once (mall visitors' awareness) |
+| Multiple cross-sectional | Different samples | Several occasions (before and after a campaign) |
+| Longitudinal | **The same people** | Repeatedly (same children measured over time) |
+
+Repeated collection is not automatically longitudinal — the **same participants** make it a panel. And the health-drink example shows repeated measurement, not proof the drink works: children grow anyway.
+
+### 5. Qualitative vs quantitative — partners, not rivals
+
+Qualitative work explores reasons and meanings with open questions and information-rich participants. Quantitative work measures patterns with standardised questions and samples fit for population inference. A few interviews cannot show what "most customers" do, and qualitative work need not always be followed by a survey. A high rating for a familiar meal misses what it means to you. **The researcher is the instrument** — wording, rapport and interpretation shape the evidence.
+
+### 6. Match the method to what people can tell you
+
+- **Can explain it** → interviews or group discussion.
+- **Routine, overlooked behaviour** → observation or ethnography.
+- **Hard-to-express associations** → projective or generative tasks.
+
+Refrigerator example: users never asked for a new layout, but observation showed constant bending to reach fruit and vegetables. People normalise inconvenience.
+
+### 7. Interview types and the funnel guide
+
+- **Structured:** fixed questions — consistent, but cannot chase surprises.
+- **Semi-structured:** guide plus flexible probes — coverage and depth; recommended for the assignment.
+- **Unstructured:** loose conversation for early exploration; hard to compare, but not purposeless.
+
+The guide is a blueprint, not a script, shaped like a funnel: **introduction and consent** (purpose, recording, data handling, right to stop) → **warm-up** → **general topic** → **specific core** questions via open prompts ("Describe your last shopping trip") → **conclusion** (anything missed, debrief, thanks). Masking the client to reduce bias never permits recording without consent. Check that every research question is covered and must-asks are marked. For the project, each member interviews a real person — not an AI agent.
+
+### How it connects
+
+Session 1 explained why research matters and how it misleads; this session turns that into a process and a qualitative design. Session 3 puts the guide into practice — probing, listening and moderating focus groups.
+
+### If you remember only five things
+
+1. Business problem ≠ MR problem ≠ research questions ≠ interview questions.
+2. Six stages; design is planning, not collecting.
+3. Exploratory when unclear, descriptive to measure, causal to test cause and effect.
+4. Longitudinal means the **same** people over time.
+5. Use a semi-structured funnel guide with consent first, and never bake a suspected cause into your questions.
+
+**Memory hook:** *Decision → information → design → funnel — and don't assume the hotel phone call.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: bookings disappear, but the reason is still unknown
 
 A hotel platform sees visitors browsing without completing bookings. A tempting conclusion is that they must be calling the hotel for a better price. But unless the business has evidence of that behaviour, it is still an assumption. The research problem should investigate the journey and reasons for non-conversion, not embed the preferred explanation in every question.

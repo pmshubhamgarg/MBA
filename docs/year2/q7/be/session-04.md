@@ -9,6 +9,155 @@ title: "Session 4: Three Lenses for the Right Thing — Consequences, Duty and C
 
 ---
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+There are three big ways to judge right and wrong: look at **consequences** (utilitarianism), look at **duty and principles** (Kant), or look at **character** (Aristotle). Each one catches something the others miss, so a good manager uses them as lenses together, not as rival answers.
+:::
+
+### The story of this class
+
+This was day two of "how do we decide what is right?" The professor first recapped utilitarianism from last class, then threw a nasty case at the room: a senior executive steals money for a medical emergency, and the company could save a big deal (and many jobs) by falsely blaming an unpopular manager who is being fired anyway. Some students said "blame him, more people benefit". Most said "don't" — but for very different reasons. Some reasons were still about consequences (lawsuits, bad precedent). Others were about the manager being **innocent** and having a right not to be falsely accused. The professor asked: where does that second kind of reason come from? That question opened the door to **Kant**.
+
+Then came a second case: a junior employee makes a costly mistake and owns up. Students reasoned mostly as "what would a good manager do?" — that is **virtue ethics**. The class ended by mixing all three lenses on a CEO cost-cutting case.
+
+### 1. Utilitarianism recap — judge by consequences
+
+**What it is:** the right action gives the **greatest happiness for the greatest number**. You judge by outcomes. Thinkers: **Bentham** and **Mill**.
+
+**The four-step process (learn the order):**
+
+1. List the options.
+2. Identify the affected parties for each option.
+3. Estimate benefits and harms for each party under each option.
+4. Add up and pick the option with the greatest overall benefit.
+
+**The subtle rule:** the decision maker counts **the same** as everyone else. If you give yourself extra weight, that is just self-interest dressed up as utilitarianism.
+
+**Two core weaknesses (from last class):**
+
+- **Individual rights** — if harming a few helps the many, the framework says go ahead. The Roman arena example (Christians and lions) shows how ugly that can get.
+- **Common currency of value** — you must put everything on one scale. The **Philip Morris** example: a cost-benefit study argued smoking helps the government budget because early deaths save health and pension costs. Technically "counted", morally wrong.
+
+**Mill tried two fixes, and both leak:**
+
+| Mill's fix | The leak |
+|---|---|
+| Think **long-term** (free speech hurts now, helps later) | The long run is uncertain — it could also go badly. And maybe free speech is simply good in itself |
+| **Higher vs lower pleasures** (a book beats endless reels) | How do you weigh different kinds of things on one scale? And **who decides** what is "higher"? |
+
+**Trap:** don't call utilitarianism "wrong". The professor's verdict was simply: useful, but **not a perfect framework**.
+
+### 2. The embezzling executive — reasons, not conclusions, reveal the framework
+
+The key lesson of this case is about how to *read* an argument. Two students can both say "don't blame the innocent manager" and be using different frameworks.
+
+- "Don't — the company will get sued, and the executive gets a free pass to repeat fraud" → still **utilitarian** (long-run consequences).
+- "Don't — he is innocent and has a claim not to be falsely accused" → **moral concern / rights**, which is **deontological**.
+
+The professor sorted the class into these two families: **consequence-based** and **moral-concern-based** (fairness, rights, accountability). A student's point about **accountability** — the guilty escapes while the innocent is blamed — led straight into Kant.
+
+**Trap:** in an exam, never label a framework from the final answer alone. Label it from the **reason** given.
+
+### 3. Deontology (Kant) — the right thing for the right reason
+
+**What it is:** duty-based ethics. Instead of "what will happen?", it asks "**what is my duty here?**" The professor's one-liner: *duty is doing the right thing for the right reason.* Kant said an act's moral worth comes from the **intention** and the **principle** behind it, not from its consequences.
+
+**The shopkeeper example (likely exam material):** you forget your change and the shopkeeper calls you back.
+
+- He returns it because an honest person returns change → right thing, right reason. Moral.
+- He returns it because you'll tell others and his business will suffer → same act, but **right thing, wrong reason**. Not morally superior.
+
+**Kant's two tests for a principle (a "maxim" = the rule you are acting on):**
+
+1. **Universalisation** — could everyone act on this rule without it collapsing? Example: "When I badly need money, I may promise to repay with no intention of repaying." If everyone did this, nobody would believe promises, so the institution of promising dies. The rule defeats itself, so it fails.
+2. **Ends, not merely means** — treat people as **autonomous agents** who make their own choices, never just as tools. The profit-minded shopkeeper uses the customer as a means to profit, so he fails this test too.
+
+**Why the wording of the principle matters — the Heinz dilemma** (the husband who steals a drug for his sick wife):
+
+- "Stealing is fine whenever you can't afford something" → not universalisable. It relies on private property, but if everyone acted on it, private property would vanish.
+- "When a human life faces imminent, preventable death and no lawful means remain, property claims may be overridden" → a much narrower principle, a different case entirely.
+
+So you must think hard about what the principle really is before testing it.
+
+**Strengths:** strong **respect for people**, duties that hold regardless of outcome, a **clear line against deception and coercion**, and the main foundation for **universal human rights**.
+
+**Weaknesses:**
+
+- **Conflicting duties** — two duties can clash.
+- **Rigid, ignores consequences** — the **murderer at the door**: you are hiding a friend and the murderer asks where he is. A strict Kantian can't lie.
+- **"I meant well"** — good intentions can be used to excuse serious harm (a student's point).
+- **Hard to live by** in practice (another student's point).
+
+On the murderer problem, the professor floated ideas (a technically true but misleading answer; rewording the rule as "lying is permitted to save a life", then checking it is coherent) but openly left it unsettled.
+
+**Mahabharata link:** Yudhishthira's "Ashwatthama is dead" (lowering his voice to add it was the elephant) is a **half-truth**. Kant would object: it denies Dronacharya the full truth to decide on and uses him as a means. The professor recalled the story from memory, so use the *reasoning*, not the details.
+
+**Trap:** when a case shows someone doing the right thing only for business advantage, call it out — **right action, wrong reason**, and **using a person as a means**.
+
+### 4. The junior employee case — what would a good manager do?
+
+A junior makes a serious, costly mistake, admits it at once, has a good record, and is distressed. Policy **allows** termination but doesn't **require** it.
+
+Students said: warn and monitor on a first mistake; it depends on the size of the loss; negligence differs from honest error; punishing people who admit mistakes teaches everyone to hide them; weigh **loss, nature of mistake, precedent**; and it is a **manager's duty** to correct and train.
+
+The professor's diagnosis: most of the room was asking **"What would a good manager do?"** — that is virtue ethics.
+
+### 5. Virtue ethics (Aristotle) — who am I being?
+
+**The chain of logic:** what would a good manager do? → a good manager has good qualities (**virtues**) → what is a virtue? Aristotle: a **mean between two extremes**.
+
+| Too little | **Virtue** | Too much |
+|---|---|---|
+| Cowardice | **Courage** | Recklessness |
+| Indifference | **Compassion** | Indulgence |
+
+**Practical wisdom (phronesis):** once you know the virtues needed, you look at the situation, **surface its moral features**, then deliberate and decide. In the junior employee case those features were: his **intent**, the **seriousness of harm**, his **prior record**, the **responsibility he took** by coming forward, the **precedent** for the organisation, and the **learning** for him and others. Weighing these, the professor suggested you probably would *not* terminate — you'd choose something less.
+
+**Virtue is a habit:** you become a good manager by acting well repeatedly, not once. The professor's practical shortcut: see which virtues your organisation values (integrity, compassion, concern for business, concern for order), make sure they aren't pushed to extremes, and **personify** them.
+
+**Weaknesses:**
+
+- **Which virtues, and who decides?** Different cultures admire different traits — the "worst attack" on Aristotle.
+- **Virtues can conflict** — honesty vs loyalty, courage vs compassion.
+- **Bad organisations breed bad virtues** — you can absorb a bad culture, and Aristotle doesn't clearly say how to handle that.
+
+### 6. The three lenses side by side
+
+| | Utilitarianism | Deontology | Virtue ethics |
+|---|---|---|---|
+| Thinker | Bentham, Mill | Kant | Aristotle |
+| Core question | **What happens?** | **What must I respect?** | **Who am I being?** |
+| Looks at | Consequences | Principles / duty | Character |
+| Strength | Practical, counts everyone | Respect, rights, no deception | Context-sensitive, fits managers |
+| Weakness | Rights; common currency | Rigid; duty clashes; ignores outcomes | Who decides virtues? Virtues clash |
+
+### 7. Mixing lenses — the CEO cost-cutting case
+
+Revenue is down; the board wants cuts now. Options: **A** lay off 10 percent (50 people), **B** cut everyone's salary 10 percent, **C** cut R&D, **D** take on debt.
+
+Students used different lenses: debt (D) because those who didn't cause losses shouldn't suffer (deontology), or because a CEO should take calculated risk (Aristotle); salary cut (B) as fair shared sacrifice, citing **TCS**; "first find **why** revenue fell"; or a hybrid of fewer layoffs plus senior pay cuts and voluntary exits. The professor gave **no final answer** — mixing lenses is allowed, and the full decision framework opens the next session.
+
+**Side note:** the Nvidia / Jensen Huang discussion was garbled and partly speculation — **don't quote facts from it**.
+
+### How it connects
+
+Session 3 built utilitarianism through the trolley problem; this session adds Kant and Aristotle and shows the cracks in all three. The next session starts with the **comprehensive decision-making process** that combines these lenses to resolve cases like the CEO dilemma.
+
+### If you remember only five things
+
+1. **Utilitarianism** = greatest good for the greatest number; four steps (options → parties → benefits/harms → add up); decision maker counts equally; weak on **rights** and the **common currency** problem.
+2. **Kant** = right thing for the right reason; tests are **universalisation** and **people as ends, never merely means** (shopkeeper, false promise).
+3. **Kant's weakness** = rigidity, shown by the **murderer at the door**; how you word the principle (Heinz) changes everything.
+4. **Aristotle** = virtue is the **mean between extremes**, applied through **practical wisdom**; fits "what would a good manager do?"; weak on "who decides the virtues?"
+5. Name the framework from the **reason**, not the conclusion — and in real cases **mix the lenses**: apply, critique, integrate.
+
+**Memory hook:** *What happens? What must I respect? Who am I being?*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must know (exam-critical):** The **three ethical frameworks** and the one question each asks — **utilitarianism** (what happens?), **deontology / Kant** (what must I respect?), **virtue ethics / Aristotle** (who am I being?); the **two Kantian tests** (universalisation + treat people as ends, never merely as means); the **criticisms** of each framework; the **utilitarian step-by-step process**.
 

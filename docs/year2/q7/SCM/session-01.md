@@ -7,61 +7,100 @@ title: "Session 1: Inside the Firm — What Costs Mean and Why Managers Need The
 
 *Your annual report can tell an investor whether the company made money. It cannot, by itself, tell you which pizza, project or classroom consumed that money.*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-Annual reports tell **outsiders** how the firm did. **Managerial accounting** tells **insiders** what to do next — and it always starts with one question: **"the cost of WHAT?"**
+:::tip[In one line]
+Annual reports tell **outsiders** how the whole firm did. **Managerial accounting** gives **insiders** the detailed cost information they need to decide what to do next — and every costing question starts with one thing: **"the cost of WHAT?"**
 :::
+
+### The story of this class
+
+The instructor opened by asking working executives what decisions they actually make. Is this IT project viable once billing rates, salary, training and infrastructure are counted? Should we make a component or buy it? How much inventory should we carry? Should we release people from a project?
+
+None of these is about reporting last year's profit. They are about **what to do next inside the business**. So the key question was: can the published financial statements answer them? Usually not. Managers need information that is **broken down** (by product, project, person, location or activity), **timely**, **financial and non-financial**, and **built for the specific decision**. That gap is why this course exists. The rest of the class built the vocabulary: what cost management is for, three ways to classify cost and, above all, the **cost object**.
+
+*Note: the course is Strategic Cost Management. Supply-chain decisions appear only as examples of managerial decisions.*
 
 ### 1. Two accounting worlds
 
+**Financial accounting** (your earlier Financial Reporting course) communicates performance and position to outsiders. **Managerial accounting** measures, analyses and reports information to help insiders manage the firm.
+
 | | Financial accounting | Managerial accounting |
 |---|---|---|
-| Who uses it | Investors, lenders, regulators | Managers inside the firm |
-| Rules | Fixed reporting standards | Flexible — built for the decision |
-| Detail | Whole-company totals | Product / project / activity level |
-| Timing | Periodic (yearly, quarterly) | Whenever needed — even daily |
-| Data | Money only | Money **plus** non-money (time, satisfaction) |
+| Users | External stakeholders | Managers at every level |
+| Format | Prescribed by standards | Flexible, designed for the decision |
+| Detail | Aggregated, whole firm | Product, project, activity, location |
+| Timing | Periodic | As needed — monthly, weekly, daily, even real time |
+| Content | Financial | Financial **and** non-financial |
 
-### 2. What cost management is for
+Two traps that students raised:
 
-```mermaid
-flowchart LR
-  A["📏 Measure<br/>What did we use?"] --> B["🔍 Analyse<br/>What does it reveal?"]
-  B --> C["🎯 Decide<br/>Price, make or buy, invest"]
-  C --> D["📊 Plan and control<br/>Plan vs actual, fix gaps"]
-  D -.-> A
-```
+- **"Flexible" does not mean "optional".** There is no prescribed format, but no firm manages well without cost information.
+- **"Financial accounting is public" is too simple.** Financial numbers are sensitive before publication too. The real difference: published statements are meant for outsiders, while internal costs, customer prices and allocation rules stay guarded.
 
-**Profit = Revenue − Cost.** Competition limits revenue, so managing cost is strategic. But **optimise, don't just cut** — firing today and rehiring in three months can cost more.
+### 2. Why cost management is strategic — but is not just cutting
 
-### 3. Three lenses on the same cost
+**Profit = Revenue − Cost.** You can push revenue up or manage cost. In a competitive market the revenue lever is limited: customers compare, and competitors constrain prices. That makes the cost side strategic.
 
-```mermaid
-flowchart TD
-  C(("A cost")) --> F["Functionality<br/>Which department?<br/>→ responsibility and KPIs"]
-  C --> T["Traceability<br/>Direct or indirect?<br/>→ cost of an object"]
-  C --> V["Variability<br/>Fixed or variable?<br/>→ behaviour with volume"]
-```
+But the course is about **optimising** cost, not cutting everything. A student's example: dismiss people in a bad period and rehire a few months later. The payroll saving looks good today, but the business needs those capabilities back. Judge every cost against the objective it serves. (Side point: stakeholders also notice whether profit is smooth or volatile, not just its level.)
 
-### 4. Direct vs indirect — the decision path
+### 3. The four jobs of cost information
 
 ```mermaid
 flowchart LR
-  S["Name the cost object<br/>'I want the cost of ___'"] --> Q{"Can the cost be traced<br/>to it cheaply?"}
-  Q -- Yes --> D["DIRECT<br/>Assign it"]
-  Q -- No --> I["INDIRECT<br/>Allocate with a cost driver"]
+  A["Cost measurement<br/>What did we use?"] --> B["Cost analysis<br/>What does it reveal?"]
+  B --> C["Decision-making<br/>Price, outsource, invest?"]
+  C --> D["Planning and control<br/>Plan vs actual, fix gaps"]
 ```
 
-🍕 **Pizza shop:** rent is **direct** to the shop but **indirect** to one pizza type. Same cost, different object → different answer.
+Planning and control compares plan with actual and triggers correction; later classes add incentive design. Think of the capstone — design, capacity, pricing, financing, people: cost information doesn't replace these functions, it helps them make **connected** decisions. **Exam habit:** never stop at "calculate the cost" — say which decision it informs and how results will be monitored.
 
-### 5. Keep in mind
+### 4. What is a cost, and three ways to classify it
 
-- **Cost object first**, classification second. "Depreciation" is a cost; "the machine" is an object.
-- **Cost driver** links a cost to its use (call-centre cost by *resolution time*). A cost centre only *holds* cost; a driver *spreads* it.
-- **Fixed ≠ indirect.** Rent can be fixed *and* direct (to the shop).
-- **Don't trace everything.** Chalk isn't worth a register — unless the information matters (hospital medicine for patient care).
-- **Delivery cost?** Depends on the rider's contract — state the missing context.
+A **cost** is a resource given up to achieve an objective. Different decisions need different views of it:
+
+- **Functionality — which department incurred it?** Production, sales, marketing. This supports **responsibility and KPIs**: if a product doesn't sell, production blames marketing and vice versa; functional costs show who answers for what.
+- **Traceability — can it be traced to the thing I am costing?** This is how you find the cost of a specific object. Covered below.
+- **Variability — how does it behave as activity changes?** Only introduced today; developed in Session 2.
+
+### 5. Name the cost object first
+
+Students offered "raw materials" and "depreciation"; the instructor kept asking: **whose cost are you trying to find?**
+
+A **cost object** is whatever you want the cost of: a product, service, project, activity, location or unit. "Depreciation" names a cost; "the machine we are studying" names an object.
+
+The institute example: the director wants the cost of the whole institute, a dean the cost of the MBA programme, the programme office the cost of one classroom. Same resources, different objects. **Rule:** finish the sentence "I want the cost of ___" before classifying anything.
+
+### 6. Direct vs indirect — the pizza shop
+
+A shop makes five kinds of pizza. Dough, cheese and toppings can be traced to each pizza type easily. The monthly rent cannot.
+
+- **Direct cost:** traceable to the cost object directly and economically, so it is **assigned**.
+- **Indirect cost:** not conveniently traceable, so it is **allocated** using a defensible basis, called a cost driver.
+
+The twist: **classification depends on the object, not the expense's name.** Rent is direct to the *shop* but indirect to one *pizza type*. And a common confusion — "rent is fixed, so it's direct" — mixes two different questions. Fixed/variable is about behaviour; direct/indirect is about traceability.
+
+**Why not split rent equally?** It's simple, but if pizza types use resources differently, or managers are judged on product profit, averaging distorts numbers and incentives. It isn't always wrong — just question it once better information exists.
+
+**Delivery riders:** it depends on the contract. A payment per delivery may be traceable; a pooled salary or one trip carrying several products needs allocation. In an exam, state the missing context.
+
+### 7. Cost drivers, cost centres, and "is it worth tracing?"
+
+A **cost driver** links an allocated cost to the resource use behind it. Example: a call centre's cost can be spread across products by **resolution time**, if some products need more support time than others. A **cost centre** only *holds* cost; the driver *distributes* it. Pick the most defensible basis, not any available number.
+
+Traceable doesn't mean worth tracing. Chalk and markers could be logged in a register, but that costs staff time; if precision won't change a decision, pool and allocate. The contrast is the hospital: a cheap medicine is still worth tracing because it matters for **patient care**. Test: materiality, information value and collection cost.
+
+### How it connects
+
+Session 2 builds on this vocabulary: it adds the third lens — fixed vs variable — and shows how the choice of allocation base moves overhead between products, before opening the Colorscope case.
+
+### If you remember only five things
+
+1. Financial accounting reports to outsiders; managerial accounting gives insiders detailed, timely, decision-specific data.
+2. Cost management means optimising against an objective, not cutting blindly.
+3. Always name the cost object first: "the cost of ___".
+4. Direct costs are assigned; indirect costs are allocated with a defensible driver — and the same cost can be direct to one object and indirect to another.
+5. Trace a cost only when the information is worth more than the effort of collecting it.
 
 **Memory hook:** *Whose cost? → Can I trace it? → If not, what drives it?*
 

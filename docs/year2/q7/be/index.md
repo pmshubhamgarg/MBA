@@ -23,6 +23,8 @@ From the sessions processed so far, the course covers:
 
 :::tip[How to read these notes]
 Each session starts with a **Priority Map**. Read the red "Must Know" callouts first if you are short on time. Items the transcript left unclear are flagged inside the notes.
+
+**Short on time?** Every session opens with a **⚡ TL;DR** — the whole class explained in plain English at about half the length.
 :::
 
 > **Story-first memory boost:** After the session notes, read [**The Meera Story (Sessions 1-5)**](the-meera-story) to lock the concepts in.

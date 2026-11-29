@@ -7,78 +7,158 @@ title: "Session 8: Ice Cream Product Mix, Pricing Floors and Pricing Strategy"
 
 *The 50 g cone is the messy product, the crowd-puller, and the best contribution per kg. Cutting its price looks clever until the kids do the arithmetic against the 100 g cone.*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-With many products, maximise **total contribution of the whole mix**, not one product. The 50 g cone has the **highest contribution per kg** and two price floors (**₹0.705** cost, **₹0.75** practical). Mix break-even ≈ **1,038 kg** vs **2,000 kg** sold — Frank is fine.
+:::tip[In one line]
+When several products are sold together, the goal is the highest **total contribution of the whole mix**, not of one product. One product's price is boxed in by its own variable cost below and by its neighbouring sizes beside it, and break-even uses a **weighted contribution per kg**.
 :::
 
-### 1. Two floors for the 50 g cone
+### The story of this class
 
-```mermaid
-flowchart LR
-  A["₹0.705<br/>Variable-cost floor<br/>below = negative contribution"] --> B["₹0.75<br/>Practical floor<br/>100 g at ₹1.50 ÷ 2"] --> C["₹0.80<br/>Current price"] --> D["₹0.90<br/>Banerjee's price"]
-```
+[Session 7](session-07.md) ended with two experts disagreeing. Frank's simple markup said the 50 g cone was his best product. Banerjee's ABC said it was a loser, because the messy little cone gets a big share of counter and cashier effort. Banerjee also showed Frank *was* making money — he had just been taking cash out of the box without recording it.
 
-Below **₹0.75**, two 50 g cones are cheaper than one 100 g cone → customers switch → **cannibalisation**.
+Both were asking "does each price recover **all** costs?" This class steps back to the short-run question: does each product at least cover its **variable cost**, and what does it add to the pool that pays fixed cost? It then tests 50 g price changes, finds two price floors, works a whole-mix break-even, hears ideas for Frank, and ends with a tour of pricing strategy.
 
-### 2. Price-volume schedule — kg needed to keep ₹444 contribution
+### 1. Why switch from full cost to contribution?
 
-| 50 g price | Contribution per cone | Per kg (× 20) | kg needed | Cones |
-|---|---|---|---|---|
-| ₹0.75 | ₹0.045 | ₹0.90 | 493 | ~9,860 |
-| **₹0.80** | ₹0.095 | ₹1.90 | 234 | ~4,680 |
-| ₹0.90 | ₹0.195 | ₹3.90 | 113 | ~2,260 |
+The pen logic from [Session 6](session-06.md) carries over: whatever each unit leaves after variable cost first pays down fixed cost, then becomes profit. So a positive contribution is good news.
 
-```mermaid
-xychart-beta
-  title "50 g cone: kg that must be sold to keep ₹444 contribution"
-  x-axis ["Price ₹0.75", "Price ₹0.80 (now)", "Price ₹0.90"]
-  y-axis "kg" 0 --> 550
-  bar [493, 234, 113]
-```
-
-₹0.90 *looks* great on paper — but fewer cones means fewer kids and fewer family packs. **The number is not the decision.**
-
-### 3. Break-even for a product mix
-
-- Weighted contribution = ₹2,926 ÷ 2,000 kg = **₹1.463 per kg**
-- Break-even = ₹1,518 fixed ÷ 1.463 ≈ **1,038 kg**
-- ₹2,000 profit target = (₹1,518 **+ ₹2,000**) ÷ 1.463 ≈ **2,405 kg** — add fixed cost before dividing!
-
-```mermaid
-xychart-beta
-  title "Frank's volume check (kg per month)"
-  x-axis ["Break-even", "April actual", "₹2,000 profit target", "Frank's plan"]
-  y-axis "kg" 0 --> 3200
-  bar [1038, 2000, 2405, 3000]
-```
-
-⚠️ Change the mix → the weighted contribution changes → break-even changes.
-
-### 4. What Frank can do
-
-- Don't drop a positive-contribution product unless **total mix contribution improves**.
-- **Nearest-neighbour pricing:** customers compare adjacent sizes (500 g ₹7.10 vs 1 kg ₹14.10 — no reason to upsize).
-- Bundles and combos, fun flavours and toppings, renegotiate container cost.
-
-### 5. Pricing strategy on one page
-
-```mermaid
-flowchart LR
-  F["🟥 FLOOR<br/>Costs<br/>short run: variable<br/>long run: full cost"] --- M["⚔️ Competitors<br/>pull price<br/>in between"] --- C["🟩 CEILING<br/>Customers'<br/>willingness to pay"]
-```
-
-| Idea | One-liner |
+| Cost type | In the parlour |
 |---|---|
-| Market-based pricing | Price from what market pays; good when products are easily compared |
-| Cost-plus pricing | Cost + markup; simple, but may not reflect real activity costs |
-| Airline last seat | Only fuel and food are incremental → a cheap fare still covers relevant cost |
-| Dumping / predatory pricing | Low price alone isn't predatory — needs **dominance or harm** to competition |
-| Is ABC worth it? | Only with **high variety + big overhead + decision would change** |
-| "Fixed" cost | Fixed only within a **relevant range** and time period |
+| Variable | Ice cream, melting loss, container |
+| Fixed | Salary, counter staff, rent, electricity, miscellaneous |
 
-**Memory hook:** *Floor, floor, mix.* Variable cost → neighbouring size → judge the whole mix.
+What is new: Session 6 had **one** product; the parlour sells **five sizes**. We are now in a **product-mix** world.
+
+**Compare per kg, not per unit.** A 50 g cone and a 1 kg pack can't be compared per piece. Convert everything to kilograms: 1 kg = `1,000 ÷ 50 = 20` cones. For the 50 g cone at ₹0.80 with variable cost ₹0.705:
+
+- Contribution per cone = `₹0.80 − ₹0.705 = ₹0.095`.
+- Contribution per kg = `₹0.095 × 20 = ₹1.90`.
+
+Every size has a positive contribution, and the 50 g cone has the **highest per kg** — Frank's gut feel was right, even though full-cost ABC says the opposite.
+
+**From per kg to totals.** The 50 g cone sold about 234 kg: `234 × ₹1.90 = ₹444.6`, which the lecture rounds to **₹444**. All five sizes together give **₹2,926** of contribution. Fixed cost, excluding Frank's own ₹462 withdrawal, is `₹1,980 − ₹462 = ₹1,518`. That leaves `₹2,926 − ₹1,518 = ₹1,408` for Frank. At the mix level, things look under control.
+
+**The objective:** maximise **total contribution at the product-mix level**. If you drop or reprice a product, the fixed cost still has to be paid by what's left. Why not just sell more 50 g cones? Mathematically yes — but sizes depend on each other.
+
+### 2. Two floors for the 50 g cone
+
+Before testing price changes, find the lowest sensible price.
+
+- **Variable-cost floor: ₹0.705.** Below this, every cone sold has a negative contribution. A student proposed it; the professor agreed.
+- **Practical floor: ₹0.75.** The next size up, 100 g, sells at ₹1.50, and 100 g is two 50 g cones. `₹1.50 ÷ 2 = ₹0.75`. Price the 50 g cone below ₹0.75 and buying two small cones becomes cheaper than one 100 g cone. Customers switch, and the small size eats the bigger size's sales. That is **cannibalisation**.
+
+So the practical floor comes not from cost but from **similar products priced against each other**. Example trap: ₹0.72 is above variable cost and gives a positive contribution, but it is below ₹0.75, so it would cannibalise the 100 g cone.
+
+### 3. The price-volume schedule
+
+Now test prices. The yardstick: how many kg must the 50 g cone sell to keep earning the same **₹444** of contribution?
+
+**Price cut to ₹0.75:** contribution `₹0.75 − ₹0.705 = ₹0.045` per cone, × 20 = **₹0.90 per kg**. Volume needed = `₹444 ÷ ₹0.90 ≈ 493 kg`, about 9,860 cones — more than **double** today's 234 kg (about 4,680 cones).
+
+**Price rise to ₹0.90** (Banerjee's suggestion): contribution `₹0.90 − ₹0.705 = ₹0.195` per cone, × 20 = **₹3.90 per kg**. Volume needed = `₹444 ÷ ₹3.90 ≈ 113.8 kg`, taken as **113 kg**, about 2,260 cones — less than half of today.
+
+| 50 g price | Contribution per cone | Per kg | kg to keep ₹444 | About cones |
+|---|---:|---:|---:|---:|
+| ₹0.75 | ₹0.045 | ₹0.90 | 493 | 9,860 |
+| ₹0.80 (now) | ₹0.095 | ₹1.90 | 234 | 4,680 |
+| ₹0.90 | ₹0.195 | ₹3.90 | 113 | 2,260 |
+
+(The lecture says "4,500 plus" cones today; 4,680 is `234 × 20`.)
+
+**The catch: the number is not the decision.** On paper ₹0.90 looks great — same money from half the cones. But would the class be happy selling only 2,260 cones? No. Fewer small cones means fewer children walking in, and fewer parents buying big packs with them. Cannibalisation and cross-dependency make the forecast uncertain, and the decision is about the **mix**, not one cone.
+
+Could Excel Solver find the best mix? The objective is right, but a mathematical optimum may demand unrealistic 50 g sales. **Pricing is part science, part art.**
+
+### 4. Break-even and target profit for a mix
+
+Same formula as the pens, but using a **weighted contribution per kg** at the current mix.
+
+- **Weighted contribution** = `₹2,926 ÷ 2,000 kg = ₹1.463 per kg` (lecture writes ₹1.46).
+- **Break-even** = `₹1,518 ÷ ₹1.463 ≈ 1,038 kg` (about 1,040 kg with the rounded ₹1.46).
+- April sales: **2,000 kg**. Margin of safety ≈ `2,000 − 1,038 = 962 kg`, about 48% of April.
+- Check: `2,000 × ₹1.463 − ₹1,518 = ₹1,408`, matching section 1.
+
+April was the first month, early summer, and Frank expected **3,000 kg** — no need to panic.
+
+**Target profit of ₹2,000:** `(fixed cost + target) ÷ weighted contribution = (₹1,518 + ₹2,000) ÷ ₹1.46 ≈ 2,410 kg` (about 2,405 kg unrounded). **Trap:** dividing just the ₹2,000 by 1.46 gives about 1,370 kg, which is wrong — fixed cost must be covered first. At 2,000 kg Frank is close to his ₹2,000 and well above break-even, so his gut feel seems to be working; he need not follow Banerjee too closely. Taxes weren't worked.
+
+**Big caveat:** the weighted ₹1.463 holds only for **today's mix**. Change the mix of sizes and the weighted contribution — and the break-even — changes too.
+
+*(A derived extension, not in the lecture: at Frank's expected 3,000 kg with the same mix, profit would be `3,000 × ₹1.463 − ₹1,518 = ₹2,871`.)*
+
+### 5. What should Frank do? The class's ideas
+
+The professor's benchmark for any idea: **total contribution at the mix level must end up higher than today.**
+
+- **Keep all five sizes, follow demand** — a full range is a complete offering.
+- **Drop the 100 g cone** to free the 50 g price. But 100 g also has positive contribution. A classmate showed the cost: 100 g has 2,200 orders and 313 kg, so replacing it would need roughly 4,400 more 50 g sales on a base of about 3,640 — more of the messy product. Be very careful dropping a positive-contribution product.
+- **Differentiate:** colourful flavours, spreads, play equipment — useful when "ice cream is ice cream".
+- **Bundles and combos** (e.g. one-plus-one) can shift the **sales mix** favourably without eroding other sizes.
+- **Nearest-neighbour pricing:** customers compare adjacent sizes, not full price lists. The 500 g pack is ₹7.10 (₹14.2 per kg) while the 1 kg pack is ₹14.10 — almost no reason to upsize. Raising 500 g to about ₹7.5–7.6 makes 1 kg look like better value. The professor liked it, with the usual cannibalisation warning.
+- **Add a 750 g size** where demand data shows a gap between 500 g and 1 kg.
+
+### 6. Four lessons from the parlour, and is ABC worth it?
+
+1. **Short run vs long run:** in the short run, positive contribution is acceptable — every rupee above variable cost helps pay salary and electricity. In the long run, all costs must be recovered.
+2. **Product-mix thinking:** maximise contribution of the products together.
+3. **Variable cost sets the short-run floor.** Watch it.
+4. **Be practical:** in a non-peak first month Frank covers all costs and makes a profit. Sometimes simple works.
+
+**Does a simple parlour need ABC?** ABC helps when **expenses are large**, **variety is high**, and the benefit beats the cost of collecting data. Ice cream retail is simple. The professor softened "should not" to "be careful": if Frank expands (more flavours, in-house preparation, play areas), better costing pays off, and it depends on whether he runs for three or four months or long term. ABC can be applied to one high-variety unit, and "there is a cost to costing": a product costing ₹10 sold at ₹1,000 won't change its decision if ABC says ₹12. Ask what **incremental information** ABC adds over averaging.
+
+### 7. The economies-of-scale debate
+
+A student noted that in real life bigger packs usually earn more per unit (cars, cola bottles, fridges, garments), yet here contribution per kg *falls* as packs get bigger. Why? Ice cream and melting cost per kg are the same for every size; the difference is the **container**, which is charged per unit and doesn't get cheaper in proportion to size. Suggestion: **renegotiate container cost** with vendors.
+
+Also: "bigger is always better" isn't a rule, and a big bottle selling cheaper per litre is **pricing strategy**, not cost information — don't mix them.
+
+Two students argued a 100 g pack takes less than double the line time of a 50 g pack; the professor asked them to put a specific example on paper. Her points: time is a **driver** for some cost — name the cost first; shared resources need an allocation basis (the Frank-vs-Banerjee fight), dedicated ones can be traced. That part of the transcript is confused, so no figures from it are used.
+
+### 8. Pricing strategy in one place
+
+**Tools so far:** relevant (incremental) cost — the 25,000-pen special order carried no fixed cost; weighted break-even — about 1,038 kg; and **operating leverage** — a 10% volume fall turned the pens' ₹2,150 profit into a ₹23,265 loss.
+
+**Airline last seats:** just before take-off, crew and plane costs are already committed. Only extra fuel and food are incremental, so a cheap fare can still cover relevant cost.
+
+**Floor, ceiling and competition:**
+
+```mermaid
+flowchart LR
+  F["Costs set the FLOOR<br/>short run: variable<br/>long run: full cost"] --> M["Competitors pull<br/>the price in between"]
+  C["Customers set the CEILING<br/>willingness to pay"] --> M
+```
+
+A vegetable vendor's market purchase price is her floor; neighbouring vendors and customer comparison cap her price.
+
+| Approach | Idea | Good when | Weakness |
+|---|---|---|---|
+| Market-based | Price from what the market pays | Short life cycles; prices easy to compare | Doesn't show if cost is recovered |
+| Cost-plus | Cost plus a markup | Simple to apply | Long run, may not recover activity costs |
+
+The cost-plus example is Midwest, with markups of 16% and 5%, called "22%": `1.16 × 1.05 = 1.218`, so about 21.8% compounded (a simple sum would be 21%).
+
+Total cost is hard to know: costs span years (R&D), functions (manufacturing to distribution) and come after the price is set (warranty). Non-cost factors include ESG, surge pricing and geography.
+
+**Dumping and predatory pricing** (the professor stresses she is not a legal expert): pricing below full cost to win a market and recover later elsewhere. **Dumping** is exporting spare home capacity at or near — sometimes below — variable cost; regulators compare home and foreign prices and ask whether local producers are harmed. Ride-hailing entry subsidies are hard to prove predatory because that needs a **dominant position**, and share keeps shifting. The key line: **a low price alone is not predatory — the test is market power or harm to competition.**
+
+### 9. "Fixed" cost is fixed only within a range
+
+A student pointed out that if volume jumps from 1,000 to 10,000 units, you may need another machine. Right: fixed cost is fixed only within a **relevant range** and a **time period** (roughly one or two years). Over the very long run everything changes — which is why the long-run rule is to recover all costs. Many real costs are **mixed**, and firms can renegotiate fixed costs into more variable ones over time.
+
+### How it connects
+
+[Session 7](session-07.md) showed contribution rescuing the 50 g cone; this session scales that to the whole **product mix** — floors, weighted break-even and pricing strategy — and closes the ice cream case. The professor says the next two classes ask what to do once cost data exists: **cut, invest or redesign**.
+
+### If you remember only five things
+
+1. Maximise **total contribution of the mix**; drop or reprice only if the whole mix ends up better off.
+2. Compare sizes **per kg**: 50 g cone = `₹0.095 × 20 = ₹1.90 per kg`, the highest.
+3. Two floors: **₹0.705** (variable cost) and **₹0.75** (half the 100 g price — below it, cannibalisation).
+4. Mix break-even = `₹1,518 ÷ (₹2,926 ÷ 2,000) ≈ 1,038 kg`; target volume = (fixed cost **+** target profit) ÷ weighted contribution ≈ 2,405–2,410 kg.
+5. Costs set the floor, customers set the ceiling, competitors decide where in between — and a low price is not predatory without market power or harm.
+
+**Memory hook:** *"Floor, floor, mix." Variable cost ₹0.705, neighbouring size ₹0.75, then judge by total contribution of the whole mix.*
 
 *Full notes start below.* ↓
 

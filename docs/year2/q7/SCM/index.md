@@ -16,7 +16,7 @@ The instructor introduces this subject as **Strategic Cost Management**. It is a
 ## Session Notes
 
 :::tip[Short on time?]
-Every session opens with a **⚡ TL;DR** — a one-line idea, diagrams, charts and the key numbers in about a quarter of the reading time.
+Every session opens with a **⚡ TL;DR** — the whole class explained in plain English at about half the length.
 :::
 
 | Session | Focus | Main revision task |

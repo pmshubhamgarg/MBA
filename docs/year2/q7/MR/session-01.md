@@ -8,6 +8,95 @@ sidebar_position: 2
 **Date:** 29 October 2026  
 **Subject:** Marketing Research (MR)
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Marketing research is a systematic, objective way to get evidence for a real business decision. It misleads when it answers a convenient question instead of the decision the business actually faces.
+:::
+
+### The story of this class
+
+Shoppers say they like a new juice carton, yet sales fall once it reaches the shelves. Nobody lied: habitual buyers simply could not spot their usual brand and picked something else. The question "do you like it?" never touched the real purchase journey.
+
+The lecture then built the case. Marketing starts with customer value, research supplies evidence for it, consumers are hard to read, so you need varied evidence used continuously. Three failures — Edsel, Tropicana and New Coke — each showed a different way research can be done and still mislead.
+
+### 1. Start with perceived value, not a questionnaire
+
+A feature creates value only if the customer recognises a useful benefit. That is the gap between **value offered** (what the company builds) and **value perceived** (what the buyer actually sees). Price, access and communication shape perception too. Research feeds product, price, place, promotion and STP (segmentation, targeting, positioning) decisions — it supplies evidence, not the strategic call.
+
+**Sales orientation** asks: "We made this; how do we sell it?" **Marketing orientation** asks: "What does the customer need and value?" The difference is not that marketers avoid selling. It is that the customer's view shapes the offering *before* it is finalised. Class examples showed MR matters for industrial products and services too.
+
+### 2. What counts as marketing research
+
+Exam definition: a **planned, evidence-based process** of identifying information needs, gathering and analysing information, and communicating insights that improve marketing decisions.
+
+- **Systematic:** follow an explicit process, so a comparable procedure gives broadly comparable findings and distortions can be traced.
+- **Objective:** minimise bias in framing, collection, analysis and interpretation — for example, not keeping only answers that support a favoured hypothesis.
+
+Traps: data is not research until it is interpreted against the business question. Objectivity is an aim backed by safeguards, not the removal of all human judgement.
+
+### 3. Why consumers are hard to research
+
+Behaviour mixes past experience, culture, other people's opinions, mood, the purchase situation, alternatives, the economy and unconscious habits. Height can be measured directly; an attitude must be inferred. Asking directly has three limits: people **may not know** why, **may not express it fully**, and the **situation may change** later.
+
+The lecture's number for the unconscious share of decisions is illustrative, not verified. Takeaway: research **reduces uncertainty**; it does not make behaviour predictable.
+
+### 4. Netflix: thick data plus behavioural data
+
+Behavioural records (viewing, browsing) show **what** people do and power personalisation, even of thumbnails — but not **why**. **Thick data** — interviews and observation, small in volume but deep in meaning — explains goals, feelings and context, but not how widespread they are. Testing a change with users shows whether it works in practice.
+
+Accessibility example: blind and low-vision viewers wanted audio description to convey emotion and atmosphere, not just on-screen events. Lesson: research *with* the people who depend on a feature. The videos' platform statistics are not needed and were not verified.
+
+### 5. Ford Edsel: research cannot stop at the brief
+
+Ford found a gap between existing offerings, researched what buyers wanted, built a distinctive car and hyped the launch. It failed — not from "no research," but because the **finished car and the changed market were never re-checked** against the early findings.
+
+- Asking for "distinctive styling" is not approval of the styling you finally build.
+- Test the integrated product, not a feature list.
+- Revisit assumptions as preferences, competitors and the economy shift.
+- Avoid overconfidence from early research.
+
+Answer flow: opportunity → research → final product and context not validated → continuous validation as the remedy. (Transcript spelling varies; this is a teaching account, not a full history.)
+
+### 6. Tropicana: liking is not recognising or buying
+
+People liked the redesign in research. But rushed shoppers rely on familiar packaging to find their usual juice; remove the cue and they substitute another brand. This is a **low-involvement, habit-and-recognition** explanation, not a claim about every shopper.
+
+Better questions: Can buyers find the brand among alternatives? Which cues do they use? What happens on a realistic shelf? It needs empathy two ways — for the shopper's real constraints and for the business goal of continued purchase, not aesthetic approval. Trap: rebranding is not wrong in itself, but the stronger the existing identity, the more carefully a change must be tested.
+
+### 7. New Coke: a majority can hide a minority that matters
+
+Taste research favoured the new formula. But loyalists saw the original as part of their identity and objected strongly; in the lecture's account, this was noticed but not acted on enough.
+
+| Narrow question asked | Bigger decision at stake |
+|---|---|
+| Which sample tastes better? | Should we replace an emotionally significant product? |
+| How many prefer the new one? | How strongly do some groups object, and what might follow? |
+
+The lesson is **not** "quantitative research is wrong." The test answered a narrower question than the decision. Qualitative evidence reveals intensity and identity that a percentage hides. **Conformity** may also shift a private preference once public views appear — a possible mechanism, not proof. Options discussed: keep the original alongside the new one, a limited launch, or careful incremental change.
+
+### 8. Course setup (good to know)
+
+Qualitative methods come first, then quantitative, then experimentation; these notes cover Sessions 1–8 only. Use official course information for assessments. The goal: even if you delegate research, you can judge a report and use it well.
+
+### How it connects
+
+This session gives the "why" of research and how it misleads. Session 2 revisits New Coke to stress that research illuminates while managers decide, then turns a business problem into a research design.
+
+### If you remember only five things
+
+1. MR is a planned, **systematic and objective** process that turns information needs into insights for marketing decisions.
+2. Start from **customer-perceived value**, not the feature list.
+3. Direct answers have limits, so combine behavioural data with thick qualitative data.
+4. **Edsel** missed final-product and market re-checks; **Tropicana** missed recognition on the real shelf; **New Coke** missed an intense, attached minority.
+5. Research reduces uncertainty and must continue as conditions change; it informs judgement, never replaces it.
+
+**Memory hook:** *Edsel forgot to re-check, Tropicana forgot the shelf, New Coke forgot the heart.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: a customer likes the design but does not buy
 
 Imagine asking shoppers whether they like a new juice carton. They say yes. Yet, when the carton reaches the supermarket, sales fall: habitual buyers cannot recognise their usual brand and pick something else. The answer to the design question was not necessarily dishonest; the question did not capture the actual purchase journey.

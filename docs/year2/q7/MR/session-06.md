@@ -7,6 +7,110 @@ sidebar_position: 7
 
 **Date:** 15 November 2026
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+People often can't tell you what really drives their choice, because much of it runs on automatic associations. Indirect methods can surface those associations — but what they produce is a plausible hypothesis, not proof of what drives sales.
+:::
+
+### The story of this class
+
+A sailboat company had two models. One had stronger specifications and better value for money; the other sold better. Before going international, the company wanted to know what actually drove purchase. (The transcript garbles the model and company names, so the notes just say "the better-selling model" and "the specification-favoured model".)
+
+The class asked why buyers can't simply tell you, critiqued the original focus group, walked through a redesigned multisensory study, and ended on the hard part: convincing a manager to fund an interpretation.
+
+### 1. Why unconscious motives are hard to research
+
+Unconscious influences are outside awareness, fast, automatic and partly learned. So a person can give a **sincere** reason while missing what actually influenced them.
+
+- **System 1:** fast, automatic, association-based.
+- **System 2:** slow, deliberate, effortful.
+
+The "reptilian brain" story in class is a teaching metaphor, not anatomy, and the claimed share of unconscious behaviour is illustrative, not a verified figure.
+
+### 2. Priming, embodied cognition and the IAT
+
+A video showed people briefly holding a warm or cold drink before judging someone. The hypothesis: physical warmth links to interpersonal warmth.
+
+- **Priming:** an earlier stimulus makes a concept easier to access.
+- **Embodied cognition:** physical experiences can feed into thinking.
+
+The point: ask people directly and they'd explain the judgement by the person, never the cup. The notes do not verify the study's replication.
+
+The **Implicit Association Test (IAT)** compares how fast and accurately people sort words when two categories are paired one way versus reversed. The class example was gender and fields of study — showing that a deliberate denial and an automatic association can differ. Trap: an IAT is **not** a lie detector or proof of discriminatory behaviour, and no scoring formula was taught.
+
+### 3. Framing the sailboat problem correctly
+
+- **Business decision:** what design factors should shape the offering for international markets.
+- **MR problem:** identify influences on prospective buyers' choices.
+- **Puzzle:** stated technical preference doesn't match sales.
+
+Don't frame it as "prove buyers prefer wood" — that's a later interpretation. Buyers were experienced and technical, so lack of knowledge doesn't explain the gap.
+
+### 4. What was wrong with the original focus group
+
+It worked more like a survey than an exploratory discussion:
+
+- It asked about **predetermined technical factors**, so other influences couldn't emerge.
+- Narrow comparisons and ratings got answers without meaning.
+- It jumped to specific features before broad experience (weak funnel).
+- It used **existing owners**, whose memories are reshaped by ownership and post-purchase justification.
+
+Know the difference: **social desirability** is saying what looks socially acceptable; **demand effects** are answers shaped by being studied and by what the question implies. Preferring better specs isn't automatically "socially desirable" — name the right mechanism.
+
+The redesign recruited **informed prospects** who hadn't bought yet. Existing users still suit studies of experience — the sample should fit the question.
+
+### 5. The redesigned method: multisensory sorting
+
+A normal photo sort has two weaknesses: it is too visual, and the researcher may impose their own reading of why an image was chosen. The case fixed both:
+
+```text
+Recruit informed prospects → imagine an ideal sailboat
+→ pick from images, colours, sounds, textures
+→ give two adjectives for each pick
+→ arrange adjectives by perceived similarity
+→ cluster by distance → interpret themes
+```
+
+The adjectives put meaning in the participant's own words. Letting participants arrange them (a **projective map**) uses *their* sense of similarity. Clustering groups related words into themes. Only the idea was taught — no algorithm or distance formula — and theme labels remain interpretation.
+
+### 6. The emerging answer: safety, warmth and the interior
+
+Themes of **safety and freedom** emerged, plus associations with rustic, classic and warm settings. The proposed chain:
+
+1. Storms are a salient bad sailing experience.
+2. The interior offers shelter.
+3. A wooden, rustic interior signals warmth, comfort and safety.
+4. That meaning may explain preference for the better-selling model.
+
+Keep three claims apart: participants generated these associations (finding); they suggest safety and comfort (interpretation); changing the interior will lift sales (hypothesis needing evidence). Perceived safety is not engineering safety.
+
+### 7. The stakeholder problem
+
+A manager will ask for proof before an expensive redesign. A strong recommendation shows the chain from participant material to theme, separates observation from interpretation, considers alternatives, states what isn't established, and proposes validation proportionate to the risk. Real confirmation only comes from market outcomes — after the money is spent.
+
+The closing **coffee in Japan** and **Jeep headlights** stories illustrated association-based strategy and how hard it is to sell internally. They are classroom illustrations, not verified causal accounts.
+
+Would better interviews have sufficed? Asking about safety may reveal the desire, but not which design cue carries it. Neither approach proves a causal sales effect.
+
+### How it connects
+
+Session 5 introduced projective techniques; this session applies indirect methods to a full case. Session 7 then covers how to analyse qualitative material systematically.
+
+### If you remember only five things
+
+1. People can give sincere reasons and still miss automatic influences (System 1).
+2. The original FGD failed: predetermined factors, survey-like questions, weak funnel, existing owners.
+3. Recruit informed **prospects** to avoid post-purchase distortion — the sample must fit the question.
+4. Multisensory stimuli + participant adjectives + participant mapping reduce researcher-imposed meaning.
+5. "Safety and warmth from the interior" is a hypothesis needing validation, not proof that wood drives sales.
+
+**Memory hook:** *The boat with better specs lost to the boat that felt like shelter — and that is still a hypothesis.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: the better specification does not explain the better seller
 
 A sailboat company had two models. In the classroom account, one offered stronger specifications and value for money, yet the other sold better. Before entering international markets, the company wanted to understand what actually drove purchase.

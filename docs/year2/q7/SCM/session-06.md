@@ -7,72 +7,148 @@ title: "Session 6: Contribution, Break-Even and the Fixed-Cost Hazard"
 
 *A price cut turns a loss into a profit. A price increase also turns a loss into a profit. Neither result is enough to make the decision: how much room remains before capacity runs out, and what happens if sales disappoint?*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-Each sale leaves a **contribution** (price − variable cost). It first pays off fixed cost, then becomes profit. A profitable forecast isn't enough — check **break-even vs capacity** and **what happens if sales fall**.
+:::tip[In one line]
+Every sale leaves a **contribution** (price minus variable cost) that first pays off fixed cost and only then becomes profit. A plan that shows a profit is not yet a good plan: check how close break-even sits to capacity, and what happens if sales fall short.
 :::
 
-### 1. The contribution income statement
+### The story of this class
+
+The class opens with a pen sold at **₹10** that costs **₹6** in variable cost, in a factory with **₹100,000** of fixed cost a month. Break-even is 25,000 pens a month. But the professor wants the intuition, not just the formula: each pen leaves **₹4**, and those ₹4s are slowly paying down a "**fixed-cost monster**". Once it is paid off, every extra pen's ₹4 is profit. That is **cost-volume-profit (CVP) analysis**.
+
+Then comes XYZ Pens, making a small loss. Two proposals turn it into a profit — one cuts the price, the other raises it with heavy advertising. The professor then asks two uncomfortable questions: how much of the factory must you use just to break even, and what if sales come in 10% short?
+
+### 1. New question, new way of classifying cost
+
+In ColorScope and Midwest the question was "what does this order cost?", so costs were **direct or indirect**. Now it is "what happens to profit if price, volume or spending changes?", so costs are sorted by **behaviour**:
+
+- **Variable cost:** the total moves with volume. Its **per-unit** amount stays constant (₹2 of material per pen, whether you make one pen or a million).
+- **Fixed cost:** the **total** stays constant for the period and range. Its per-unit average changes as volume changes.
+
+The trap: never scale total fixed cost with volume just because you once worked out a "fixed cost per unit". And direct/indirect is not variable/fixed — they answer different questions.
+
+### 2. Recast the income statement around contribution
+
+The contribution format is: **Revenue − variable costs = Contribution − fixed costs = Profit.**
 
 ```mermaid
 flowchart LR
-  R["Revenue"] -- "minus variable costs" --> C["Contribution"]
-  C -- "minus fixed costs" --> P["Profit"]
+  R["Revenue"] --> C["Contribution<br/>after variable costs"]
+  C --> F["First pays<br/>fixed costs"]
+  F --> P["Whatever is left<br/>is profit"]
 ```
 
-🖊️ **Pen:** ₹10 price − ₹6 variable = **₹4 contribution**. Fixed cost ₹100,000/month ÷ ₹4 = **25,000 pens to break even**. Every pen after that adds ₹4 profit.
+Three handy measures:
 
-### 2. Formula card
+- Contribution per unit = price − variable cost per unit. Pen: `₹10 − ₹6 = ₹4`.
+- Total contribution = contribution per unit × units.
+- **Contribution margin ratio** = contribution ÷ price. Pen: `₹4 ÷ ₹10 = 40%`. It is a share of revenue, not of cost.
 
-| Want | Formula |
-|---|---|
-| Contribution per unit | Price − variable cost per unit |
-| Contribution margin ratio | Contribution ÷ price |
-| Break-even units | Fixed cost ÷ contribution per unit |
-| Break-even sales value | Fixed cost ÷ contribution margin ratio |
-| Margin of safety | Planned units − break-even units |
-| Units for a target profit | (Fixed cost + target) ÷ contribution per unit |
+So the pen's whole profit story is one line: `profit = ₹4 × pens sold − ₹100,000`.
 
-✅ Variable cost **per unit** is constant. ✅ Fixed cost **in total** is constant. Never scale total fixed cost with volume.
+### 3. Break-even and margin of safety
 
-### 3. XYZ Pens — three plans compared
+**Break-even** is the volume where contribution exactly covers fixed cost.
 
-| | Base | 1A: cut price | 1B: raise price + advertise |
+- Break-even units = fixed cost ÷ contribution per unit: `₹100,000 ÷ ₹4 = 25,000 pens a month`.
+- Break-even revenue = fixed cost ÷ contribution ratio: `₹100,000 ÷ 40% = ₹250,000 a month`.
+- At 25,001 pens profit is ₹4; at 25,010 pens it is ₹40.
+- **Margin of safety** = planned units − break-even units. At 25,010 pens it is 10 pens. A negative margin means you are already below break-even.
+- Units for a target profit = (fixed cost + target) ÷ contribution per unit. For ₹20,000 profit: `₹120,000 ÷ ₹4 = 30,000 pens`.
+
+Keep the period: monthly fixed cost gives a monthly break-even. And "every unit after break-even is profit" assumes price, unit cost and the fixed-cost range stay the same.
+
+### 4. XYZ Pens: the base case
+
+- Capacity: **75,000** pens a year.
+- Sales: **50,000** pens at **₹8**.
+- Variable cost: **₹4.98** per pen, which includes a **sales commission of 5% of revenue** (`5% × ₹8 = ₹0.40`). So the other variable costs are **₹4.58**.
+- Fixed cost: **₹152,000**, including ₹30,000 of advertising.
+
+Contribution per pen = `₹8 − ₹4.98 = ₹3.02`. Total = `50,000 × ₹3.02 = ₹151,000`. Minus ₹152,000 fixed = a **₹1,000 loss** (₹0.02 per pen, not ₹0.04 as sometimes said). Close to break-even, but close is not profitable.
+
+The key detail is the commission. Most variable costs move with the **number** of pens; commission moves with the **sales value**. Change the price and commission per pen changes too. Both scenarios hinge on this.
+
+### 5. Scenario 1A: cut the price to ₹7 and sell 75,000
+
+Commission drops to `5% × ₹7 = ₹0.35`, so variable cost falls by ₹0.05 to **₹4.93**. Contribution falls to `₹7 − ₹4.93 = ₹2.07`. A ₹1 price cut reduces contribution by only **₹0.95**, because the commission falls too.
+
+`75,000 × ₹2.07 = ₹155,250 − ₹152,000 = ₹3,250 profit.`
+
+Most students prefer this — a loss becomes a profit. Then the capacity check:
+
+| | Base | Scenario 1A |
+|---|---:|---:|
+| Contribution per pen | ₹3.02 | ₹2.07 |
+| Break-even (whole pens) | 50,332 | 73,430 |
+| Break-even as % of 75,000 capacity | 67.1% | **97.9%** |
+| Margin of safety | −331 | about 1,570 |
+
+1A needs almost **98% of the factory just to break even**, and the forecast already assumes full capacity. There is no room for error and no room to grow.
+
+Two ideas not to mix up:
+
+- **Margin of safety** = planned sales − break-even sales (how far sales can fall).
+- **Capacity headroom** = capacity − planned sales (how far you can grow).
+
+1A has a tiny safety margin and zero headroom. The base case has spare capacity but sits below break-even — an opportunity, not a profit.
+
+### 6. Scenario 1B: raise price, advertise, pay more commission
+
+The plan: price up 25% to **₹10**, volume up 15% to **57,500**, advertising up from ₹30,000 to **₹130,000**, commission up to **10%** of revenue. Note that higher price *and* higher volume together is an assumption, not proven demand.
+
+- Commission = `10% × ₹10 = ₹1`, so variable cost = `₹4.58 + ₹1 = ₹5.58`.
+- Contribution = `₹10 − ₹5.58 = ₹4.42` per pen.
+- Fixed cost = `₹152,000 + ₹100,000 = ₹252,000`.
+- Profit = `57,500 × ₹4.42 = ₹254,150 − ₹252,000 = ₹2,150`.
+
+Break-even = `₹252,000 ÷ ₹4.42 ≈ 57,014 pens`, which is **76%** of capacity. Margin of safety is only about **486 pens**. Unlike 1A, there is room to produce more — but the forecast sits barely above break-even. More headroom does not mean more safety.
+
+### 7. The fixed-cost hazard: what if sales fall 10%?
+
+Stress-test 1B. Sales are 10% short: `57,500 × 90% = 51,750 pens`.
+
+- Contribution = `51,750 × ₹4.42 = ₹228,735`.
+- Profit = `₹228,735 − ₹252,000 = −₹23,265`.
+
+A ₹2,150 profit becomes a **₹23,265 loss**. The quick way: 5,750 lost pens × ₹4.42 = ₹25,415 of lost contribution, and `₹2,150 − ₹25,415 = −₹23,265`.
+
+Why so violent? Variable costs fall with sales, but the ₹252,000 of fixed cost stays. Fixed cost is a **double-edged sword**: it magnifies profit when volume grows and magnifies loss when volume shrinks. The professor links this to **operating leverage** (no formal calculation). If you test a price shortfall, remember the 10% commission falls with price too.
+
+### 8. No universal winner — ask the right questions
+
+| | Base | 1A | 1B |
 |---|---|---|---|
-| Price × units | ₹8 × 50,000 | ₹7 × 75,000 | ₹10 × 57,500 |
-| Contribution / unit | ₹3.02 | ₹2.07 | ₹4.42 |
-| Fixed cost | ₹152,000 | ₹152,000 | ₹252,000 |
-| **Profit** | **−₹1,000** | **+₹3,250** | **+₹2,150** |
-| Main risk | Sales below break-even | Needs nearly full capacity | Big fixed cost, thin cushion |
+| Result | ₹1,000 loss | ₹3,250 profit | ₹2,150 profit |
+| Main risk | Sales below break-even | Break-even almost at capacity | Thin cushion, big fixed cost |
 
-```mermaid
-xychart-beta
-  title "Break-even as % of the 75,000-pen capacity"
-  x-axis ["Base", "1A: price cut", "1B: price up + ads"]
-  y-axis "% of capacity" 0 --> 100
-  bar [67.1, 97.9, 76.0]
-```
+The lesson is a way of judging, not "1A wins". Ask: are the assumptions believable? Is the forecast safely above break-even? What happens under a plausible shortfall? Is there capacity for upside? Which costs are committed? Shifting money from advertising to commission moves risk from fixed to revenue-linked — but needs a fresh calculation, and cutting advertising may cut sales.
 
-1A must run at **98% of capacity just to break even** — no room for error or growth.
+### 9. Scenario 2: work backwards from a target
 
-⚠️ **Commission trap:** commission is 5% of *revenue*. Cutting price by ₹1 also cuts commission by ₹0.05, so contribution falls only **₹0.95**.
+The promoter's simpler idea: keep the price at **₹8**, sell **60,000** pens, keep **5% of sales** as profit, and spend the rest on advertising.
 
-### 4. The fixed-cost hazard — stress-test 1B
+- Revenue = `60,000 × ₹8 = ₹480,000`; target profit = `5% × ₹480,000 = ₹24,000`.
+- Contribution = `60,000 × ₹3.02 = ₹181,200`.
+- Non-advertising fixed cost = `₹152,000 − ₹30,000 = ₹122,000`.
+- Advertising budget = `₹181,200 − ₹122,000 − ₹24,000 = ₹35,200`, i.e. **₹5,200 more** than today's ₹30,000.
 
-```mermaid
-flowchart LR
-  A["Plan: 57,500 pens<br/>Profit +₹2,150"] --> B["Sales fall 10%<br/>−5,750 pens × ₹4.42<br/>= −₹25,415 contribution"]
-  B --> C["Fixed cost unchanged<br/>Loss −₹23,265 ❌"]
-```
+The direction is reversed: target profit → affordable spending. (This completes arithmetic the class left for next time.) A student asked whether a small ad increase can really lift sales to 60,000. Fair point: the maths shows what is *affordable if* the forecast happens, not that it will.
 
-Fixed cost is a **double-edged sword** (operating leverage): big upside when volume grows, big damage when it shrinks.
+### How it connects
 
-### 5. Scenario 2 — work backwards from the target
+ColorScope and Midwest (up to [Session 5](session-05.md)) asked what a job or order costs. This session switches to cost **behaviour** and CVP to judge price and volume decisions. [Session 7](session-07.md) recaps Scenario 2 and moves to a one-off special order, where only incremental costs count — and asks what the true price floor is.
 
-60,000 pens × ₹3.02 = ₹181,200 contribution − ₹24,000 target profit (5% of sales) − ₹152,000 fixed = **₹5,200 extra advertising affordable** — *only if* 60,000 pens actually sell.
+### If you remember only five things
 
-**Memory hook:** *Contribution covers; capacity constrains; shortfalls expose.*
+1. Contribution = price − variable cost; it pays fixed cost first, then becomes profit.
+2. Break-even units = fixed cost ÷ contribution per unit (pen: 25,000 a month).
+3. Revenue-linked commission changes when price changes: a ₹1 cut in 1A reduces contribution only ₹0.95.
+4. A profitable forecast is not enough: 1A needs 98% of capacity just to break even.
+5. Fixed cost cuts both ways: a 10% sales miss turns 1B's ₹2,150 profit into a ₹23,265 loss.
+
+**Memory hook:** *"Contribution covers; capacity constrains; shortfalls expose."*
 
 *Full notes start below.* ↓
 

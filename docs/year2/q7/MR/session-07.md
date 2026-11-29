@@ -7,6 +7,125 @@ sidebar_position: 8
 
 **Date:** 19 November 2026
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Qualitative analysis turns messy accounts into codes, then themes, then evidence-backed insights; text analysis turns words into numbers — but every cleaning, representation and scoring choice decides what meaning survives.
+:::
+
+### The story of this class
+
+A shopper likes a hypermarket's range and low prices, but is let down by unhelpful staff and a slow checkout. Calling the visit "good" or "bad" throws away the useful detail.
+
+The class turned that mixed account into codes, themes and insights using **thematic analysis**. The second half asked how text can be counted and represented numerically, with JMP demos. The instructor said concepts matter, not JMP click sequences, and that the next guest session is also assessable.
+
+### 1. Prepare the evidence first
+
+Write immediate notes on context and non-verbal cues; organise, anonymise and store securely; transcribe and translate without losing meaning; then code and analyse. There is **no universal storage period** — follow consent, institutional and legal rules. Anonymise without deleting context needed for interpretation.
+
+Thematic analysis was the focus. Grounded theory, content, narrative and discourse analysis were only introduced. A grounded account of relationships is still not experimental proof of causation.
+
+### 2. The six stages of thematic analysis
+
+1. **Familiarise** — read and reread everything.
+2. **Generate codes** — label meaningful segments relevant to the question.
+3. **Search for themes** — group related codes around an organising idea.
+4. **Review themes** — check fit; merge, split or create subthemes.
+5. **Define and name** — state each theme's meaning and boundaries.
+6. **Report** — present insights with evidence and interpretation.
+
+The key distinction is the **level**:
+
+| Level | Hypermarket example |
+|---|---|
+| Data segment | Could get many items in one place |
+| Code | One-stop convenience |
+| Theme | Product assortment and convenience |
+| Insight | Range is a strength, but other parts of the experience may undermine satisfaction |
+
+Coding is not highlighting everything interesting, and one segment can carry several codes. In class, unhelpful staff pointed to service quality and slow checkout to operational experience; on review these might become subthemes of "customer experience", or stay separate if the question needs it.
+
+### 3. Reporting, reflexivity and iteration
+
+Report as **theme → explanation → supporting material → interpretation → implication → limitation**. Don't just list labels.
+
+**Reflexivity** means admitting the researcher isn't a neutral coding machine and examining how their background shapes interpretation. A second analyst can challenge assumptions but lacks the interviewer's context.
+
+Don't wait for all fieldwork to end before analysing. Early analysis reveals missing information, unclear prompts and new issues, so you can refine later interviews. Document every change — iteration isn't permission to chase a preferred result.
+
+### 4. Can themes be counted?
+
+Yes, alongside qualitative analysis, but keep the unit clear: **mentions**, **participants** mentioning it, or **documents** containing a term. One talkative person can produce many mentions. Frequency isn't importance — a rare but serious issue can matter more. Small purposive samples don't establish population prevalence.
+
+### 5. Text measures and lexical density
+
+Text can be described by length, lexical density, frequency, sentiment, topics and co-occurrence. Frequency ignores meaning, and co-occurrence isn't causation.
+
+**Length is a clue, not a verdict.** Longer text might reflect involvement or dissatisfaction, but students pointed to anxiety, education and cultural style as confounders. Never call a borrower dishonest because their loan application is long.
+
+**Lexical density (%) = (content words ÷ total words) × 100.** Content words carry meaning (nouns, main verbs, adjectives, adverbs); function words provide grammar.
+
+Worked example — "extremely effective product":
+
+- extremely = adverb, effective = adjective, product = noun → 3 content words
+- (3 ÷ 3) × 100 = **100%**
+
+This is a tiny arithmetic illustration, not a claim about anyone's expertise. High density doesn't prove knowledge.
+
+### 6. The text-processing pipeline
+
+**Raw text → cleaning → tokenisation → feature representation → analysis/model → evaluation and interpretation.**
+
+Cleaning means removing markup, fixing typos, choosing stop words, combining justified synonyms or phrases, and possibly stemming or lemmatising. Keep a record and the original.
+
+- **Stemming** chops word endings to a common stem, which may not be a real word.
+- **Lemmatisation** maps a word to its dictionary base form using linguistic rules.
+- Neither merges synonyms — "want" and "need" may need separate recoding, and may not mean the same thing.
+
+**Biggest trap:** removing stop words can delete "not", which reverses sentiment. The instructor recommended **no stemming** in the sentiment demo.
+
+**Tokenisation** splits text into units: unigram (one word), bigram (two), trigram (three). Pick the unit that serves the question.
+
+### 7. Bag of words, TF–IDF and embeddings
+
+| Representation | Captures | Misses |
+|---|---|---|
+| Bag of words | Which terms occur and how often | Order and context |
+| TF–IDF | Terms frequent in one document but rare across documents | Full meaning |
+| Embeddings | Numerical vectors of learned relationships | Depends on model and context handling |
+
+Bag of words can't tell "A loves B" from "B loves A", or a river bank from a financial bank. TF–IDF flags a word repeated in one complaint but rare elsewhere as distinctive; a word found everywhere discriminates little. It was explained conceptually only — no formula. Not every embedding resolves every ambiguous word.
+
+### 8. Topics and sentiment scoring
+
+The JMP demos used loan applications and product reviews. Name a topic by reading representative documents, not from isolated words.
+
+Sentiment: each term gets a score, negators can reverse it, intensifiers scale it up. Using class demo values:
+
+- base positive term = +60
+- intensifier = 1.6
+- adjusted contribution = 60 × 1.6 = **+96**
+
+These are configurable demo values, not universal scores, and there's no universal document-scoring equation. Different weights for "happy", "very happy" and "elated" can flip classifications near neutral, and a large sample doesn't fix a biased scoring scheme.
+
+### How it connects
+
+Sessions 5 and 6 generated qualitative material through projective and multisensory methods; this session shows how to analyse it. Session 5's word-association coding is formalised here, and Session 8's guest session on ethnography follows.
+
+### If you remember only five things
+
+1. Six stages: familiarise, code, search, review, define and name, report.
+2. Segment → code → theme → insight; always back themes with evidence.
+3. Count the right unit — mentions, participants or documents — and frequency is not importance.
+4. Lexical density = content words ÷ total words × 100; preprocessing must fit the task (keep "not" for sentiment).
+5. Bag of words ignores order; TF–IDF rewards distinctive words; sentiment scores are configurable outputs, not objective feelings.
+
+**Memory hook:** *Code the pieces, theme the pattern, prove the insight — and don't let cleaning delete the "not".*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: one store visit contains several different experiences
 
 A shopper appreciates a hypermarket's range and affordability, but is disappointed by unhelpful staff and a slow checkout. Calling the whole visit simply “good” or “bad” loses the useful detail.

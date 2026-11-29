@@ -7,71 +7,119 @@ title: "Session 2: Cost Behaviour, Allocation Choices and the Colorscope Diagnos
 
 *Two jobs can contain the same number of pages and still consume very different amounts of time. If you charge them alike, the difference does not disappear—it hides in your margin.*
 
-## ⚡ TL;DR — The 5-Minute Version
+## ⚡ TL;DR — The Session in Plain English
 
-:::tip[The whole session in one line]
-**Fixed/variable** describes how a cost *moves with volume*. **Changing the allocation base moves overhead between products — it never changes total profit.** Pick the base that explains *why* the cost happens.
+:::tip[In one line]
+**Fixed vs variable** describes how a cost moves when volume changes — a different question from traceability. When products share overhead, the allocation base decides which product *looks* profitable but never changes the firm's total profit, so choose the base that explains **why** the cost happens.
 :::
 
-### 1. Fixed vs variable (always "in total")
+### The story of this class
 
-| | Fixed cost | Variable cost |
+The class picked up Session 1's three lenses and asked the remaining one: **what changes when activity changes?** One pizza uses 100 grams of flour; two use 200 grams. The 20,000 monthly rent stays 20,000 either way.
+
+Then the class moved to allocation: a five-step costing sequence, a two-product example showing how much the base matters, and a debate about letting strong products "carry" overhead. The second half opened the **Colorscope** case — a pre-press firm with a thin margin — and set up the allocation map that Session 3 completes.
+
+### 1. Fixed vs variable — always "in total"
+
+- **Fixed cost:** stays the same **in total**, for a given period, when activity changes (rent).
+- **Variable cost:** changes **in total** in proportion to activity (flour).
+
+"In total" matters, because per-unit numbers behave the opposite way:
+
+| | Total when volume doubles | Per unit when volume doubles |
 |---|---|---|
-| **Total** when volume rises | Stays the same | Rises in proportion |
-| **Per unit** when volume rises | Falls (spread thinner) | Stays the same |
-| Pizza example | Rent 20,000 a month | 100 g flour per pizza |
+| Rent (fixed) | Same 20,000 | 20,000 → 10,000 per pizza |
+| Flour (variable) | 100 g → 200 g | Same 100 g per pizza |
 
-Rent per pizza: 1 pizza → 20,000; 2 pizzas → 10,000. Total rent didn't fall — it just spread.
+Total rent didn't fall; it spread. Always name the **time period** and the **activity**.
 
-⚠️ Fixed/variable (*behaviour*) and direct/indirect (*traceability*) are **separate lenses**.
+**Trap:** fixed/variable is *behaviour*; direct/indirect is *traceability*. Rent is fixed yet indirect to one pizza; "fixed" doesn't tell you how to allocate it.
 
-### 2. How to find a product's cost
+This feeds unit economics, operating leverage, break-even and cost-volume-profit analysis — only introduced here, so don't invent a break-even quantity without price and variable cost per unit.
 
-```mermaid
-flowchart LR
-  A["1 Choose the<br/>cost object"] --> B["2 Assign<br/>direct costs"] --> C["3 Pool the<br/>overheads"] --> D["4 Pick a<br/>defensible driver"] --> E["5 Allocate and<br/>interpret"]
-```
+### 2. Costing is a sequence, not a guess
 
-### 3. One overhead pool, three different answers
+1. Choose the **cost object**.
+2. **Assign** the direct costs.
+3. Identify the remaining **cost pools**, including overheads.
+4. Choose **defensible drivers** for those pools.
+5. **Allocate** and interpret.
 
-Products A and B share **10,000** of overhead. Watch what the allocation base does:
+Big organisations may need several layers; Colorscope uses two. The samosa example shows why it gets hard: a shop selling only samosas loads all costs on samosas, but add bread pakoras from the same fryer and you need frying time and oil use. **A second product changes the information you need.** Full cost informs pricing and long-term recovery, though price is not mechanically cost plus a fixed markup.
 
-| Allocation base | A's profit | B's profit | **Total** |
+### 3. One overhead pool, three answers — same total
+
+Two products, 1,000 units each:
+
+| | A | B |
+|---|---:|---:|
+| Sales (price 10 / 20) | 10,000 | 20,000 |
+| Direct materials | 1,000 | 6,000 |
+| Direct labour | 4,000 | 4,000 |
+| Profit before overhead | 5,000 | 10,000 |
+
+They share an overhead pool of **10,000**. Rule: *product's overhead = 10,000 × its share of the base.*
+
+- **Sales value:** A's share 10,000/30,000 = 1/3 → A 3,333, B 6,667.
+- **Direct labour:** 4,000/8,000 = 1/2 → 5,000 each.
+- **Direct materials:** 1,000/7,000 = 1/7 → A 1,429, B 8,571.
+
+| Base | A's profit | B's profit | Total |
 |---|---:|---:|---:|
 | Sales value | 1,667 | 7,333 | **9,000** |
 | Direct labour | 0 | 9,000 | **9,000** |
 | Direct materials | 3,571 | 5,429 | **9,000** |
 
-```mermaid
-xychart-beta
-  title "Product A's profit depends only on the allocation rule"
-  x-axis ["By sales value", "By direct labour", "By direct materials"]
-  y-axis "A's profit" 0 --> 4000
-  bar [1667, 0, 3571]
-```
+Check: 30,000 sales − 15,000 direct costs − 10,000 overhead = 9,000.
 
-**Lesson:** the rule changes *where* cost appears, not the firm's total. Easy-to-calculate (sales value) is not proof of cause.
+A's profit swings from 0 to 3,571 purely because of the rule. **Allocation changes where cost appears, not the total.** The "right" base depends on what the overhead *is*: labour for a labour-related pool, materials for a material-handling pool. Sales value is easy, but easy is not proof that revenue *causes* the cost.
 
-### 4. Load-bearing capacity
+### 4. Load-bearing capacity — a strategic subsidy
 
-A strong product can "carry" more overhead while a new one grows (e.g., cigarettes funding new FMCG brands). That is a **strategic subsidy**, not real consumption. Fine short term — but long term **all costs must be recovered**, and managers paid on product profit may push back.
+Students argued a strong product can absorb more overhead while a new one grows — **load-bearing capacity**: ability to support the portfolio, not a measure of consumption.
 
-### 5. Colorscope — the case setup
+Participants' examples (not verified policies): ITC loading overhead on cigarettes while building FMCG brands; low-margin support work leading to higher-margin projects; equipment sold competitively, then earning through aftermarket service.
+
+Fine **short term**; **long term**, all costs must be recovered. A student worried this hides the new product's real economics; the instructor suggested comparing scenarios. **Trap:** a transparent subsidy is fine; claiming the subsidised product uses fewer resources is not.
+
+### 5. Allocation is a people problem
+
+If a product manager's bonus depends on product profit and their product is charged more overhead because it "can bear it", they will object. Allocation touches performance measurement, incentives and pricing: a rule can be numerically tidy and behaviourally bad.
+
+### 6. Colorscope — the case set-up
+
+**Andrew Cha** founded Colorscope, a pre-press and graphic-arts business: work done before a catalogue goes to final printing. Strengths: craftsmanship, relationships, skilled cross-trained workers. New reality: more competition, cheaper technology and software eroding the craft edge, customers going in-house, dependence on big customers, margin pressure. The class must help with **pricing, efficiency and employee incentives** — really, survival.
+
+Each order is a **job**, since jobs consume resources differently. Work flows order → job prep → scanning → assembly → output → quality control → customer; errors send work back. The five workstations become cost pools. It's a small firm, so use data it already has: **labour hours**, recorded for payroll. *(The case's spoken dates don't line up; the analysis uses the June data only.)*
+
+### 7. Reading the exhibits before allocating
+
+**Firm profit:** revenue 315,200 − materials 75,000 − other costs 225,000 = **15,200**. Margin = 15,200 / 315,200 ≈ **4.82%** — thin, though the instructor wanted an industry benchmark before judging.
+
+**Job 605:** 50,000 / 128 pages = **390.6 per page**, near the bottom of the 390–750 range, yet with very high labour hours (jobs range 40–457). Equal page counts don't mean equal cost. *(The quoted average of about 578.34 per page is ambiguous.)*
+
+**Slack and rework:** idle labour is **249 hours**, about 10% of 2,440 available hours, and assembly is both the most time-consuming activity and the one with substantial idle time. Rework: **99 hours** customer-initiated, **74 hours** in-house errors. **Big trap:** job hours and material figures *already include* rework. Rework analysis explains existing cost — never add it again.
+
+The 225,000 pool holds wages and depreciation (already traced to workstations) plus rent and other expenses (still to allocate). The plan:
 
 ```mermaid
 flowchart LR
-  O["Customer order"] --> P["Job prep"] --> S["Scanning"] --> A["Assembly"] --> OU["Output"] --> Q["Quality control"] --> C["Customer"]
-  Q -. "error → redo" .-> A
+  R["Resources<br/>wages, depreciation,<br/>rent, other"] -->|"Stage 1"| W["5 workstations<br/>activity pools"]
+  W -->|"Stage 2"| J["Jobs"]
+  M["Materials"] -->|"traced directly"| J
 ```
 
-| Clue | Number | Why it matters |
-|---|---|---|
-| Firm margin | 15,200 ÷ 315,200 = **4.82%** | Very thin |
-| Job 605 | 50,000 ÷ 128 pages = **390.6/page** | Lowest price, very high hours |
-| Idle labour | **249 hrs ≈ 10%** of capacity | Paid but unused |
-| Rework | 99 hrs customer + 74 hrs in-house | Already **inside** job hours — never add twice |
+### How it connects
 
-**Plan for Session 3:** Resources → 5 workstations → jobs (materials go straight to jobs).
+Session 1 gave traceability and the cost object; this session added behaviour and showed the base drives the story. Session 3 runs Colorscope's allocation: workstation rates, job 605's cost, and the real cost of rework and idle capacity.
+
+### If you remember only five things
+
+1. Fixed and variable are defined **in total**; fixed cost per unit falls only because it spreads.
+2. Behaviour (fixed/variable) and traceability (direct/indirect) are separate questions.
+3. Changing the allocation base moves overhead between products but total profit stays 9,000.
+4. Load-bearing capacity is a strategic subsidy, not consumption, and it hits incentives.
+5. Colorscope: 4.82% margin, job 605 at 390.6 per page, rework already inside job hours.
 
 **Memory hook:** *Allocation moves cost around; it doesn't make it disappear.*
 

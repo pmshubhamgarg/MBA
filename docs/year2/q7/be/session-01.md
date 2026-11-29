@@ -9,6 +9,142 @@ title: "Session 1: Gut First, Reasons Later — Why We Disagree About Right and 
 
 ---
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Every business decision has an ethical side that law and profit don't cover, and when we judge that side we usually **feel the answer first and find reasons afterwards** — so to decide better or change minds, you have to work with intuition, not just logic.
+:::
+
+### The story of this class
+
+Professor Sujit (OB and HR faculty) runs this short, roughly 10-session course through discussion, not slides. Sessions 1–2 are **descriptive ethics** — how people *actually* make moral judgments. Sessions 3–4 are **prescriptive ethics** — how we *should* decide. Sessions 5–10 apply this to HR, marketing, strategy, AI and Indian thought. The course is aimed at the majority: people who want to be ethical but slip because they don't spot the ethical issue, can't reason about it, or face too much complexity. Grading as stated: participation 20%, quizzes 25% (best four of five), group report 20%, exam 35% (the transcript says "intermission", so the exam label is unclear). The first quiz is in Session 3 and covers Session 2.
+
+The class opened with a decision, not a definition: you must decide whether to close a plant employing 800 people. Most of the questions students asked turned out to be ethical rather than legal or economic. That led to a debate on whether business has any duty beyond profit. Then the professor ran a little experiment — an employee who leaves for a better job — and noticed that people judged fast and rarely changed their minds. Jonathan Haidt's **elephant and rider** model explained why. The rest of the class asked: given this, how do we decide better and persuade others?
+
+### 1. What business ethics is — and how it differs from law and money
+
+The professor's **working definition** (not a textbook one): business ethics is about **right and wrong, good and bad, duty, responsibility, fairness and justice** in business decisions and practices.
+
+In the plant-closure case, students asked about financial reasons and labour-court rules. But they also asked about redeploying staff, severance, health insurance, reskilling, the local community, suppliers and dealers, and closing the plant with **dignity** (not cutting email access over a Zoom call). The professor's point: no law usually forces a company to care for the local community. These concerns are not technical, economic or legal — **they are ethical**. People care about them even when nothing forces them to.
+
+- **Why it matters:** ethics is not a separate topic. It is a dimension of *every* decision. You only see it if you ask the right questions.
+- **Three levels** where ethical issues show up:
+  - **Individual** — a manager who must fire people they've worked with for years.
+  - **Organisation** — what the layoff signals to everyone who stays.
+  - **Society** — how outsiders see and react to the decision.
+- **Trap:** don't say ethics and economics never overlap. A student pushed back that layoffs hurt brand image and trust, and harmed communities buy less. The professor accepted this as part of the debate. In an answer, say ethical concerns are *distinct* from legal and economic ones, even if they sometimes overlap.
+
+### 2. Is business only about profit? Friedman vs stakeholders
+
+**Milton Friedman's** view: "The business of business is business." Obey the law, maximise profit, because shareholders own the firm and managers work for them. Some students agreed and said ethics rules are the government's job.
+
+The professor's three counter-arguments:
+
+1. **Shareholders are just one group of stakeholders.** Employees, the community, suppliers and distributors matter too. Some are *more locked in*: a shareholder can sell shares, but an employee of 25–35 years can't easily walk away.
+2. **Profit maximisation is an assumption, not a law of nature.** There may be a responsible way of doing business.
+3. **Ethics can create long-run value** through reputation, credibility, trust and lasting relationships.
+
+Class examples:
+
+| Example | What it shows |
+|---|---|
+| Smartphone radiation (SAR) limits | All brands meet the legal limit; some go well beyond it. Legal compliance vs a higher standard. |
+| Tata vs other business houses | People trust the Tata name — ethical standards build long-term value. |
+| CSR (about 2% of profit) | A formality for many; done well, it builds goodwill and trust. |
+
+The professor's line here: **legal is the floor, not the ceiling.** Law reflects a society's morals, but being legal does not make something ethical.
+
+### 3. Responsibility changes with time and place — the subprime story
+
+A student worried that ethics and business can't coexist. The professor answered with the **subprime crisis**. One argument says banks risk their own money, so society has no say. But after the crisis, big banks needed **government bailouts**, because their failure would hurt the whole economy. So a firm's failure is not purely private. Society has a stake.
+
+He was honest about the other side too. A company exists to make money. Managers are not social-service experts. And there are endless social issues — which one should a firm pick? His conclusion: today you can't argue firms have *no* social responsibility, but social work **shouldn't hurt the firm and its profit goal too much**. That balance is the challenge.
+
+- **Exam tip from the notes:** present both sides, then land on **balance**, not an absolute.
+
+### 4. The employee who leaves — the experiment
+
+**Scenario:** a high performer accepts a **50% higher pay** offer from a competitor. Before leaving, she tells three close colleagues the competitor is hiring; they apply and leave too. No law, contract or policy is broken. Is it wrong?
+
+Students split three ways:
+
+- **Wrong** — she betrayed trust and loyalty, spoke while still on the payroll, and unsettled others.
+- **Not wrong** — employment is a voluntary contract with no guarantee; it's a free labour market.
+- **Need more information** — maybe she was underpaid or had personal reasons.
+
+Then the professor changed the facts, one variant at a time: colleagues *asked* her and she answered truthfully; the company keeps saying employees own their careers; her manager mentored her for three years and fought for two promotions. Some views shifted on the last one, but **most people stuck with their first reaction.** Some answered instantly, others waited — yet the initial verdicts mostly didn't move.
+
+**The puzzle:** why do people reach different verdicts, at different speeds, and so rarely change their minds when the facts change?
+
+### 5. Haidt's elephant and rider — the core model
+
+The common-sense model says: situation → **reasoning** → judgment. We think we weigh facts and then decide.
+
+**Jonathan Haidt** (an evolutionary psychologist) says it usually runs the other way: situation → **intuition** → judgment → **reasoning**. The reasoning comes *after*, mostly to justify what intuition already decided.
+
+| | Intuition = **elephant** | Reasoning = **rider** |
+|---|---|---|
+| Speed | Fast, automatic | Slow, deliberate |
+| Awareness | No conscious reflection needed; often hard to explain | Conscious; based on logic, data, facts |
+| Built from | Past experience, worldview, social surroundings | Evidence and arguments |
+| Emotion | Strong feelings attached | Less |
+| Role | Usually makes the moral call | Often justifies that call afterwards |
+
+**Why an elephant, not a horse?** It's **bigger** — much of daily decision-making runs on intuition. And it's **more intelligent** — intuition is not dumb, it just works differently. Intuition is also not "no evidence"; it's built from what you've lived through.
+
+**Why minds don't change:** intuition carries emotion, so once you've decided, it's hard to move. Think of a Congress supporter and a BJP supporter arguing — both leave unmoved, because both were justifying, not deliberating. In the professor's words, we rarely change our minds because someone has better reasons; we change when the other person **engages our intuition**.
+
+:::warning[Trap: System 1 / System 2]
+The transcript has the professor saying reason is System 1 and intuition is System 2. Standard (Kahneman) usage is the reverse: **System 1 = fast intuition, System 2 = slow reasoning**. The notes treat this as a likely slip — use the standard mapping.
+:::
+
+### 6. So what do we do? Better decisions and changing minds
+
+**For your own decisions** (student suggestions the professor endorsed):
+
+- **Pause** on morally charged issues; don't jump.
+- **Deliberately engage reasoning** — get the facts and the full picture.
+- **Match effort to stakes** — intuition is fine for low-stakes, everyday choices; slow down for high-stakes ones.
+- **Know when intuition is reliable** — it works in familiar patterns; new territory needs deeper thought.
+
+Problems with intuition are covered in more depth in Session 2.
+
+**For changing other people's minds:**
+
+- Listen actively, then share facts and reasoning.
+- Give them time and space — "let's talk again in two days".
+- Be clear on your goal: winning a TV-style fight is different from persuading.
+- Understand their side and context — students said learning more details or hearing ignored views changed their own minds.
+- **Power is not persuasion.** Agreeing with a boss because he's the boss isn't a real change of mind.
+
+The key exam line: people are moved when they **like and trust** you. So to have influence, **behave in a likable and trustworthy way**.
+
+### 7. Justification, persuasion and whether ethics is universal
+
+**Justification is not an excuse.** It means explaining the basis of your decision so others can understand it. Example: if layoffs are due to restructuring, explaining that tells people they weren't fired for poor performance. A student said cushioning the impact matters more. The professor's answer: **both** — be compassionate *and* explain.
+
+**Is persuasion manipulation?** Much of life is persuasion — parents, movies, ads — and some of it is good. Whether a specific act is ethical needs ethical criteria, which come in Session 3. Different lenses can give different verdicts; you finally decide by your values, but frameworks give **better answers**.
+
+**Are ethics universal?** Answered through evolutionary psychology: **both**. Some things are wrong almost everywhere (mistreating a baby). Others vary — respect for tradition and neighbours may be stronger in India than in the West; euthanasia is viewed differently in Canada or Switzerland than in India, for different reasons.
+
+### How it connects
+
+This session explained *why* we disagree about morality: intuition first, reasoning after. Session 2 continues with the **problems with intuition-based decisions**, and Sessions 3–4 bring the **frameworks** for judging whether an act is ethical.
+
+### If you remember only five things
+
+1. Business ethics = right/wrong, good/bad, duty, responsibility, fairness and justice in business decisions — distinct from legal, economic and technical concerns (plant closure).
+2. Friedman says maximise profit within the law; the counter is that shareholders are one of many stakeholders, profit-maximisation is an assumption, and ethics builds long-run value. Legal is the floor, not the ceiling.
+3. Social responsibility shifts with time and place (subprime bailouts) — argue for **balance**.
+4. Haidt: **intuition (elephant) decides, reasoning (rider) justifies**; the elephant is big and intelligent, not dumb.
+5. You change minds by engaging intuition — be **likable and trustworthy**; and justification means explaining your basis, not making excuses.
+
+**Memory hook:** *Legal is the floor, not the ceiling — and the elephant decides before the rider speaks.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must know (exam-critical):** The **working definition of business ethics** (right/wrong, good/bad, duty, responsibility, fairness, justice in business decisions); **ethical ≠ legal ≠ economic ≠ technical**; the **Friedman vs stakeholder** debate; **Haidt's elephant-and-rider model** (intuition first, reasoning as post-hoc justification); how to **change someone's mind** (engage intuition: be likable and trustworthy).
 

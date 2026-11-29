@@ -7,6 +7,101 @@ sidebar_position: 6
 
 **Date:** 14 November 2026
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+People's first answer is usually a feature; the real reason is a deeper personal meaning. Laddering and projective techniques help you dig for that meaning, and neuromarketing adds body-and-brain signals — but every tool gives clues to interpret, not proof.
+:::
+
+### The story of this class
+
+A volunteer preferred a phone with lean software. Asked why, again and again, the answer moved: smoother performance → less waiting → more time → **peace of mind**. A technical feature was really about a personal value.
+
+The class then built a toolkit for getting beneath first answers: probing (laddering), indirect tasks (projective techniques) and physiological measures (neuromarketing). Each shows something real, and each has a clear limit.
+
+### 1. Laddering — keep asking "why" until you reach a value
+
+Laddering is a **probing technique**. You ask why a feature matters, then why that benefit matters, and climb up a **means–end chain**:
+
+**Attribute → Benefit/consequence → Personal value** (lean software → less waiting → time and peace of mind).
+
+Stop when they can't elaborate or the core value is clear. Soften the repeated "why" with "What does that allow you to do?" so it isn't an interrogation.
+
+Common traps:
+
+- It resembles the root-cause "five whys", but **five is not a required count**. The goal is customer meaning, not proving a technical cause.
+- Laddering is a probing technique, **not** one of the projective techniques. Keep them separate in answers.
+
+### 2. Projective techniques — ask indirectly to hear what direct questions miss
+
+Projective techniques give people an indirect task so they can express feelings they can't or won't state directly. They help when a feeling is hard to articulate, the topic is sensitive, or **social desirability** (saying what sounds acceptable) shapes answers. They usually sit inside interviews or FGDs, not as a standalone design.
+
+| Technique | What you ask | Watch out for |
+|---|---|---|
+| Word association | First words that come to mind | Recent news can dominate |
+| Sentence completion | Finish a phrase about the brand | Wording steers the answer |
+| Storytelling | Build a story around an image or situation | Creativity is not personal belief |
+| Third-person projection | Why would a colleague do this? | They may be describing others |
+| Personification | Describe the brand as a person | Ad imagery can dominate |
+| Animism | Describe the brand as an animal | Ask why; don't impose your symbolism |
+| Obituary | The brand has disappeared — what is missed? | Imagined loss differs from real loss |
+| ZMET | Bring metaphor images and explain them | Needs skilled interpretation |
+
+What the class examples showed:
+
+- **Word clouds:** a dairy brand drew expected words (milk, butter) plus surprises about packaging or price — surprises are leads. A tech brand's cloud was dominated by current news: real for now, not its durable identity. Word size is not strategic importance.
+- **Third-person:** "a colleague might do it for status" does not prove *this respondent* buys for status.
+- **Personification vs obituary:** perceived image versus what would be lost if the brand vanished. For a discontinued brand returning to a new generation, old buyers' nostalgia may not fit the new target's needs.
+- **ZMET (Zaltman Metaphor Elicitation Technique):** participants collect metaphor images, bring them to an interview and explain them. Their explanation matters because the researcher's symbolism may differ.
+
+The verdict: projective methods are **exploratory, not diagnostic**. They surface unexpected themes but can be over-interpreted, need skilled analysis, and don't establish prevalence or causation.
+
+### 3. Neuromarketing — measure responses, not thoughts
+
+Neuromarketing uses physiological and brain measures to study responses to ads, products and stores. It **complements** other methods; it is not mind-reading.
+
+| Method | What it captures | What it can't tell you alone |
+|---|---|---|
+| Eye tracking | Where the eyes go → attention | Liking, understanding, purchase intent |
+| EEG | Scalp electrical activity → fast changes | Exact location or one specific emotion |
+| fMRI | Blood-oxygen signal → where activity occurs | Direct thoughts or a unique motive |
+| Facial coding | Facial movements → possible feelings | A universally reliable read of inner feeling |
+| EDA (skin conductance) | Physiological arousal | Whether the response is positive or negative |
+
+**Eye tracking.** The store demo read a shopper's gaze alongside a post-shopping interview and the actual basket. **Fixation** = sustained gaze; **saccade** = rapid jump; **heat map** = aggregate attention. **Banner blindness**: users learn to skip anything that looks like an ad. A long look at a price could mean comparing, confusion or interest.
+
+**EEG vs fMRI.** EEG has high **temporal** resolution ("when") but localises poorly. fMRI has better **spatial** resolution ("where") but is indirect, delayed and costly. The lecture's false-positive percentage is **not** a general fMRI accuracy rate.
+
+**Reverse inference trap.** One brain region takes part in many processes, so "this region activated, so they want to buy" is not defensible.
+
+**Arousal vs valence.** EDA shows intensity, not direction — excitement and fear both raise it. Facial coding also needs context and varies across people and cultures.
+
+### 4. Baselines, pairing and choosing a method
+
+The body is always active, so studies compare conditions, and the baseline must fit the question — a blank screen won't tell you whether ad A beats ad B. Pairing signals with the **same person's** self-report links signal to meaning. Choose methods by information needed, cost, participant burden and interpretability; fancy equipment isn't automatically best for a startup.
+
+### 5. Sensitive research follow-up
+
+For Session 3's gender-bias question: describe the broad area without revealing the hypothesis, add neutral filler questions, or be explicit and corroborate. Never access records without permission; triangulation doesn't grant access or prove someone is lying.
+
+### How it connects
+
+It revisits Session 3's sensitive-research question. Session 6 goes deeper into unconscious associations; Session 7 covers coding and text analysis properly.
+
+### If you remember only five things
+
+1. Means–end chain: attribute → benefit → personal value. Laddering is probing, not projective.
+2. Projective techniques are indirect and **exploratory, not diagnostic** — let participants explain their own meaning.
+3. Personification = perceived image; obituary = what would be missed.
+4. EEG = when (temporal); fMRI = where (spatial). Avoid reverse inference.
+5. Attention is not liking and arousal is not approval — pair signals with self-report and triangulate.
+
+**Memory hook:** *The feature is the bottom rung, the value is the top — and a strong signal is not a favourable one.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: a faster phone is really about peace of mind
 
 A classroom volunteer preferred a smartphone with lean software. Asked why, the answer moved from smoother performance to less waiting, more time and finally peace of mind.

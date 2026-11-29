@@ -8,6 +8,118 @@ sidebar_position: 9
 **Date:** 22 November 2026  
 **Format:** Guest practitioner session
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Ethnography means going into people's real context to see what they actually do, not just what they say or what a dashboard records — then turning those observations into business insight, carefully and ethically.
+:::
+
+### The story of this class
+
+A customer pays digitally, but the seller waits for confirmation. The dashboard shows a successful transaction, yet both people at the counter feel uncertain. That fintech scene captured the guest practitioner's argument: **study the customer's context, not only the transaction record or the answer to a question**.
+
+The guest covered observation types, ethics, empathy and three cases — diabetes, nutraceuticals and fintech — with some details withheld for confidentiality. The course instructor explicitly said this guest session is examinable; no exact questions were given.
+
+### 1. Describe first, interpret later
+
+Ethnography can combine observation, interviews, informal chats and participation in the person's setting.
+
+The core discipline is to keep three things separate:
+
+1. **Description** — what was said or done.
+2. **Context** — where, when, with whom.
+3. **Interpretation** — what it might mean.
+
+Seeing a delayed payment confirmation is description. Concluding "this customer distrusts digital finance" is interpretation and needs more evidence. The researcher still selects what to note, so admit that influence rather than claim perfect objectivity.
+
+### 2. Three independent dimensions of observation
+
+| Dimension | Options | Question it answers |
+|---|---|---|
+| Structure | Structured, semi-structured, unstructured | How much is predetermined? |
+| Awareness | Overt, covert | Does the person know they're observed? |
+| Involvement | Participatory, non-participatory | Does the researcher take part? |
+
+These mix freely. Participating doesn't automatically make observation overt or ethical.
+
+- **Mystery shopping** is structured observation: acting as a customer while checking defined criteria like display, service or cleanliness. It is *not* personalised recommendations or just watching someone pick up an item.
+- **Unstructured** still has a broad purpose; task-directed shadowing is closer to semi-structured.
+- **Participatory** means experiencing the service yourself while observing it.
+
+### 3. Ethics, consent and rapport
+
+The guest described an employee-attrition study with a researcher embedded inside a company; students questioned how consent was handled. The lesson: legality, organisational permission and research consent are **different things**. General CCTV consent or being hired as an employee does not authorise undisclosed research into colleagues' lives.
+
+A research plan should cover informed consent, voluntary participation and withdrawal, recording permissions, personal data, access to workplaces or medical settings, and limits on storage and sharing.
+
+People change behaviour when watched. Time and **rapport** reduce the novelty, but no one can guarantee participants forget they're observed. A short appointment is not immersion — budget time accordingly.
+
+### 4. Immersion and empathy
+
+Enter the context → observe what people do → understand it from their perspective.
+
+- **Empathy:** understanding their experience from *their* point of view.
+- **Sympathy:** reacting through your own feelings, such as concern or pity.
+
+Trap: "I'd feel this, so they must" is not empathy. The guest called empathy objective; treat that as an aspiration, not proof that subjectivity disappears.
+
+### 5. Frame the business issue as a phenomenon
+
+**Business problem → research objectives → research questions → method and sample → evidence → analysis → business implications.**
+
+Don't jump to a solution. A claim that a game will reveal real decisions is an assumption to test. Ethnography suits routines, meanings and unspoken needs — it isn't only for physical products or a last resort.
+
+### 6. Diabetes case — what people say versus what they do
+
+A pharma company wanted to understand living with diabetes, stakeholder influence, and whether decision power was shifting between doctors and patients. (A research-design example, not medical advice.)
+
+- **Phase 1:** online and offline in-depth interviews — what people *say*.
+- **Phase 2:** home visits, shadowing and digital follow-up — what *happens*.
+
+The speaker cited **64 interviews and 36 ethnographic studies across 13 locations**. Some ethnography followed earlier interviewees, so don't add these up as 100 distinct people; later subcounts were inconsistent.
+
+Home visits showed routines that didn't always match described diets. But a sugar container in the house doesn't prove the patient eats sugar — other household members or exceptions may explain it. A **say–do gap is a lead, not proof of lying**.
+
+The team mapped **journeys** (diagnosis, treatment, routine changes, maintenance struggles, prescription to purchase) and built **personas**. Journeys organise touchpoints, stakeholders, obstacles and emotions.
+
+**Sampling** was purposive: age, gender, location, education, occupation, household, diabetes duration and complications, chosen for the business problem. It captures variation but can't give market percentages — that needs quantitative work. The study's education and purchasing assumptions were project-specific, not general facts.
+
+### 7. Team ethnography and affinity mapping
+
+Several researchers covered different locations, then grouped related observations via **affinity mapping**, combining local maps into a wider one. This exposes shared patterns and differences and challenges individual interpretations. It isn't voting — a minority observation can be a meaningful exception.
+
+### 8. Nutraceutical and fintech cases
+
+**Nutraceutical:** a company entering India followed people's daily activity, exercise, purchases and use to find unmet needs *while activities happened*, rather than relying on recall. Latent needs show up as repeated difficulties and workarounds. Ethnography is strong here, but not the only possible method.
+
+**Fintech:** in-person observation plus digital diaries. The digital footprint showed the outcome but missed the counter interaction, waiting, uncertainty and who needed reassurance. Findings can guide testing a service change; they don't prove a redesign will raise loyalty. Transaction screenshots are sensitive — get permission and minimise data.
+
+**Intangibles** still have observable contexts: to study a savings product, study saving behaviour. There's no standard touchpoint list.
+
+### 9. Practical limits
+
+Challenges include time pressure, cost, skilled labour, access, messy data and funder bias. The guest's hour and day estimates are **not universal minimums**, and there's no fixed stopping rule — continue while more work adds decision-relevant insight.
+
+Diaries were demonstrated, but no full retention protocol was given. AI can help organise data or suggest hypotheses, but outputs need checking and can't replace observing new behaviour.
+
+### How it connects
+
+Session 7 showed how to analyse qualitative material; this session shows how to generate rich contextual evidence in the field. Affinity mapping echoes Session 7's code-to-theme grouping.
+
+### If you remember only five things
+
+1. Separate description, context and interpretation.
+2. Observation has three independent dimensions: structure, awareness, involvement.
+3. Legal or organisational permission is not research consent.
+4. The diabetes case compared what people say with what they do; a say–do gap is a lead, not proof.
+5. Purposive samples and personas show variation, not market percentages; dashboards miss lived friction.
+
+**Memory hook:** *The dashboard says "paid"; the counter says "wait" — go where the counter is.*
+
+*Full notes start below.* ↓
+
+---
+
 ## The story: the transaction succeeds, but the experience still feels broken
 
 A customer pays digitally, yet the seller waits for confirmation. The payment may look successful in a dashboard while both people experience uncertainty at the counter.

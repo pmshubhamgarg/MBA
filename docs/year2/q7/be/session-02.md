@@ -9,6 +9,120 @@ title: "Session 2: Blind Spots, Moral Ladders and Speaking Someone's Level"
 
 ---
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Our gut can't be trusted blindly, because good people carry **unconscious blind spots**; and people reason about morality at **different levels** (Kohlberg), so to persuade someone you must speak at *their* level first and then lift them one step.
+:::
+
+### The story of this class
+
+The class began with a recap of Session 1. The professor tightened it: a decision has **technical, economic, legal and ethical** dimensions, and ethics sits **over and above** the rest — a decision can pass all the others and still be unethical. On Friedman, neither extreme works (profit as the *only* duty, or firms as social-service agencies), so firms must **balance**. "Don't harm, don't pollute" is only the **minimalist** position; doing good beyond that is **CSR**, covered later. And Haidt's model says we intuit first and reason later.
+
+Then he asked three questions: what's wrong with intuition, why do people reason at different levels, and what does that mean in practice? Five mini-cases answered the first (nobody lying or evil, yet decisions distorted). Piaget and Kohlberg answered the second. A persuasion method answered the third.
+
+### 1. Haidt's practical advice (the recap worth memorising)
+
+Since intuition comes first, the professor listed what to do:
+
+1. **Pause.** A fast, confident decision isn't necessarily correct — intuition may be driving it.
+2. **Interrogate it.** Whose interests did I notice? What did I assume? Would I decide differently if the people involved changed?
+3. **Invite friction.** Share your thinking with others; your intuition is shaped by your own experience and worldview.
+4. **To persuade, engage their intuition.** Facts and logic work better wrapped in a story, with a real example of an affected person. He cited Dale Carnegie's *How to Win Friends and Influence People* — smile, use the person's name, never say "you are wrong". The core idea: be **trustworthy and likable**.
+5. **Use relationships.** If Manish doesn't like you, route your argument through someone Manish trusts.
+
+### 2. The four blind spots — why "trust your gut" is unsafe
+
+The key idea: these biases **need no bad intent and no awareness**. Sincere people fall into them.
+
+**Implicit bias.** A manager truly believes men and women are equally capable, yet men "seem more naturally leadership-like" to him. He isn't lying. A **prior association** hardwired in his brain — say, his bosses were all men — drives the judgment. Other class examples: assuming the woman in a car accident was the bad driver; hearing thunder and assuming rain.
+
+**In-group favouritism.** Is it wrong to tell a former classmate about a job opening? Most said no — networking and referrals are normal. The professor pushed: what if *all* hiring worked this way? We feel we "know" people from our college, circle, religion or community, so we favour them. His example: abroad, you smile at a fellow Indian — that smile is in-group favouritism. Harmless on the street, but in hiring or promotion it distorts decisions and you may **miss a better candidate**, which is also a business cost. Students settled on: sharing information or a fair referral is fine; **preferential treatment** is not.
+
+**Over-claiming credit.** Ask each group member what share of the work they did. In the experiment the professor described, the claims averaged about **139% per group** instead of 100%. Everyone has a positive self-image. It's unintentional, but it's corrosive: others stop wanting to work with the over-claimer, or stop contributing.
+
+**Conflict of interest.** Your bonus depends on an ambiguous accounting rule, and you sincerely believe your reading is right. Should your confidence reassure you? No. Self-benefit can quietly tilt sincere belief. Example: a doctor who got gifts from a medical representative prescribes that company's drug. He's not corrupt and believes he's right, but the gift may nudge him unconsciously.
+
+- **Exam move:** when a case shows a "good person" making a skewed call, **name the specific blind spot**.
+
+### 3. How to reduce the blind spots
+
+The professor boiled student ideas down to three moves:
+
+| Move | What it means | Example |
+|---|---|---|
+| **Data and a transparent process** | Let people inspect the data and how the decision was made | Common metrics for credit, open job postings, conflict-of-interest disclosure, online implicit-bias tests |
+| **Unpacking** (for over-claiming) | Ask people to rate **others' contributions first**, then their own | "What do others deserve from this pool?" before "What about you?" |
+| **Shape the environment** | Expose people to things that contradict stereotypes | A photo of a great female driver; a rally where women race |
+| **Broaden the process** | Bring in an unconnected assessor, or use the **veil of ignorance** | See below |
+
+**Veil of ignorance:** pretend you have no identity and could end up in *any* group affected by your decision. Example: scrapping flexi-timing — how would each type of employee be hit, and would *you* be okay in that seat? It forces you to judge from every side, which counters in-group and self-serving bias.
+
+### 4. Piaget and Kohlberg — why people reason at different levels
+
+**Piaget's water-glass experiment.** Pour equal water from a normal glass into a tall, skinny one. Children under about 7 say the tall glass has *more*. Older children say it's the same. When Piaget explained, the younger ones **couldn't understand**. Lesson: reasoning from one stage can be incomprehensible to someone at another stage. (The transcript spells the names phonetically; they are Jean Piaget and Lawrence Kohlberg.)
+
+**Kohlberg** asked whether *moral* reasoning develops the same way, using the **Heinz dilemma**. Heinz's wife is dying of cancer. A druggist's radium drug costs USD 200 to make but he charges USD 2,000. Heinz raises only about USD 1,000, asks for a discount or credit, is refused, and steals the drug. Should he have?
+
+Students gave many reasons — life over property, the druggist was exploiting, "two wrongs don't make a right". The point isn't the verdict but the **kind of reason**. Kohlberg tracked children over years and found their reasons changed with age. (When students said "I need more information", the professor reminded them that real life never gives complete information.)
+
+**The three levels, six stages:**
+
+| Level | Stage | The question it asks | Voice from the billing-error case |
+|---|---|---|---|
+| **Pre-conventional** (self) | 1. Obedience and punishment | Will I be punished? | "If this is discovered I could be fired." |
+| | 2. Self-interest / exchange | What do I get? | "If I'm honest, the client keeps buying." |
+| **Conventional** (group) | 3. Interpersonal accord | What do good group members do? Approval, being seen as nice | "My manager and team expect a good salesperson to be honest." |
+| | 4. Law and order | What do the rules require? | "Company rules require accurate billing." |
+| **Post-conventional** (principles) | 5. Social contract | What purpose does this rule serve? Exceptions possible if it fails that purpose | "Fair dealing protects the trust both sides rely on." |
+| | 6. Universal principles | What do human rights and respect for persons demand? | "Deception violates respect for persons." |
+
+Kohlberg made two claims: reasoning **develops with age** (self → group → principles), and higher stages are **better**. The professor called the second claim **controversial**.
+
+**Common confusion — Stages 3, 4 and 5:** Stage 3 is about approval and relationships (being seen as a good husband by family and neighbours). Stage 4 is *obeying* the rules to keep order. Stage 5 asks *why* the rule exists. A constitution is a social contract; if a law fails its purpose in a specific case, an exception can be justified. So a Stage 5 reasoner might say Heinz honoured the larger purpose of property law — protecting life.
+
+**Caveats:** this is not a rigid model. People can regress, context matters, and principles are sometimes used selectively to serve self-interest. Real answers come in shades of grey.
+
+### 5. The payoff — match, meet, move
+
+If someone says "I could be fired" and you reply "deception violates respect for persons", the gap is huge. Nothing lands. So:
+
+1. **Identify** their stage — it tells you their motives and likely reactions.
+2. **Reason at that level** — answer their concern in their terms.
+3. **Nudge one level up** to seal it.
+
+**Worked case:** a colleague is inflating expense reports. Employee 1 says, "If I report them they may retaliate; better stay out." That's mostly **Stage 1** (one student argued Stage 2; the professor said Stage 1, "not very far off" either way).
+
+- Talking organisational interest and truthfulness (Stage 5–6) → **too far away**.
+- "Your manager may reward your honesty" (Stage 2) → a step up.
+- "You could be blamed for not reporting" (Stage 1) → same level, bigger stick.
+- **"Reporting is confidential and the company will protect you"** → **best fit**, because it removes the actual fear.
+
+Gather information on *why* they fear retaliation if you can — but you'll never have complete information and must still act.
+
+### 6. Q&A takeaways — dilemmas and backlash
+
+- **Ethical dilemma = right versus right**, not right versus wrong. Example: in a tough phase, a once-hardworking employee underperforms because his wife is hospitalised. Firing him is right for the firm; giving him time is right for him. Dilemmas come back later in the course.
+- **Feelings after a decision** aren't a course topic. You can't control others' feelings, and keeping people happy isn't the same as doing right. Advice: **set the right expectations** about how you decide — backlash is worst when people "don't know what to make of you".
+
+### How it connects
+
+Session 1 said intuition drives moral judgment. This session showed *why* that's risky (blind spots) and *why* people still can't agree (different reasoning levels). Sessions 3–4 move from describing how we judge to **prescriptive frameworks** for how we *should* judge.
+
+### If you remember only five things
+
+1. Haidt's advice: **pause, interrogate, invite friction**; to persuade, engage intuition (stories, trust, a trusted messenger).
+2. Four blind spots, no bad intent needed: **implicit bias, in-group favouritism, over-claiming credit (139%), conflict of interest (doctor and the medical rep)**.
+3. Fixes: transparent data and process, unpacking, shaping the environment, and broadening the process (unconnected assessor, **veil of ignorance**).
+4. Kohlberg: **self (1–2), group (3–4), principles (5–6)**; the claim that higher is better is controversial.
+5. **Match, meet, move:** find their stage, reason there, lift one rung — and remember an ethical dilemma is **right versus right**.
+
+**Memory hook:** *Self, Group, Principle — speak to the stage you find, then lift one rung.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must know (exam-critical):** The **four unconscious blind spots** (implicit bias, in-group favouritism, over-claiming credit, conflict of interest) and the fixes; **Kohlberg's three levels / six stages** of moral reasoning; the **practical rule**: identify the other person's stage, reason at that level, then nudge them one level up; **ethical dilemma = right versus right**.
 

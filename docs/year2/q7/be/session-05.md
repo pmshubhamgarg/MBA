@@ -9,6 +9,139 @@ title: "Session 5: From Frameworks to Decisions — Incentives and the Moral Per
 
 ---
 
+## ⚡ TL;DR — The Session in Plain English
+
+:::tip[In one line]
+Every ethical framework has flaws, so use a **step-by-step process** that runs all three lenses; judge incentives by **purpose, voluntariness and character** (because incentives change what an act means); and lead by being both a **moral person** and a **moral manager**.
+:::
+
+### The story of this class
+
+It was a cold Sunday, 9 AM. The professor began by reminding everyone that all three frameworks from earlier classes have cracks: utilitarianism has its two big problems, Kant is rigid and his principles can be worded many ways, and virtue ethics can't say who decides the virtues. So you can't rely on one lens. He then picked up last class's CEO case (revenue falling, an unhappy board, options like debt, salary cuts, layoffs and R&D cuts) and showed a **process** for deciding it.
+
+The second half moved to HR and leadership with two questions: **can an incentive itself be unethical?** (the Rs 500 helping bonus and the Rs 5,000 no-leave bonus) and **how should a leader behave to build an ethical organisation?** (the Anita harassment case).
+
+### 1. Why we need a process
+
+Every framework has a flaw, so a strong answer never leans on just one. The professor also linked frameworks to everyday debates: human-rights and climate arguments trace back to **Kant**; a lot of conservative thinking traces to **Aristotle** (start from a picture of a good society, then ask what citizens should do). He also revisited a child-development water-glass experiment — the transcript says "PJ", most likely **Piaget**, flagged as unclear.
+
+A process has **two goals**: **better quality decisions**, and a decision you can **explain** so convincingly that someone else accepts how you got there.
+
+### 2. The six-step ethical decision process
+
+```mermaid
+flowchart LR
+  A["1. Facts"] --> B["2. Ethical issues"]
+  B --> C["3. Affected parties"]
+  C --> D["4. Three lenses"]
+  D --> E["5. Redesign options"]
+  E --> F["6. Decide +<br/>gut check"]
+```
+
+**Step 1 — Facts.** Ask four questions: *What do I know? What don't I know? How reliable is my information? What am I assuming?* In the CEO case, nobody knew **why** revenue was falling — and every option quietly assumes an answer. Taking on **debt** assumes the problem is **temporary and external** and that you can repay later. It also rests on assumptions about the interest rate and sales projections. The professor's warnings: **Big Bazaar (Future Retail, Kishore Biyani)** and **Suzlon** both funded expansion with debt, the economy changed, debt became impossible to service — Big Bazaar was wound up, Suzlon had to sell assets before recovering.
+
+**Step 2 — Ethical issues.** Shareholders vs employees; short run vs long run (cutting R&D sacrifices the future); and one student's Kantian point that cutting staff can treat people as **means** to fix revenue.
+
+**Step 3 — Affected parties.** Think broadly: employees' families, shareholders, suppliers, and especially **existing creditors** — new debt changes their chance of being repaid. The trap is listing only those whose salaries are directly touched.
+
+**Step 4 — Three lenses.**
+- **Consequences** (utilitarian): cost-benefit analysis.
+- **Obligations** (deontology): what do we owe employees, shareholders, the community?
+- **Integrity and community standards** (virtue ethics): what would a **virtuous organisation** do?
+
+**Step 5 — Redesign options.** The original four are a starting point, not a cage. You can modify or combine them.
+
+**Step 6 — Decide and gut-check.** The suggested resolution: **spread the harm** — everyone takes a small salary cut instead of concentrating pain through layoffs (consequence lens; also satisfies the board). And **leaders take a bigger cut** than everyone else, setting an example (virtue lens).
+
+**The gut check — three questions:** Would I be comfortable telling **family and friends**? Telling the **affected parties**? Seeing it **in the newspaper tomorrow**?
+
+**Trap:** passing the gut check does **not** prove a decision is ethical — it only gives some assurance. **Failing** it is a signal to pause.
+
+### 3. Incentives change the meaning of what you pay for — the Rs 500 helping bonus
+
+**The case:** employees stopped helping colleagues because it ate into their own targets. Management paid **Rs 500** each time a colleague acknowledged useful help. Six months later, recorded helping rose a lot. Good idea?
+
+Students raised **collusion** ("I help you five times, you help me five times, we both earn Rs 2,500"), people expecting money for everything, culture getting worse, and self-motivation eroding. One said a foolproof measurement system would fix collusion. The professor's push: *if measurement were perfect, what would still be wrong?* So the real problem is not measurement.
+
+**The twist:** employees began **asking** colleagues to record their help, and some became **reluctant to help when it didn't qualify for payment**.
+
+**The core idea:** before the bonus, helping meant **collegiality** — "we work together". After it, helping became a **paid service**. Same action, different meaning. Careless incentives can quietly turn an organisation **transactional** — a corrosive effect nobody intended.
+
+**Counter-example from class:** a student's company pays service and parts staff for passing on sales leads, but only **when the deal converts**, with a formal email copying the vertical head. It worked because it was aimed at revenue growth. The professor accepted it as a useful example.
+
+**Trap:** the lesson is **not** "incentives are bad". The professor said clearly that incentives can be used — just be aware they can change meaning.
+
+### 4. The three tests for an ethical incentive — the Rs 5,000 no-leave bonus
+
+**The case:** a manufacturer pays **Rs 5,000 a month** to anyone taking **no leave, including sick leave**, to cut production disruptions. Absenteeism fell, but some people now **come to work ill**, and **lower-paid workers are especially reluctant to lose the bonus**. Retain, modify or discontinue?
+
+Class answers ranged from discontinue (sick people hurt productivity and infect others), to modify (exclude sick leave, allow planned leave with notice, allow a small threshold, or split the bonus between attendance and output), to finding the root cause of absence.
+
+**The "force" debate:** one student called the bonus a kind of force. The professor asked: it's a choice, so where's the force? The answer lies in that key fact — **low-paid workers need it more**, so their "free choice" isn't equally free. That is **vulnerability**.
+
+**The three tests:**
+
+| Test | Question | In this case |
+|---|---|---|
+| **Legitimacy of purpose** | Is the reason for the incentive legitimate? | Yes — absenteeism really disrupts work |
+| **Voluntariness** | Is the person truly free to say no? | Doubtful for low-paid workers |
+| **Impact on character** | What does it do to people and the organisation? | People come in sick, neglect other duties, become transactional |
+
+**The shopkeeper illustration (voluntariness):** you run the only shop for miles. A tired walker with Rs 100 asks for a drink worth Rs 5, and you charge Rs 100. He *can* refuse — but is that really voluntary?
+
+He also warned against applying Kant's "human as a means" argument too literally — **we also have to be practical**.
+
+**Where the professor landed:** **modify** — keep the scheme for no unplanned leave, but exempt sick leave. He added that a firm full of purely transactional people has real business costs, not just ethical ones.
+
+**Trap:** an incentive can pass the purpose test and still fail on voluntariness or character.
+
+### 5. Moral person vs moral manager — the Anita case
+
+**The case:** at **Alpha Tech**, a junior female employee reports harassment; HR finds it **credible**. CEO **Anita** has four options:
+
+- **A:** privately condemns it and feels empathy, but makes **no public statement and sets no consequences**, fearing backlash.
+- **B:** quickly enforces **strict punishment** and new HR rules, but is seen as **cold and uncaring**.
+- **C:** shows **empathy** to the victim, **publicly states zero tolerance**, and puts **clear policies** in place.
+- **D:** **downplays** it ("don't ruin someone's career") and does nothing.
+
+Most students chose **C**; some preferred **B** or a B-plus-C mix, arguing strict consequences are non-negotiable for sexual harassment. Students read "HR finds it credible" as meaning the inquiry (e.g. the POSH committee process) was already done; the professor accepted that.
+
+**The framework — two pillars of ethical leadership:**
+
+- **Moral person** — the right **traits** (integrity, honesty, compassion, trustworthiness), **behaviour** (care for people, openness, personal morality) and **decisions** (holds to values, objective, fair).
+- **Moral manager** — goes further: **role-models through visible action**, builds **reward systems and structures** that promote ethics, and **communicates about values constantly**.
+
+Being a moral person does **not** automatically make you a moral manager.
+
+| Option | Moral person? | Moral manager? | Verdict |
+|---|---|---|---|
+| A | Yes | No | Half-way |
+| B | No (cold, rule-book only) | Yes | Half-way |
+| C | Yes | Yes | **Best** |
+| D | No | No | **Worst** |
+
+The professor's critique of B: if Anita just applies the rule book, employees don't get the signal that the place is **safe** or that the leader **cares**. Some students disagreed, and he said that's fine — but the grid is the exam-ready tool.
+
+**Trap:** don't treat "good values in private" as ethical leadership. Look for the missing half.
+
+### How it connects
+
+Sessions 3 and 4 gave the three lenses and their flaws; this session turns them into a usable process (finishing last class's CEO case) and applies ethics to HR and leadership — incentives and how leaders signal values.
+
+### If you remember only five things
+
+1. The **six-step process**: facts → ethical issues → affected parties → three lenses → redesign options → decide and gut-check. Goals: better decisions and explainability.
+2. **Check assumptions** in the facts — debt assumes a temporary, external problem (Big Bazaar, Suzlon show the risk).
+3. The **gut check** (family, affected parties, newspaper) gives assurance, not proof; failing it means pause.
+4. **Incentives change the meaning** of an act (helping → paid service); test them on **purpose, voluntariness, character**.
+5. Ethical leaders are both a **moral person** and a **moral manager** — in the Anita case, only **C** does both.
+
+**Memory hook:** *Process to decide, three tests for incentives, two pillars to lead — and no Rs 500 invoice for helping.*
+
+*Full notes start below.* ↓
+
+---
+
 :::info[Priority Map — What to Focus On]
 **Must know (exam-critical):** The **ethical decision-making process** (facts → ethical issues → affected parties → three lenses → redesign options → gut check); the **three tests for judging an incentive** (legitimacy of purpose, voluntariness, impact on character); **incentives change the meaning of an act**; **Moral Person vs Moral Manager** (the two pillars of ethical leadership) and the A/B/C/D mapping in the Anita case.
 
