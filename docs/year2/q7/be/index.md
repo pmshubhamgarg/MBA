@@ -20,6 +20,7 @@ From the sessions processed so far, the course covers:
 - three **ethical frameworks**: utilitarianism, deontology (Kant), virtue ethics (Aristotle)
 - a **step-by-step decision process** and how **incentives** change the meaning of an act
 - **ethical leadership**: the Moral Person and the Moral Manager
+- applications: **marketing**, **finance**, why good managers make bad calls, **CSR and AI**, and **Indian thought** (Yaksha Prashna)
 
 :::tip[How to read these notes]
 Each session starts with a **Priority Map**. Read the red "Must Know" callouts first if you are short on time. Items the transcript left unclear are flagged inside the notes.
@@ -46,5 +47,10 @@ Each session starts with a **Priority Map**. Read the red "Must Know" callouts f
 | [Session 3](session-03) | Trolleys, Factories and the Maths of Morality — Utilitarian Thinking | Trolley variants, utilitarian procedure, Bentham vs Mill, rights and common-currency problems |
 | [Session 4](session-04) | Three Lenses for the Right Thing — Consequences, Duty and Character | Utilitarianism vs Kant vs Aristotle, universalisation, means vs ends, virtue as the mean |
 | [Session 5](session-05) | From Frameworks to Decisions — Incentives and the Moral Person vs Moral Manager | Decision process, gut checks, three incentive tests, ethical leadership |
+| [Session 6](session-06) | Persuade, Don't Prey — Ethics in Marketing | Method, audience and product; persuasion to compulsion; free and informed choice; infant formula, surrogate ads, Fair & Lovely |
+| [Session 7](session-07) | Other People's Money — Ethics in Finance | Goodhart's law, principal–agent and fiduciary duty, moral hazard, adverse selection, the bank bonus case |
+| [Session 8](session-08) | Why Good People Make Bad Calls | Assumptions about people (Theory X/Y), managerial frame vs ethical frame, managerial role, Merck river blindness, purpose beyond profit |
+| [Session 9](session-09) | Who Answers for the Algorithm? — CSR and AI Ethics | Four CSR layers, ethics vs strategy, AI lending case, sources of AI bias, contestability, meaningful human oversight |
+| [Session 10](session-10) | Answer Before You Drink — Indian Thought in Ethics | Yaksha Prashna, restraint, conduct over birth, moral exemplars, relational duty, exam logistics |
 
-> **Quick revision:** Use the [**Exam Guide**](exam-guide) for a single-page pre-quiz recap.
+> **Quick revision:** Use the [**Exam Guide**](exam-guide) for a single-page pre-quiz recap (currently covers Sessions 1–5).

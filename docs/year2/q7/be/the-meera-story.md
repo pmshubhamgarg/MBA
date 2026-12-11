@@ -1,5 +1,5 @@
 ---
-sidebar_position: 8
+sidebar_position: 13
 title: The Meera Story (BE Sessions 1-5)
 ---
 
